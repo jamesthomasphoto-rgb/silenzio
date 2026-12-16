@@ -12,6 +12,9 @@ Current version: v2.45 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
 
 
+## RULE: every site version also updates the OS venture profile (Jay, December 16, 2026, 7:54 PM)
+"As we're updating the information on the websites and stuff for these, we need to be updating the venture profile stuff for this as well." After each Silenzio version, update the SILENZIO venture profile in the OS (version label, version history line, offers/Access) in the same pass; if the Mac is out of reach, send the OS thread the change note.
+
 ## December 16, afternoon (Jay by voice, working session) — READ THIS FIRST, Duet
 Live = **v2.47** (main 5d87fd7). v2.46: "Dating & confidence" removed everywhere, Online business (drop servicing) first, "Four ways in" block. v2.47: `#/courses` rebuilt much simpler (about 1,170 words, was 1,720): one intro line + two jump buttons, "Who it's for" 6 cells, "Four ways in" 4 cells (One to one has Book a call to Private Coaching), "Every course" list in Jay's order with one-sentence rows, proof stats below the list, Vault card cut to one link. New `#products` section: GTA VI Clipping Agents pack $4.99 (live buy link, already selling), Run Your Company With AI Agents shown as "coming" (Jay said 11/25 it is not launched; its $97 link is NOT on the site until he says so), The CRM, and one "More packs" row. 404.html is a copy of index.html; keep them in step. v2.46 kept at archive/v2.46/.
 
