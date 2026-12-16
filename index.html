@@ -2491,17 +2491,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.37 · December 16, 2026</span></span>
+  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.38 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, and we keep written backing for every figure we publish &mdash; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.37 · December 16, 2026</div>
+<div class="vtag" aria-hidden="true">v2.38 · December 16, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.37 · December 16, 2026';
+const VER='v2.38 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3110,7 +3110,9 @@ window.__x5mapView='globe';
   function onFront(r) { var c = 0; [0, 0.25, 0.5, 0.75, 1].forEach(function (u) { var p = pt(r, u); if (p.ok && p.z > 0.1) c++; }); return c >= 3; }
   function pick(FL, s, n, S2, L) { var key = s + ':' + n; if (PICK[s] && PICK[s].key === key) return PICK[s].r; var used = {}; Object.keys(PICK).forEach(function (q) { if (q !== String(s) && PICK[q] && PICK[q].L === L) used[PICK[q].i] = 1; });
     var st = (n * S2 * 5 + (parseInt(String(s).replace(/\D/g, ''), 10) || 0) * 7) % L.length, ix = -1;
-    for (var m = 0; m < L.length; m++) { var i = (st + m) % L.length; if (!used[i] && onFront(route(FL, L[i][0], L[i][1]))) { ix = i; break; } } if (ix < 0) ix = st;
+    /* spread1216 Jay: no dead space. Each new flight takes the visible route whose middle is farthest from every flight already in the air */
+    var MID = []; Object.keys(PICK).forEach(function (q) { if (q !== String(s) && PICK[q]) { var mp = pt(route(FL, PICK[q].r[0], PICK[q].r[1]), 0.5); if (mp.ok) MID.push([mp.x, mp.y]); } });
+    var best = -1; for (var m = 0; m < L.length; m++) { var i = (st + m) % L.length; if (used[i]) continue; var rr0 = route(FL, L[i][0], L[i][1]); if (!onFront(rr0)) continue; var c0 = pt(rr0, 0.5), cx0 = c0.x, cy0 = c0.y, dmin = 1e9; for (var w = 0; w < MID.length; w++) { var dd = Math.hypot(MID[w][0] - cx0, MID[w][1] - cy0); if (dd < dmin) dmin = dd; } if (dmin > best) { best = dmin; ix = i; } } if (ix < 0) ix = st;
     PICK[s] = { key: key, i: ix, r: L[ix], L: L }; return L[ix]; }
   function plane(g, FL, x, y, ang, sc, a, gold) {
     g.save(); g.translate(x, y); g.rotate(ang); g.scale(sc, sc); g.shadowColor = gold ? 'rgba(202,175,134,.9)' : 'rgba(202,175,134,.85)'; g.shadowBlur = 7;
@@ -3140,7 +3142,7 @@ window.__x5mapView='globe';
       g.lineWidth = W < 560 ? 2.2 : 3; g.strokeStyle = 'rgba(' + rgb + ',' + (al * 0.12).toFixed(3) + ')'; path(g, rr, 0, 1); g.stroke();
       g.lineWidth = W < 560 ? 0.7 : 0.9; g.strokeStyle = 'rgba(' + rgb + ',' + al.toFixed(3) + ')'; path(g, rr, 0, 1); g.stroke(); }
     g.restore();
-    var SL = W < 560 ? 14 : 24, D = FL.D;
+    var SL = S.mz ? (W < 560 ? 8 : 14) : (W < 560 ? 16 : 28), D = FL.D; /* calm1216 Jay: fewer planes on the Method globe */ /* spread1216: a few more in the air (was 14 / 24) */
     for (var s = 0; s < SL; s++) { var tt = T + s * D / SL + ((s * 7919) % 97) / 97 * (D / SL) * 0.9, n = Math.floor(tt / D), u = (tt % D) / D, rt = pick(FL, s, n, SL, FL.R);
       if (n % 2) flight(g, FL, W, rt[1], rt[0], u, false, fadeAll); else flight(g, FL, W, rt[0], rt[1], u, false, fadeAll);
       land(s, n, n % 2 ? rt[1] : rt[0], n % 2 ? rt[0] : rt[1], false, now); }
@@ -3191,7 +3193,7 @@ window.__x5mapView='globe';
     var bx = W, by = y0 + topR, bb = bh - topR - botR; if (bb < 40) bb = bh;
     var Z = window.__x15z, zz = !inl && Z && Z.z > 1.001 ? Z.z : 1;
     S.zc += (S.zt - S.zc) * (1 - Math.exp(-dt * 9)); if (Math.abs(S.zt - S.zc) < 0.0005) S.zc = S.zt; /* zoom1212: eased */
-    R = Math.min(bx / 2, bb / 2) * 0.9 * zz * S.zc * (root && root.id === 'h-globe' ? 1.27 : 1); /* bighome1216 Jay: home globe fills most of the screen, rim still visible */ CX = W / 2; CY = by + bb / 2; S.R = R;
+    R = Math.min(bx / 2, bb / 2) * 0.9 * zz * S.zc * (root && root.id === 'h-globe' ? 1.36 : root.id === 'c-globe' ? 1.25 : 1); S.mz = !!(root && root.classList && root.classList.contains('sz-horizon')); /* bighome1216 Jay: home globe fills most of the screen, rim still visible */ CX = W / 2; CY = by + bb / 2; S.R = R;
     var sn = API.sun(new Date()), T = (now - S.T0) / 1000, fadeAll = cl((T - 1.5) / 3), ph = W < 560;
     var ga = Math.min(1, t / 1.2);
     /* atmosphere glow, then the sea */
@@ -3304,7 +3306,7 @@ window.__x5mapView='globe';
       var timed = !!(API.TK && API.TK[c.n]); if (p.z < 0.4 || R < 120 || (ph && !timed)) { g.globalAlpha = 1; return; }
       g.font = '600 8.5px ui-monospace,Menlo,monospace'; var s = timed ? c.n + ' ' + dw(c.tz) + API.tm(c.tz) : c.n, w = g.measureText(s).width, l = c.al === 'l', y = p.y + (c.dy || 0), CC = [[l, y], [!l, y], [l, y - 11], [l, y + 11], [!l, y - 11], [!l, y + 11]], pk2 = null;
       for (var ci = 0; ci < CC.length; ci++) { var cl2 = CC[ci][0], cx = cl2 ? p.x - 9 : p.x + 9, x0 = cl2 ? cx - w - 3 : cx - 3; if (!hit(x0, x0 + w + 6, CC[ci][1])) { pk2 = [cl2, cx, x0, CC[ci][1]]; break; } }
-      if (pk2) { take(pk2[2], pk2[2] + w + 6, pk2[3]); g.textAlign = pk2[0] ? 'right' : 'left'; g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(pk2[0] ? pk2[1] - w - 3 : pk2[1] - 3, pk2[3] - 6, w + 6, 12); g.fillStyle = '#EFECE5'; g.fillText(s, pk2[1], pk2[3]); g.textAlign = 'left'; }
+      if (pk2) { take(pk2[2], pk2[2] + w + 6, pk2[3]); g.textAlign = pk2[0] ? 'right' : 'left'; /* noplate1216 Jay: no black box behind city names, a soft shadow keeps them readable */ g.save(); g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 5; g.fillStyle = '#EFECE5'; g.fillText(s, pk2[1], pk2[3]); g.fillText(s, pk2[1], pk2[3]); g.restore(); g.textAlign = 'left'; }
       g.font = '10px ui-monospace,Menlo,monospace'; g.globalAlpha = 1; });
     g.globalAlpha = 1;
     /* the sun's spot */
@@ -3397,9 +3399,19 @@ html body .hero .btn{min-width:172px}
 html body #stickycta .btn{flex:0 0 auto!important;padding:9px 16px!important;font-size:9.5px!important;letter-spacing:.2em!important}
 }
 /* bighome1216 Jay: home globe sized so the whole rim sits between the top bar and the bottom bar */
-#h-globe canvas.sz-globe{height:min(84vh,980px)!important}
+#h-globe canvas.sz-globe{height:min(86vh,980px)!important}
 @media (max-width:600px){#h-globe canvas.sz-globe{height:min(112vw,72vh)!important}}
 html body #h-globe .sz-hint{bottom:8px}
+/* halfmoon1216 Jay: Experience globe is a big half moon on the left; on desktop the places list sits beside it */
+html body #c-globe{--d:min(150vw,760px);display:block;position:relative;overflow:hidden;width:calc(var(--d) / 2 + 6px);height:var(--d);margin:36px 0 8px calc(50% - 50vw);-webkit-mask-image:linear-gradient(to right,#000 88%,transparent);mask-image:linear-gradient(to right,#000 88%,transparent)}
+html body #c-globe canvas.sz-globe{position:absolute;width:var(--d)!important;height:var(--d);max-width:none;aspect-ratio:auto;left:calc(var(--d) / -2);top:0}
+html body #c-globe .sz-hint{left:auto;right:10%;transform:none;bottom:10px}
+@media (min-width:900px){
+html body #c-globe{--d:min(80vh,820px);float:left;position:sticky;top:76px;margin:36px 56px 24px calc(50% - 50vw)}
+#locations .rotation-list{overflow:hidden;margin-top:36px}
+#locations .scarce{clear:both;padding-top:18px}
+}
+.sz-hint .sz-pinch{width:13px;height:13px;margin:0 7px 0 0;opacity:.8}.sz-hint b{display:inline-block;width:1px;height:10px;background:currentColor;opacity:.35;margin:0 12px}
 /* globehint1216 Jay: quiet cue that the globe can be moved */
 #h-globe,#c-globe,.sz-horizon{position:relative}
 .sz-hint{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;font-family:var(--serif);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);opacity:0;pointer-events:none;z-index:3;transition:opacity 1.4s ease}
@@ -3412,7 +3424,7 @@ html body #h-globe .sz-hint{bottom:8px}
 @media (max-width:700px){.sz-hint{font-size:9px;letter-spacing:.26em}#h-globe .sz-hint{bottom:22px}}
 </style>
 <script>/* globehint1216 */(function(){var touch=window.matchMedia&&matchMedia('(pointer:coarse)').matches;var ico='<span class="sz-swipe" aria-hidden="true"><svg viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width=".8" stroke-linecap="round"><path d="M3 7h28" opacity=".35"/><path d="M6 4.5L3 7l3 2.5M28 4.5L31 7l-3 2.5" opacity=".5"/></svg><i></i></span>';
-var rs=document.querySelectorAll('#h-globe,#c-globe,.sz-horizon');for(var i=0;i<rs.length;i++)(function(r){var h=document.createElement('span');h.className='sz-hint';h.innerHTML=ico+(touch?'Swipe to explore':'Drag to explore');r.appendChild(h);
+var rs=document.querySelectorAll('#h-globe,#c-globe,.sz-horizon');for(var i=0;i<rs.length;i++)(function(r){var h=document.createElement('span');h.className='sz-hint';var pin='<svg class="sz-pinch" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width=".9" stroke-linecap="round" aria-hidden="true"><path d="M7 11L2.5 15.5M2.5 12v3.5H6M11 7l4.5-4.5M12 2.5h3.5V6"/></svg>';h.innerHTML=ico+(touch?(r.id==='h-globe'?'Swipe to turn<b></b>'+pin+'Pinch to zoom':'Swipe to explore'):'Drag to explore');r.appendChild(h);
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){h.classList.add('on');io.disconnect()}},{threshold:0.4});io.observe(r)}else h.classList.add('on');
 r.addEventListener('pointerdown',function(){h.classList.add('gone')},{passive:true})})(rs[i])})();</script>
 <style>/* swipefinger1216 Jay: a fingertip that glides across, so people know to swipe the globe */

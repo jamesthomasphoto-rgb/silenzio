@@ -1,7 +1,7 @@
 # Silenzio site: handoff
 
 Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version replaces it)
-Current version: v2.37 (December 16, 2026)
+Current version: v2.38 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
 
 ## Repo layout
@@ -52,7 +52,8 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 - Three globes: home `#h-globe`, Le Club `#c-globe`, Method `.sz-horizon`. Engine is `window.__x15gl` (globe view, planes, radar sweep).
 - v2.36 (`steady1216`): site globes turn at one steady pace whenever in view. Scrolling does not turn them, the home fade-in has no extra spin, and a vertical swipe on a phone does not nudge them. "( The places )" label removed from the home globe.
 - v2.37 (`bighome1216`): home globe drawn 1.27x so it fills most of the screen with the rim still showing; canvas height 84vh desktop, min(112vw,72vh) phone, so the whole rim sits between the top and bottom bars.
-- No zoom on any globe (no pinch, no wheel, no zoom-out). Home globe fades in once.
+- v2.38 (Jay by voice): home globe 1.36x; planes spread so no part of the visible globe is empty (`spread1216`: each new flight takes the visible route farthest from the ones in the air; 28 desktop / 16 phone); Method globe calmer (14 / 8, `calm1216`); no black box behind city names on any globe (`noplate1216`, soft shadow instead); Experience globe is a half moon on the left with the places list beside it on desktop (`halfmoon1216`); home hint on touch reads "Swipe to turn | Pinch to zoom".
+- Pinch zoom on touch is allowed again on Jay's word (he asked for a pinch cue). Still no wheel zoom and no scroll zoom. Earlier rule: (no pinch, no wheel, no zoom-out). Home globe fades in once.
 - Each page keeps its own globe view (different framing per page). The phone must show the same globe as desktop, scaled to fit.
 - Drag hint: gold fingertip sliding on a hairline track plus "Drag to explore" (desktop) or "Swipe to explore" (touch). Fades in when the globe is in view, goes away on first touch. CSS/JS marked `globehint1216`.
 - Sideways drag spins the globe; vertical swipes still scroll the page on phone.
