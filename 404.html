@@ -1,5 +1,6 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8" />
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>SILENZIO — A Private Members Club · v304 · 15 Dec</title>
 <meta name="description" content="SILENZIO — a private members club and Method. The free daily Call, the Starter Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
@@ -235,6 +236,7 @@ footer .cr{font-size:12.5px;letter-spacing:-.004em;text-transform:none;}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px;}
 
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+@media (max-width:700px){.navlinks a.cta,.btn,.mobile a.mcta{font-size:10px!important;padding:11px 20px!important;letter-spacing:.18em!important}} /* pills1216 phone */
 </style>
 <style>
 .view{display:none;}
@@ -366,7 +368,7 @@ footer .mk{font-family:var(--caps);font-weight:600;letter-spacing:.18em;text-tra
 .hero-mark.bl{bottom:76px;left:30px;} .hero-mark.br{bottom:76px;right:30px;}
 @media (max-width:720px){
   .hero{min-height:92svh;} .hero-meta{padding:0 20px;font-size:8px;letter-spacing:.18em;}
-  .hero-mark{display:none;} .hero .btnrow{flex-direction:column;} .hero .btn{width:100%;justify-content:center;}
+  .hero-mark{display:none;} .hero .btnrow{flex-direction:column;align-items:center;gap:10px;} .hero .btn{width:auto;min-width:200px;justify-content:center;}
 }
 
 .mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);}
@@ -999,6 +1001,7 @@ section.block{border-top:1px solid rgba(233,228,216,.14)!important;padding:128px
    <div class="hero-copy">
     <p class="eyebrow">A Private Members Club</p>
     <h1>Silenzio</h1>
+        <p class="lead">We built businesses that run without us, so our hours, our address and our money are our own. We travel, we speak, we invest, and we live well doing it.</p>
     <div class="btnrow" style="margin-top:26px;">
       <a href="#/waitlist" class="btn solid">Join the waitlist</a>
       <a href="#/club" class="btn ghost">Le Club</a>
@@ -1023,7 +1026,7 @@ section.block{border-top:1px solid rgba(233,228,216,.14)!important;padding:128px
 
 <section class="block" id="h-life">
   <div class="wrap life">
-    <p class="kicker"><span class="n">( I )</span> The Life</p>
+    <p class="kicker"><span class="n">I</span> The Life</p>
     <h2 class="title" style="max-width:18ch;">Silenzio is a way of living.</h2>
     <p class="lede" style="max-width:720px;">Tulum, the trips, the dinners, the body, the standard.</p>
     <div class="lgrid">
@@ -1035,13 +1038,13 @@ section.block{border-top:1px solid rgba(233,228,216,.14)!important;padding:128px
       <a class="lt" href="#/courses" style="background-image:var(--lc-europe);"><span class="lc"><span class="lk">Rich</span><span class="lh">Method</span><span class="ls">The company that pays for all of it, and the courses that teach it.</span></span></a>
     </div>
       <div class="lbridge">
-      <p class="kicker" style="justify-content:center;"><span class="n">( II )</span> Le Club &middot; Coming soon</p>
+      <p class="kicker" style="justify-content:center;"><span class="n">II</span> Le Club &middot; Coming soon</p>
       <h3>The members club. Private, by referral.</h3>
       <p>By referral only. A membership in its own right.</p>
       <a href="#/waitlist?d=club" class="btn solid">Join the waitlist</a>
     </div>
     <div class="lbridge">
-      <p class="kicker" style="justify-content:center;"><span class="n">( III )</span> Method</p>
+      <p class="kicker" style="justify-content:center;"><span class="n">III</span> Method</p>
       <h3>And we teach how it is built.</h3>
       <p>Freedom of time, place and money, built on a business that runs without you. Separate from Le Club.</p>
       <a href="#/courses" class="btn ghost">See the courses &rarr;</a>
@@ -1161,7 +1164,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
 <section class="block comingsec">
 <div class="coming">
   <div class="cwrap">
-    <div class="chead"><div class="ix">( Coming up )</div></div>
+    <div class="chead"><div class="ix">Coming up</div></div>
     <div class="cgrid"><a class="ci" href="#/club#locations"><span class="ck">The Trips</span><span class="ct">Coachella &middot; Monaco &middot; Ibiza &middot; Bali</span><span class="cm">Members only.</span><span class="cg">See where &rarr;</span></a><a class="ci" href="#/waitlist?d=club"><span class="ck">Seats</span><span class="ct">Waitlist only</span><span class="cm">Fifty in total, by referral.</span><span class="cg">Request access &rarr;</span></a></div>
   </div>
 </div>
@@ -1206,10 +1209,10 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <h2 class="title" style="max-width:16ch;">How the door works.</h2>
     <p class="lede" style="max-width:720px;">Waitlist only. By referral.</p>
     <div class="hsteps" style="max-width:920px;">
-      <div><div class="ix">( 01 )</div><h3>Join the waitlist.</h3><p>Your name, what you have built, and who referred you. Two minutes.</p><a href="#/waitlist?d=club" class="claimlink">Join the waitlist &rarr;</a></div>
-      <div><div class="ix">( 02 )</div><h3>A conversation.</h3><p>With James, or someone close to him.</p></div>
-      <div><div class="ix">( 03 )</div><h3>A reference.</h3><p>A member vouches for you. If you know no one yet, the conversation is where that begins.</p></div>
-      <div><div class="ix">( 04 )</div><h3>The invitation.</h3><p>The agreement, the Code and the deposit. Then your seat, the trip dates and the private chat.</p></div>
+      <div><div class="ix">01</div><h3>Join the waitlist.</h3><p>Your name, what you have built, and who referred you. Two minutes.</p><a href="#/waitlist?d=club" class="claimlink">Join the waitlist &rarr;</a></div>
+      <div><div class="ix">02</div><h3>A conversation.</h3><p>With James, or someone close to him.</p></div>
+      <div><div class="ix">03</div><h3>A reference.</h3><p>A member vouches for you. If you know no one yet, the conversation is where that begins.</p></div>
+      <div><div class="ix">04</div><h3>The invitation.</h3><p>The agreement, the Code and the deposit. Then your seat, the trip dates and the private chat.</p></div>
     </div>
     <p class="scarce" style="margin-top:22px;">As a guide: a business you own doing seven figures a year, or the equivalent in what you've built. Not for a first venture. Fifty seats in total.</p>
     <div class="house" style="max-width:720px;margin-top:48px;">
@@ -1872,17 +1875,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
 
     <div class="grid3" style="margin-top:52px;background:none;border:0;gap:12px;">
       <div class="cell" style="border:1px solid rgba(202,175,134,.32);border-radius:16px;background:var(--bg-2);">
-        <div class="ix">( The schedule )</div>
+        <div class="ix">The schedule</div>
         <h3 style="font-size:24px;margin-top:12px;">Every day.</h3>
         <p style="color:var(--soft);font-size:15px;margin-top:10px;">One call a day for now, 9am Eastern. An hour, sometimes three: James stays as long as the questions keep coming. The link comes with your RSVP. Recordings go to everyone who RSVP'd.</p>
       </div>
       <div class="cell" style="border:1px solid rgba(202,175,134,.32);border-radius:16px;background:var(--bg-2);">
-        <div class="ix">( How it works )</div>
+        <div class="ix">How it works</div>
         <h3 style="font-size:24px;margin-top:12px;">Type it. He answers it.</h3>
         <p style="color:var(--soft);font-size:15px;margin-top:10px;">RSVP, get the link, join. Type your question; it shows up anonymous. James reads it and answers it live. You can just listen. You'll see how many people are on, never who.</p>
       </div>
       <div class="cell" style="border:1px solid rgba(202,175,134,.32);border-radius:16px;background:var(--bg-2);">
-        <div class="ix">( Then what )</div>
+        <div class="ix">Then what</div>
         <h3 style="font-size:24px;margin-top:12px;">You pick where you fit.</h3>
         <p style="color:var(--soft);font-size:15px;margin-top:10px;">On the call he walks through how we work with people. Most people know by the end: someone in their corner every week, one call on one problem, or not yet.</p>
       </div>
@@ -1965,7 +1968,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
     .pagecta .btnrow{justify-content:center;}
     </style>
     <div style="margin-top:56px;">
-      <div class="ix">( Who we help )</div>
+      <div class="ix">Who we help</div>
       <h3 style="font-size:30px;margin-top:12px;line-height:1.15;max-width:22ch;color:var(--bright);">Six kinds of people ask us how. Each one has a course.</h3>
       <div class="grid3" style="margin-top:22px;">
       <div class="cell"><div class="ix">01</div><h3>Anyone who wants to sell</h3><p>Calls, email, follow-up and the close.</p></div>
@@ -2109,7 +2112,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <div><b>Either way.</b><span>AI goes to work inside your business, so you&rsquo;re the one using it &mdash; not the one it replaces.</span></div>
     </div>
     <div class="pcrow" style="margin-top:14px;border-style:solid;">
-      <div class="ix">( On AI )</div>
+      <div class="ix">On AI</div>
       <p><b style="color:var(--bright);font-weight:400;">You&rsquo;re right to worry about it.</b> Jobs get replaced. Owners don&rsquo;t &mdash; they put it to work. My company runs on it: the CRM, the follow-ups, the reporting, the writing. I&rsquo;ll install the same in yours. The safest place to stand when AI comes for the jobs is owning the business that uses it.</p>
     </div>
 
@@ -2138,7 +2141,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
     </style>
     <div class="pcgrid">
       <div class="pc lead">
-        <div class="ix">( With James &middot; six months )</div>
+        <div class="ix">With James &middot; six months</div>
         <h3>I do with you what I did with him.</h3>
         <p class="pcsub">For anyone who wants a company of their own and is hungry enough to build it. You don&rsquo;t need a business yet. You need to want one.</p>
         <ul>
@@ -2158,7 +2161,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <div><b>III &middot; Months 5&ndash;6. You step out.</b><span>Managers installed. It runs without you in the room. Then you go and live.</span></div>
     </div>
     <div class="pcrow">
-      <div class="ix">( Partner )</div>
+      <div class="ix">Partner</div>
       <p><b style="color:var(--bright);font-weight:400;">James in the business. Cash, plus equity.</b> A retainer as the floor; equity comes on top, never instead. Vesting, a cliff, a real agreement. He says no far more than yes.</p>
       <a href="#/apply?s=partner" class="btn ghost">Offer equity</a>
     </div>
@@ -2234,9 +2237,9 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <h2 class="title" style="max-width:16ch;">Or just one call.</h2>
     <p class="lede" style="max-width:720px;">One problem, one hour, one answer. James takes the business apart with you on the call and hands you the ranked fix list, written up. No commitment. Any time something's on fire.</p>
     <div class="hsteps" style="max-width:920px;">
-      <div><div class="ix">( 01 )</div><h3>Book it.</h3><p>Pay once. You land on the intake straight after, and pick the time.</p></div>
-      <div><div class="ix">( 02 )</div><h3>Bring the numbers.</h3><p>The problem, in as much detail as you can. Revenue, team, what you've tried.</p></div>
-      <div><div class="ix">( 03 )</div><h3>Leave with the fix.</h3><p>What's costing you money, and the order to fix it in. Written up.</p></div>
+      <div><div class="ix">01</div><h3>Book it.</h3><p>Pay once. You land on the intake straight after, and pick the time.</p></div>
+      <div><div class="ix">02</div><h3>Bring the numbers.</h3><p>The problem, in as much detail as you can. Revenue, team, what you've tried.</p></div>
+      <div><div class="ix">03</div><h3>Leave with the fix.</h3><p>What's costing you money, and the order to fix it in. Written up.</p></div>
     </div>
     <div class="btnrow" style="margin-top:30px;">
       <a href="https://buy.stripe.com/8x214oaIX9fu3Ve4OU1ZS0A" target="_blank" rel="noopener" class="btn solid">Book the Consult</a>
@@ -2487,16 +2490,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.23 · December 16, 2026</span></span>
+  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.24 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, and we keep written backing for every figure we publish &mdash; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.23 · December 16, 2026</div>
-<style>.vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
+<div class="vtag" aria-hidden="true">v2.24 · December 16, 2026</div>
+<style>@media (max-width:760px){.vtag{display:none!important}}
+.vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.23 · December 16, 2026';
+const VER='v2.24 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3316,12 +3320,12 @@ window.__x5mapView='globe';
 
 
 (function(){var GL=window.__x15gl;if(!GL)return;GL.S.zt=0.8;GL.S.zc=0.8;
-function setup(cv){var root=cv.parentNode;root.classList.add('inl');var g=cv.getContext('2d'),run=false,t0=performance.now(),iz=0,RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function setup(cv){var root=cv.parentNode;root.classList.add('inl');var g=cv.getContext('2d'),run=false,t0=performance.now(),iz=0,fz=0,fd=0,RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function frame(){if(!run)return;var D=Math.min(window.devicePixelRatio||1,2),W=cv.clientWidth,H=cv.clientHeight;if(!W||!H){requestAnimationFrame(frame);return}
 var pw=Math.round(W*D),ph=Math.round(H*D);if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph}
-if(iz){var k=Math.min(1,(performance.now()-iz)/2600),e=1-Math.pow(1-k,3),z=3.4+(0.8-3.4)*e;GL.S.zt=GL.S.zc=z;if(k>=1)iz=0}
+if(fz){var fk=Math.min(1,(performance.now()-fz)/3200),fe=1-Math.pow(1-fk,3);cv.style.opacity=fe.toFixed(3);if(GL.S.lon!==null)GL.S.lon-=(1-fe)*0.45;if(fk>=1){fz=0;cv.style.opacity=''}}
 g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);g.globalAlpha=1;try{GL.draw(g,W,H,(performance.now()-t0)/1000,true,cv,root)}catch(e){}g.globalAlpha=1;requestAnimationFrame(frame)}
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!run){run=true;if(!RM&&root.id==='h-globe'){iz=performance.now();GL.S.zt=GL.S.zc=3.4}/* nozoom1216 Jay: only the home globe zooms in */requestAnimationFrame(frame)}else if(!v)run=false},{threshold:0.25}).observe(cv)}else{run=true;requestAnimationFrame(frame)}}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!run){run=true;if(!RM&&!fd&&root.id==='h-globe'){fd=1;fz=performance.now();cv.style.opacity='0'}/* nozoom1216b Jay: no zoom on any globe; home fades in once */requestAnimationFrame(frame)}else if(!v)run=false},{threshold:0.25}).observe(cv)}else{run=true;requestAnimationFrame(frame)}}
 var cs=document.querySelectorAll('canvas.sz-globe');for(var i=0;i<cs.length;i++)setup(cs[i]);
 var ly=window.scrollY||0;window.addEventListener('scroll',function(){var y=window.scrollY||0,d=y-ly;ly=y;if(GL.S.lon!==null)GL.S.lon-=d*0.05},{passive:true});
 })();
