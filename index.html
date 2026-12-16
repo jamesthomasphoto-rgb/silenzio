@@ -1306,6 +1306,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <div class="btnrow" style="margin-top:30px;">
       <a href="#/waitlist?d=club" class="btn solid">Join the waitlist</a>
     </div>
+    <p class="tlf">Time<i>&middot;</i>Location<i>&middot;</i>Financial<b>Freedom</b></p>
     <p class="price-note">Waitlist only, by referral. A deposit and a payment schedule are arranged on the call; the cancellation window and every other term are in the agreement you sign before the seat is yours. A member may bring a non-member to one dinner.</p>
   </div>
 </section>
@@ -1314,6 +1315,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <h2>Le Club</h2>
     <p>Coming soon. Waitlist only, by referral.</p>
     <div class="btnrow"><a href="#/waitlist?d=club" class="btn solid">Join the waitlist</a></div>
+    <p class="tlf">Time<i>&middot;</i>Location<i>&middot;</i>Financial<b>Freedom</b></p>
     
   </div>
 </section>
@@ -1474,8 +1476,9 @@ section.block.comingsec{padding:96px 0 148px!important;}
   <div class="art art-knight"></div>
   <div class="wrap">
     <p class="lbl">( What we do )</p>
+    <p class="mh-mission">Own your time, your place and your money. That is true wealth.</p>
     <h1>A company that pays for the life you want.</h1>
-    <p class="mh-sub"><span class="hl">Freedom of money, place and time.</span> At its core, drop servicing: a service company you own, delivered by approved people and run by managers, systems and AI, while you live anywhere. The target is six figures a month. Six months with James, every step shown.</p>
+    <p class="mh-sub"><span class="hl">Method is how it is built.</span> Drop servicing, done properly: a service company you own, delivered by approved people and run by systems and AI, while you live anywhere. Six months with James, every step shown. Six figures a month is the target.</p>
     <div class="btnrow" style="margin-top:28px;">
       <a href="#/apply?s=james" class="btn solid">Apply</a>
       <a href="#/mentorship#method" class="btn ghost">The six months</a>
@@ -2415,16 +2418,16 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.14 · December 16, 2026</span></span>
+  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.15 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, and we keep written backing for every figure we publish &mdash; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.14 · December 16, 2026</div>
+<div class="vtag" aria-hidden="true">v2.15 · December 16, 2026</div>
 <style>.vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.14 · December 16, 2026';
+const VER='v2.15 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -2631,5 +2634,11 @@ showView('home','');route();
 .rotation-list .rot-grp{font-family:var(--mono,ui-monospace,monospace);font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);padding:30px 0 12px;border-bottom:1px solid var(--line)}
 .rotation-list .rot-grp:first-child{padding-top:18px}
 .rot-row .rot-geo{font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+<style>
+.tlf{font-family:var(--mono,ui-monospace,monospace);font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)!important;margin:16px auto 0!important;text-align:center;max-width:none!important}
+.tlf i{font-style:normal;color:var(--gold);margin:0 10px}
+.tlf b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:19px;letter-spacing:.04em;text-transform:none;color:var(--gold);margin-top:8px}
+.mhero .mh-mission{font-family:var(--serif);font-style:italic;color:var(--gold)!important;font-size:clamp(17px,1.8vw,21px)!important;margin:0 0 14px!important;max-width:none!important}
 </style>
 </body></html>
