@@ -999,8 +999,7 @@ section.block{border-top:1px solid rgba(233,228,216,.14)!important;padding:128px
    <div class="hero-copy">
     <p class="eyebrow">A Private Members Club</p>
     <h1>Silenzio</h1>
-        <p class="lead">We built businesses that run without us, so our hours, our address and our money are our own. We travel, we speak, we invest, and we live well doing it.</p>
-    <div class="btnrow">
+    <div class="btnrow" style="margin-top:26px;">
       <a href="#/waitlist" class="btn solid">Join the waitlist</a>
       <a href="#/club" class="btn ghost">Le Club</a>
     </div>
@@ -1105,7 +1104,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <div class="founder-txt">
         <p class="kicker">Founded by</p>
         <h2 class="title" style="max-width:12ch;">James Thomas.</h2>
-        <p class="lede">Marine. Photographer. Founder of THOMAS&reg;, a national agency he built to run without him. He teaches how it was done. Le Club is where those who have done the same gather.</p>
+        <p class="lede">Marine. Director. Founder of THOMAS&reg;, a national agency he built to run without him. He teaches how it was done. Le Club is where those who have done the same gather.</p>
         <div class="btnrow" style="margin-top:26px;"><a href="#/james" class="btn ghost">Read the story &rarr;</a></div>
       </div>
     </div>
@@ -1249,6 +1248,11 @@ section.block.comingsec{padding:96px 0 148px!important;}
 .loc-tiles figcaption{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;font-family:var(--caps);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--bright)}
 .loc-tiles figcaption small{display:block;font-size:10px;letter-spacing:.14em;color:var(--soft);margin-top:4px;text-transform:none}
 @media(max-width:700px){.loc-tiles{grid-template-columns:1fr 1fr}}
+.loc-tiles figure.lt-basel{grid-column:1/-1;aspect-ratio:auto;min-height:210px;background-color:var(--bg-2);border:1px solid var(--line);background-image:linear-gradient(rgba(202,175,134,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(202,175,134,.07) 1px,transparent 1px);background-size:56px 56px;background-position:center}
+.loc-tiles figure.lt-basel::after{background:radial-gradient(90% 120% at 50% 50%,transparent 40%,rgba(26,26,24,.7))}
+.lt-basel .lb-big{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);z-index:1;font-family:var(--serif);font-style:italic;font-size:clamp(40px,7vw,84px);line-height:1;color:var(--bright);white-space:nowrap;letter-spacing:-.01em}
+.lt-basel .lb-geo{position:absolute;right:16px;top:14px;z-index:1;font-family:var(--mono,ui-monospace,monospace);font-size:9.5px;letter-spacing:.2em;color:var(--gold)}
+@media(max-width:700px){.loc-tiles figure.lt-basel{min-height:170px}.lt-basel .lb-geo{left:14px;right:auto}}
 .rot-row .rot-geo{font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;color:var(--soft)}
 .mis-four{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .mis-four li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -1271,6 +1275,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <figure data-bg="--lc-tulum"><figcaption>Tulum<small>Coming soon</small></figcaption></figure>
       <figure data-bg="--lc-la"><figcaption>Los Angeles<small>Coming soon</small></figcaption></figure>
       <figure data-bg="--lc-coachella"><figcaption>Coachella<small>Coming soon</small></figcaption></figure>
+      <figure class="lt-basel"><span class="lb-geo">25.7907&deg; N &middot; 80.1300&deg; W</span><span class="lb-big">Art Basel</span><figcaption>Miami &middot; Art Basel<small>Coming soon</small></figcaption></figure>
     </div>
     <div id="c-globe" aria-hidden="true"><canvas class="sz-globe"></canvas></div>
     <div class="rotation-list">
@@ -1281,16 +1286,27 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <div class="rot-row"><div class="mark-lab"><span class="mnum">IV</span></div><div class="rot-name">Amalfi Coast</div><div class="rot-geo">40.6281° N · 14.4850° E</div><div class="rot-when">Coming soon</div></div>
       <div class="rot-row"><div class="mark-lab"><span class="mnum">V</span></div><div class="rot-name">Capri</div><div class="rot-geo">40.5532° N · 14.2222° E</div><div class="rot-when">Coming soon</div></div>
       <div class="rot-row"><div class="mark-lab"><span class="mnum">VI</span></div><div class="rot-name">Lake Como</div><div class="rot-geo">46.0160° N · 9.2572° E</div><div class="rot-when">Coming soon</div></div>
-      <div class="rot-row"><div class="mark-lab"><span class="mnum">VII</span></div><div class="rot-name">Paris</div><div class="rot-geo">48.8566° N · 2.3522° E</div><div class="rot-when">Coming soon</div></div>
-      <div class="rot-row"><div class="mark-lab"><span class="mnum">VIII</span></div><div class="rot-name">London</div><div class="rot-geo">51.5072° N · 0.1276° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">VII</span></div><div class="rot-name">The Alps</div><div class="rot-geo">46.0207° N · 7.7491° E</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">VIII</span></div><div class="rot-name">Paris</div><div class="rot-geo">48.8566° N · 2.3522° E</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">IX</span></div><div class="rot-name">London</div><div class="rot-geo">51.5072° N · 0.1276° W</div><div class="rot-when">Coming soon</div></div>
       <div class="rot-grp">Middle East</div>
-      <div class="rot-row"><div class="mark-lab"><span class="mnum">IX</span></div><div class="rot-name">Dubai</div><div class="rot-geo">25.2048° N · 55.2708° E</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">X</span></div><div class="rot-name">Dubai</div><div class="rot-geo">25.2048° N · 55.2708° E</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-grp">Africa</div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XI</span></div><div class="rot-name">Cape Town</div><div class="rot-geo">33.9249° S · 18.4241° E</div><div class="rot-when">Coming soon</div></div>
       <div class="rot-grp">Asia</div>
-      <div class="rot-row"><div class="mark-lab"><span class="mnum">X</span></div><div class="rot-name">Bali</div><div class="rot-geo">8.4095° S · 115.1889° E</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XII</span></div><div class="rot-name">Bali</div><div class="rot-geo">8.4095° S · 115.1889° E</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XIII</span></div><div class="rot-name">Tokyo</div><div class="rot-geo">35.6762° N · 139.6503° E</div><div class="rot-when">Coming soon</div></div>
       <div class="rot-grp">Americas</div>
-      <div class="rot-row"><div class="mark-lab"><span class="mnum">XI</span></div><div class="rot-name">Tulum</div><div class="rot-geo">20.2114° N · 87.4654° W</div><div class="rot-when">Coming soon</div></div>
-      <div class="rot-row"><div class="mark-lab"><span class="mnum">XII</span></div><div class="rot-name">Los Angeles</div><div class="rot-geo">34.0522° N · 118.2437° W</div><div class="rot-when">Coming soon</div></div>
-      <div class="rot-row"><div class="mark-lab"><span class="mnum">XIII</span></div><div class="rot-name">Coachella</div><div class="rot-geo">33.6803° N · 116.1739° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XIV</span></div><div class="rot-name">Tulum</div><div class="rot-geo">20.2114° N · 87.4654° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XV</span></div><div class="rot-name">Mexico City</div><div class="rot-geo">19.4326° N · 99.1332° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XVI</span></div><div class="rot-name">Miami, Art Basel</div><div class="rot-geo">25.7907° N · 80.1300° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XVII</span></div><div class="rot-name">New York City</div><div class="rot-geo">40.7128° N · 74.0060° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XVIII</span></div><div class="rot-name">Rio de Janeiro</div><div class="rot-geo">22.9068° S · 43.1729° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XIX</span></div><div class="rot-name">Los Angeles</div><div class="rot-geo">34.0522° N · 118.2437° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XX</span></div><div class="rot-name">Coachella</div><div class="rot-geo">33.6803° N · 116.1739° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XXI</span></div><div class="rot-name">Las Vegas</div><div class="rot-geo">36.1699° N · 115.1398° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XXII</span></div><div class="rot-name">Denver</div><div class="rot-geo">39.7392° N · 104.9903° W</div><div class="rot-when">Coming soon</div></div>
+      <div class="rot-row"><div class="mark-lab"><span class="mnum">XXIII</span></div><div class="rot-name">Hawaii</div><div class="rot-geo">20.7984° N · 156.3319° W</div><div class="rot-when">Coming soon</div></div>
     </div>
     <p class="scarce" style="margin-top:18px;">Four trips a year &middot; members only</p>
     <div class="btnrow" style="margin-top:30px;"><a href="#/waitlist?d=club" class="btn ghost">Join the waitlist</a></div>
@@ -1380,7 +1396,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
   <div class="txt">
     <p class="eyebrow">Founded by</p>
     <h1>James<br><em>Thomas.</em></h1>
-    <p class="roles"><span>Marine</span><span>Photographer</span><span>Founder</span><span>Mentor</span><span>Tulum</span></p>
+    <p class="roles"><span>Marine</span><span>Director</span><span>Founder</span><span>Mentor</span><span>Tulum</span></p>
     <p class="lede">He built a company that runs without him. SILENZIO is what he&rsquo;s building now.</p>
   </div>
 </section>
@@ -1508,6 +1524,13 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <a href="#/apply?s=james" class="btn solid">Apply</a>
       <a href="#/mentorship#method" class="btn ghost">The six months</a>
     </div>
+  </div>
+</section>
+
+<section class="mrule" id="m-own">
+  <div class="wrap">
+    <p class="mrule-q">We built businesses that run without us, so our hours, our address and our money are our own.</p>
+    <p class="mrule-sub">We travel, we speak, we invest, and we live well doing it.</p>
   </div>
 </section>
 
@@ -2456,16 +2479,16 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.21 · December 16, 2026</span></span>
+  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.22 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, and we keep written backing for every figure we publish &mdash; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.21 · December 16, 2026</div>
+<div class="vtag" aria-hidden="true">v2.22 · December 16, 2026</div>
 <style>.vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.21 · December 16, 2026';
+const VER='v2.22 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -2753,7 +2776,17 @@ window.__x5mapView='globe';
     { n: 'DUBAI', lat: 25.20, lon: 55.27, tz: 'Asia/Dubai', al: 'r', dy: 0 },
     { n: 'BALI', lat: -8.65, lon: 115.22, tz: 'Asia/Makassar', al: 'r', dy: 0 },
     { n: 'LOS ANGELES', lat: 34.05, lon: -118.24, tz: 'America/Los_Angeles', al: 'l', dy: 4 },
-    { n: 'COACHELLA', lat: 33.68, lon: -116.17, tz: 'America/Los_Angeles', al: 'r', dy: -4 }
+    { n: 'COACHELLA', lat: 33.68, lon: -116.17, tz: 'America/Los_Angeles', al: 'r', dy: -4 },
+    { n: 'LAS VEGAS', lat: 36.17, lon: -115.14, tz: 'America/Los_Angeles', al: 'r', dy: -12 },
+    { n: 'DENVER', lat: 39.74, lon: -104.99, tz: 'America/Denver', al: 'r', dy: -4 },
+    { n: 'HAWAII', lat: 20.80, lon: -156.33, tz: 'Pacific/Honolulu', al: 'r', dy: 0 },
+    { n: 'MEXICO CITY', lat: 19.43, lon: -99.13, tz: 'America/Mexico_City', al: 'l', dy: 6 },
+    { n: 'MIAMI', lat: 25.79, lon: -80.13, tz: 'America/New_York', al: 'r', dy: 0 },
+    { n: 'NEW YORK', lat: 40.71, lon: -74.01, tz: 'America/New_York', al: 'r', dy: -4 },
+    { n: 'RIO DE JANEIRO', lat: -22.91, lon: -43.17, tz: 'America/Sao_Paulo', al: 'r', dy: 0 },
+    { n: 'CAPE TOWN', lat: -33.92, lon: 18.42, tz: 'Africa/Johannesburg', al: 'r', dy: 0 },
+    { n: 'TOKYO', lat: 35.68, lon: 139.65, tz: 'Asia/Tokyo', al: 'r', dy: 0 },
+    { n: 'THE ALPS', lat: 46.02, lon: 7.75, tz: 'Europe/Zurich', al: 'l', dy: 10 }
   ];
   var mask = null;
   function getMask() {
@@ -2834,18 +2867,31 @@ window.__x5mapView='globe';
   var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
   var C = {
     MCO: [43.74, 7.42], IBZ: [38.91, 1.43], MAR: [36.51, -4.88], AMF: [40.63, 14.49], CAP: [40.55, 14.22], COMO: [46.02, 9.26],
-    PAR: [48.86, 2.35], LON: [51.51, -0.13], DXB: [25.20, 55.27], BALI: [-8.65, 115.22], TUL: [20.21, -87.47], LA: [34.05, -118.24], COA: [33.68, -116.17]
+    PAR: [48.86, 2.35], LON: [51.51, -0.13], DXB: [25.20, 55.27], BALI: [-8.65, 115.22], TUL: [20.21, -87.47], LA: [34.05, -118.24], COA: [33.68, -116.17], LAS: [36.17, -115.14], DEN: [39.74, -104.99], HNL: [20.80, -156.33], MEX: [19.43, -99.13], MIA: [25.79, -80.13], NYC: [40.71, -74.01], RIO: [-22.91, -43.17], CPT: [-33.92, 18.42], TYO: [35.68, 139.65], ALP: [46.02, 7.75],
+    MOW: [55.76, 37.62], IST: [41.01, 28.98], MAD: [40.42, -3.70], BER: [52.52, 13.40], ROM: [41.90, 12.50], REY: [64.15, -21.94],
+    CAI: [30.04, 31.24], LOS: [6.52, 3.38], NBO: [-1.29, 36.82], JNB: [-26.20, 28.05], CMN: [33.57, -7.59], DEL: [28.61, 77.21], BOM: [19.08, 72.88],
+    SIN: [1.35, 103.82], HKG: [22.32, 114.17], BKK: [13.76, 100.50], SEL: [37.57, 126.98], SHA: [31.23, 121.47], MNL: [14.60, 120.98],
+    SYD: [-33.87, 151.21], MEL: [-37.81, 144.96], PER: [-31.95, 115.86], AKL: [-36.85, 174.76], NAN: [-17.76, 177.44], PPT: [-17.53, -149.57],
+    GRU: [-23.55, -46.63], EZE: [-34.60, -58.38], LIM: [-12.05, -77.04], BOG: [4.71, -74.07], SCL: [-33.45, -70.67],
+    YYZ: [43.65, -79.38], ORD: [41.88, -87.63], YVR: [49.28, -123.12], SFO: [37.77, -122.42], ANC: [61.22, -149.90]
   };
   /* 12/11 Jay: "it can be like short, quick ones as well": quick hops on their own faster slots */
   var SH = [['MCO', 'IBZ'], ['LON', 'PAR'], ['AMF', 'COMO'], ['MAR', 'IBZ'], ['PAR', 'MCO'], ['LA', 'COA'], ['CAP', 'MCO'], ['LON', 'IBZ']];
   /* city pairs: spread across the world, no single hub, never across the map edge */
   /* 12/11 Jay: "I like kind of seeing it crisscross the whole world". 36 pairs, no hub; each slot picks the next route that crosses the screen, so phone (zoomed on home) still gets many */
-  var R = [['LA', 'LON'], ['TUL', 'IBZ'], ['LA', 'BALI'], ['DXB', 'BALI'], ['TUL', 'PAR'], ['LON', 'DXB'], ['LA', 'MCO'], ['TUL', 'LON'], ['IBZ', 'DXB'], ['COA', 'LON'], ['AMF', 'DXB'], ['LON', 'BALI'], ['TUL', 'MAR'], ['LA', 'PAR'], ['MCO', 'DXB'], ['COMO', 'BALI'], ['TUL', 'AMF'], ['LA', 'IBZ'], ['CAP', 'TUL'], ['PAR', 'BALI'], ['LA', 'DXB'], ['MAR', 'LA'], ['TUL', 'DXB'], ['COA', 'IBZ']];
+  var R = [['LA', 'LON'], ['TUL', 'IBZ'], ['LA', 'BALI'], ['DXB', 'BALI'], ['TUL', 'PAR'], ['LON', 'DXB'], ['LA', 'MCO'], ['TUL', 'LON'], ['IBZ', 'DXB'], ['COA', 'LON'], ['AMF', 'DXB'], ['LON', 'BALI'], ['TUL', 'MAR'], ['LA', 'PAR'], ['MCO', 'DXB'], ['COMO', 'BALI'], ['TUL', 'AMF'], ['LA', 'IBZ'], ['CAP', 'TUL'], ['PAR', 'BALI'], ['LA', 'DXB'], ['MAR', 'LA'], ['TUL', 'DXB'], ['COA', 'IBZ'], ['NYC', 'LON'], ['MIA', 'PAR'], ['CPT', 'DXB'], ['TYO', 'LA'], ['RIO', 'LON'], ['MEX', 'MAR'], ['HNL', 'LA'], ['NYC', 'IBZ'], ['TYO', 'BALI'], ['CPT', 'LON'], ['MIA', 'TUL'], ['ALP', 'LON'], ['DEN', 'NYC'], ['LAS', 'MIA'], ['TUL', 'NYC'], ['RIO', 'MIA'], ['CPT', 'RIO'], ['CPT', 'BALI'], ['CPT', 'NYC'], ['TYO', 'HNL'], ['TYO', 'DXB'], ['TYO', 'LON'], ['NYC', 'PAR'], ['NYC', 'DXB'], ['MIA', 'LON'], ['MEX', 'PAR'], ['MEX', 'TYO'], ['DEN', 'LON'], ['LAS', 'LON'], ['LAS', 'TYO'], ['ALP', 'DXB'], ['ALP', 'NYC'], ['RIO', 'DXB'], ['RIO', 'LA'], ['HNL', 'BALI'], ['BALI', 'TYO'], ['MCO', 'NYC'], ['IBZ', 'MIA'], ['MAR', 'NYC'], ['COMO', 'MIA'], ['HNL', 'NYC'], ['DEN', 'TYO'], ['CPT', 'MIA'], ['ALP', 'LA']];
   /* fav1212 Jay (voice 12/12): "I like going to Bali and Ibiza and London, and CDMX, LA, Jupiter, Miami": half the planes fly only between these */
-  var FAV = [['LA', 'LON'], ['TUL', 'IBZ'], ['LON', 'BALI'], ['TUL', 'LON'], ['LA', 'BALI'], ['IBZ', 'DXB'], ['TUL', 'MCO'], ['LA', 'MCO'], ['DXB', 'BALI'], ['TUL', 'AMF']];
+  var FAV = [['LA', 'LON'], ['TUL', 'IBZ'], ['LON', 'BALI'], ['TUL', 'LON'], ['LA', 'BALI'], ['IBZ', 'DXB'], ['TUL', 'MCO'], ['LA', 'MCO'], ['DXB', 'BALI'], ['TUL', 'AMF'], ['NYC', 'LON'], ['MIA', 'TUL'], ['TYO', 'LA']];
   /* longonly1212 Jay (voice 12/12): "no short flights in the map": every route under 4,000 km is dropped, only world-crossing flights stay */
   var KM = function (r) { var a = C[r[0]], b = C[r[1]], rad = Math.PI / 180, dl = (b[0] - a[0]) * rad, dn = (b[1] - a[1]) * rad, h = Math.sin(dl / 2) * Math.sin(dl / 2) + Math.cos(a[0] * rad) * Math.cos(b[0] * rad) * Math.sin(dn / 2) * Math.sin(dn / 2); return 12742 * Math.asin(Math.sqrt(h)); };
   R = R.filter(function (r) { return KM(r) >= 4000; }); FAV = FAV.filter(function (r) { return KM(r) >= 4000; });
+  /* even1216 Jay (voice 12/16): planes covering every region, even amount of flying in even directions: balanced network, each city up to 3 routes in different headings */
+  (function () { var K = Object.keys(C), deg = {}, out = [], seen = {}; K.forEach(function (k) { deg[k] = 0; });
+    function br(a, b) { var A = C[a], B = C[b], r = Math.PI / 180, y = Math.sin((B[1] - A[1]) * r) * Math.cos(B[0] * r), x = Math.cos(A[0] * r) * Math.sin(B[0] * r) - Math.sin(A[0] * r) * Math.cos(B[0] * r) * Math.cos((B[1] - A[1]) * r); return (Math.atan2(y, x) / r + 360) % 360; }
+    K.forEach(function (a) { var q = {}; out.forEach(function (r) { if (r[0] === a) q[Math.floor(br(a, r[1]) / 90)] = 1; if (r[1] === a) q[Math.floor(br(a, r[0]) / 90)] = 1; });
+      var cand = K.filter(function (b) { return b !== a && !seen[a + '|' + b]; }).map(function (b) { return [b, KM([a, b])]; }).filter(function (x) { return x[1] >= 4000 && x[1] <= 12500; }).sort(function (x, y) { return deg[x[0]] - deg[y[0]] || x[1] - y[1]; });
+      for (var i = 0; i < cand.length && deg[a] < 3; i++) { var b = cand[i][0], qd = Math.floor(br(a, b) / 90); if (q[qd] || deg[b] >= 4) continue; q[qd] = 1; seen[a + '|' + b] = seen[b + '|' + a] = 1; out.push([a, b]); deg[a]++; deg[b]++; } });
+    if (out.length > 20) R = out; })();
   var D = 22, T0 = 0, /* 12/11 5 AM Jay: slower, calmer (was 10) */ extra = [], lastDraw = 0, PICK = {};
   function onScr(v, proj, r, W, H) { var k = geo(v, proj, r[0], r[1], W), c = 0; [0, 0.25, 0.5, 0.75, 1].forEach(function (u) { var p = at(k, u); if (p[0] > 8 && p[0] < W - 8 && p[1] > 8 && p[1] < H - 8) c++; }); return c >= 2; }
   function pick(v, proj, W, H, s, n, S, L) { L = L || R; var key = s + ':' + n; if (PICK[s] && PICK[s].key === key) return PICK[s].r; var used = {}; Object.keys(PICK).forEach(function (q) { if (q !== String(s) && PICK[q] && PICK[q].L === L) used[PICK[q].i] = 1; });
@@ -3065,13 +3111,14 @@ window.__x5mapView='globe';
     g.save(); g.lineCap = 'round'; g.lineWidth = W < 560 ? 0.6 : 0.7; g.strokeStyle = 'rgba(202,175,134,' + (0.1 * fadeAll).toFixed(3) + ')';
     NETL.forEach(function (r) { path(g, route(FL, r[0], r[1]), 0, 1); g.stroke(); }); g.restore();
     g.save(); g.lineCap = 'round';
+    var TCAP = W < 560 ? 28 : 56; if (TR.length > TCAP) TR.splice(0, TR.length - TCAP);
     for (var t = TR.length - 1; t >= 0; t--) { var e = TR[t], age = (now - e.at) / 1000; if (age > TLIFE) { TR.splice(t, 1); continue; }
       var al = 0.42 * (1 - age / TLIFE) * cl(age / 1.2 + 0.6) * fadeAll, rgb = e.gold ? '202,175,134' : '202,175,134', rr = route(FL, e.a, e.b);
       g.lineWidth = W < 560 ? 2.2 : 3; g.strokeStyle = 'rgba(' + rgb + ',' + (al * 0.12).toFixed(3) + ')'; path(g, rr, 0, 1); g.stroke();
       g.lineWidth = W < 560 ? 0.7 : 0.9; g.strokeStyle = 'rgba(' + rgb + ',' + al.toFixed(3) + ')'; path(g, rr, 0, 1); g.stroke(); }
     g.restore();
-    var SL = W < 560 ? 4 : 6, D = FL.D;
-    for (var s = 0; s < SL; s++) { var tt = T + s * D / SL, n = Math.floor(tt / D), u = (tt % D) / D, rt = pick(FL, s, n, SL, s % 2 ? FL.R : FL.FAV);
+    var SL = W < 560 ? 14 : 24, D = FL.D;
+    for (var s = 0; s < SL; s++) { var tt = T + s * D / SL + ((s * 7919) % 97) / 97 * (D / SL) * 0.9, n = Math.floor(tt / D), u = (tt % D) / D, rt = pick(FL, s, n, SL, FL.R);
       if (n % 2) flight(g, FL, W, rt[1], rt[0], u, false, fadeAll); else flight(g, FL, W, rt[0], rt[1], u, false, fadeAll);
       land(s, n, n % 2 ? rt[1] : rt[0], n % 2 ? rt[0] : rt[1], false, now); }
     for (var x = FL.extra.length - 1; x >= 0; x--) { var ex = FL.extra[x], eu = (now - ex.at) / 1000 / D; if (eu >= 1) { TR.push({ a: ex.a, b: ex.b, gold: true, at: now }); FL.extra.splice(x, 1); continue; } flight(g, FL, W, ex.a, ex.b, eu, true, 1); }
@@ -3253,11 +3300,12 @@ window.__x5mapView='globe';
 
 
 (function(){var GL=window.__x15gl;if(!GL)return;GL.S.zt=0.8;GL.S.zc=0.8;
-function setup(cv){var root=cv.parentNode;root.classList.add('inl');var g=cv.getContext('2d'),run=false,t0=performance.now();
+function setup(cv){var root=cv.parentNode;root.classList.add('inl');var g=cv.getContext('2d'),run=false,t0=performance.now(),iz=0,RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function frame(){if(!run)return;var D=Math.min(window.devicePixelRatio||1,2),W=cv.clientWidth,H=cv.clientHeight;if(!W||!H){requestAnimationFrame(frame);return}
 var pw=Math.round(W*D),ph=Math.round(H*D);if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph}
+if(iz){var k=Math.min(1,(performance.now()-iz)/2600),e=1-Math.pow(1-k,3),z=3.4+(0.8-3.4)*e;GL.S.zt=GL.S.zc=z;if(k>=1)iz=0}
 g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);g.globalAlpha=1;try{GL.draw(g,W,H,(performance.now()-t0)/1000,true,cv,root)}catch(e){}g.globalAlpha=1;requestAnimationFrame(frame)}
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(frame)}else if(!v)run=false}).observe(cv)}else{run=true;requestAnimationFrame(frame)}}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!run){run=true;if(!RM){iz=performance.now();GL.S.zt=GL.S.zc=3.4}requestAnimationFrame(frame)}else if(!v)run=false},{threshold:0.25}).observe(cv)}else{run=true;requestAnimationFrame(frame)}}
 var cs=document.querySelectorAll('canvas.sz-globe');for(var i=0;i<cs.length;i++)setup(cs[i]);
 var ly=window.scrollY||0;window.addEventListener('scroll',function(){var y=window.scrollY||0,d=y-ly;ly=y;if(GL.S.lon!==null)GL.S.lon-=d*0.05},{passive:true});
 })();
