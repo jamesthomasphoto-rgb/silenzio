@@ -131,3 +131,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## Changelog: v2.56 (December 16) Mission Moon renamed Academy
 - Jay: Mission Moon and coaching are the same, "We could just call it academy." Every "Mission Moon" on the site is now "Academy": FAQ (buy without a call, payment plan), course list row 12 (now "Academy: All year. A live call with James every week..."), Vault line, waitlist dropdown and its d=mmyear preset, refund terms (two lines). Access card 02 text starts "All year." Prices and links unchanged. The Stripe checkout product name lives in Stripe, not on the site: not changed.
 - Outgoing v2.55 copied to backups branch archive/v2.55/index.html.
+
+## v2.57 (December 16, 2026)
+- Jay on call: "make the globe bigger... on the home screen loading." Home globe start radius raised (desktop min(bx/2*1.12, bb/2*1.45), was 0.97/1.18). Bigger on desktop and phone, no zoom, other globes unchanged, hero locked. Backup of v2.56 on backups branch archive/v2.56.
