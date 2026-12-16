@@ -2490,17 +2490,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.28 · December 16, 2026</span></span>
+  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.29 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, and we keep written backing for every figure we publish &mdash; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.28 · December 16, 2026</div>
+<div class="vtag" aria-hidden="true">v2.29 · December 16, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.28 · December 16, 2026';
+const VER='v2.29 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3382,4 +3382,29 @@ document.addEventListener('click',function(e){if(busy||e.defaultPrevented||e.but
 e.preventDefault();busy=true;cur.classList.add('vt-leave');setTimeout(function(){cur.classList.remove('vt-leave');busy=false;location.hash=h;},280);},true);
 })();
 </script>
+<style>/* pills1216b Jay: slimmer, more refined pills; serif caps; phone bar compact */
+html body .navlinks a.cta,html body .btn,html body .mobile a.mcta,html body .tbl-cta .btn.ghost{font-family:var(--serif)!important;font-size:11px!important;letter-spacing:.24em!important;font-weight:400!important;padding:12px 24px!important;line-height:1!important}
+html body .btn.solid,html body .navlinks a.cta{border-color:rgba(239,236,229,.75)!important}
+@media (max-width:700px){
+html body .navlinks a.cta,html body .btn,html body .mobile a.mcta,html body .tbl-cta .btn.ghost{font-size:10px!important;letter-spacing:.22em!important;padding:10px 18px!important;min-height:0!important}
+html body .hero .btn{min-width:172px}
+#stickycta .inner{padding:9px 16px calc(9px + env(safe-area-inset-bottom,0px))!important;justify-content:center!important}
+#stickycta .acts{width:auto!important;gap:8px!important}
+html body #stickycta .btn{flex:0 0 auto!important;padding:9px 16px!important;font-size:9.5px!important;letter-spacing:.2em!important}
+}
+/* globehint1216 Jay: quiet cue that the globe can be moved */
+#h-globe,#c-globe,.sz-horizon{position:relative}
+.sz-hint{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;font-family:var(--serif);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);opacity:0;pointer-events:none;z-index:3;transition:opacity 1.4s ease}
+.sz-hint svg{width:13px;height:13px;flex:none}
+.sz-hint.on{opacity:.6;transition-delay:1.6s}
+.sz-hint.gone{opacity:0!important;transition-delay:0s!important;transition-duration:.6s}
+#h-globe .sz-hint{bottom:34px}
+#c-globe .sz-hint{bottom:6px}
+.sz-horizon .sz-hint{top:18px}
+@media (max-width:700px){.sz-hint{font-size:9px;letter-spacing:.26em}#h-globe .sz-hint{bottom:22px}}
+</style>
+<script>/* globehint1216 */(function(){var touch=window.matchMedia&&matchMedia('(pointer:coarse)').matches;var ico='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M12.2 1.8v2.6H9.6"/></svg>';
+var rs=document.querySelectorAll('#h-globe,#c-globe,.sz-horizon');for(var i=0;i<rs.length;i++)(function(r){var h=document.createElement('span');h.className='sz-hint';h.innerHTML=ico+(touch?'Swipe to explore':'Drag to explore');r.appendChild(h);
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){h.classList.add('on');io.disconnect()}},{threshold:0.4});io.observe(r)}else h.classList.add('on');
+r.addEventListener('pointerdown',function(){h.classList.add('gone')},{passive:true})})(rs[i])})();</script>
 </body></html>
