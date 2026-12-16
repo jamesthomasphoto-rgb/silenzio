@@ -1,0 +1,69 @@
+# Silenzio site: handoff
+
+Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version replaces it)
+Current version: v2.35 (December 16, 2026)
+Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
+
+## Repo layout
+- `index.html`: the whole site, one file (HTML, CSS and JS inline). Hash routes: `#/home`, `#/club`, `#/mentorship` (Method), `#/courses`, `#/call`, `#/james`, `#/waitlist`, `#/legal`.
+- `404.html`: exact copy of `index.html` (GitHub Pages fallback so deep links work). Always ship both together.
+- `archive/vX/index.html`: every past version. Image paths there are rewritten to `../../img/` and `../../favicon.png`. `archive/index.html` lists them.
+- `img/`: all photos. `favicon.png`, `og.png`: icon and share image.
+- `preview/`: side previews (for example `preview/globe/`), not linked from the live site.
+- `.nojekyll`, `_redirects`: hosting files. Leave them.
+
+## How to ship
+1. Copy the live `index.html` to `archive/<old version>/index.html`, rewriting `url(img/` to `url(../../img/` and `"favicon.png"` to `"../../favicon.png"`.
+2. Make the small change in `index.html`.
+3. Bump the version label: it appears 3 times as `vX.XX · December 16` (title, footer and one more). Change all 3.
+4. Copy `index.html` to `404.html`.
+5. Commit to `main`. GitHub Pages deploys in about 30 to 60 seconds.
+6. Check it live at desktop and at phone width (about 390 to 500 px), every pass.
+
+Cache: on a desktop, reload with a cache buster like `?c=123#/home`. On Jay's iPhone home-screen icon, fully close the app and reopen it; if it still shows the old version, open the link in Safari with `?c=` and a new number, then re-add to the home screen.
+
+## Locked: home hero (change only on Jay's exact words)
+- Eyebrow: "A Private Members Club"
+- Title: "Silenzio"
+- Subline: "We built businesses that run without us. We travel, we speak, we invest, and we live well doing it."
+- Buttons: "Join the waitlist" and "Le Club"
+- Statue photo behind it.
+A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Before every push, check the hero block still matches it.
+
+## Rules from Jay (December 15 to 16)
+- Small targeted tweaks only. Never rewrite the site or invent new copy. His words are intent, not copy: say it better, in the brand voice, but change only what he names.
+- Keep the layout, photos, brand colors (#1A1A18, ivory #EFECE5, gold #CAAF86) and fonts (LMRoman serif and display, Playfair heads, IBM Plex Mono).
+- Nav order: Method, then Experience. Say "Method", never "The Method".
+- Le Club CTAs read "Join the waitlist". "Coming soon" only on locations, never at the top of Le Club.
+- Audiences: Method = founders, CEOs, people with a job, freelancers. Experience / Le Club = the wealthy, the lifestyle. Club = investors, people already successful.
+- Everything on desktop must also be on the phone. Check phone width every pass.
+
+### Current copy to keep
+- Mission (home, 2nd section), "mis·sion / ˈmɪʃ.ən / noun":
+  1. Time, location, financial freedom.
+  2. To keep learning, keep becoming, and do extraordinary things.
+  3. Among remarkable people, and invested alongside them.
+- Le Club definition, "Le Club / lə ˈklœb / noun": A private members club for founders, investors and builders. By referral, from the waitlist. The experience side of Silenzio: the houses, the tables and the trips, kept apart from Method.
+- Method definition, "Method / ˈmɛθ.əd / noun": A company that runs without you, and the way to build one. Taught by the people who built theirs. For founders and CEOs, freelancers, and anyone with a job who wants their time back.
+- Hours line lives on Method only (not the homepage): "We built businesses that run without us, so our hours, our address and our money are our own."
+- Founder line: "Marine. Founder, director, investor, sometimes host. THOMAS®, the national agency he built, runs without him. He teaches how it was done. Le Club is where those who have done the same gather."
+
+### Globes
+- Three globes: home `#h-globe`, Le Club `#c-globe`, Method `.sz-horizon`. Engine is `window.__x15gl` (globe view, planes, radar sweep).
+- No zoom on any globe (no pinch, no wheel, no zoom-out). Home globe fades in once.
+- Each page keeps its own globe view (different framing per page). The phone must show the same globe as desktop, scaled to fit.
+- Drag hint: gold fingertip sliding on a hairline track plus "Drag to explore" (desktop) or "Swipe to explore" (touch). Fades in when the globe is in view, goes away on first touch. CSS/JS marked `globehint1216`.
+- Sideways drag spins the globe; vertical swipes still scroll the page on phone.
+
+### Pills (buttons)
+- Slim serif caps: 11px, letter-spacing .24em, padding 12px 24px; on phone 10px, padding 10px 18px. Bottom sticky bar on phone is slim and centered. CSS marked `pills1216b` (needs `html body` specificity because an older global `!important` button rule sits earlier in the file).
+
+## Open list
+- Method globe on the phone: confirm it shows and is framed right.
+- Each page's own globe view on the phone (home, Le Club, Method).
+- Phone screenshot audit of every page, then fix what's off.
+- Duplicate course 13 in the courses list.
+- Spacing and fonts on phone (section gaps about 120px feel large, event rows gap, Vault card corners).
+- Tablet width check.
+- Globe previews in `preview/globe/`: Jay to pick one.
+- Clubs research (other members clubs, for reference).
