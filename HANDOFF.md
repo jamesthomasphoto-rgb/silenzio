@@ -123,3 +123,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Jay on call: 2.53 loaded slow, hero photo not showing. Hero photo (img/5d7fa5ffac6c.jpg) now preloaded first; Google Fonts no longer block the page from drawing; three heavy photos recompressed at the same paths (about 490 KB less).
 - "Four ways in" label is now "Access". Options went from four to three (Jay: coaching and Mission Moon are the same, call it Academy): 01 The course, 02 Academy (The Academy, all year; your course's group with a coach, and a live call with James every week), 03 One to one. Mission Moon is still named in the FAQ, prices, waitlist and legal text: not changed.
 - Outgoing v2.53 copied to the backups branch at archive/v2.53/index.html. Nothing published anywhere but the one link.
+
+## Changelog: v2.55 (December 16) home globe size
+- Jay on call: the home globe "should kind of start... pretty much filling that section." Home globe only: radius now min(half width x 0.97, half height x 1.18), so on wide screens it fills most of the section (top and bottom slightly cropped, sides of the circle still showing); phone size unchanged (width-limited). No zoom animation added. Other pages' globes untouched.
+- Outgoing v2.54 copied to backups branch archive/v2.54/index.html.
