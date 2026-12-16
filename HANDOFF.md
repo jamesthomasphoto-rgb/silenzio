@@ -6,9 +6,9 @@ Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5
 
 
 ## December 16, afternoon (Jay by voice, working session) — READ THIS FIRST, Duet
-Live = **v2.46** (main fa6bbea): "Dating & confidence" removed everywhere; Online business (drop servicing) moved to 01; new "Four ways in" 4-cell block above the course list on `#/courses` (class `grid3 g4`).
+Live = **v2.47** (main 5d87fd7). v2.46: "Dating & confidence" removed everywhere, Online business (drop servicing) first, "Four ways in" block. v2.47: `#/courses` rebuilt much simpler (about 1,170 words, was 1,720): one intro line + two jump buttons, "Who it's for" 6 cells, "Four ways in" 4 cells (One to one has Book a call to Private Coaching), "Every course" list in Jay's order with one-sentence rows, proof stats below the list, Vault card cut to one link. New `#products` section: GTA VI Clipping Agents pack $4.99 (live buy link, already selling), Run Your Company With AI Agents shown as "coming" (Jay said 11/25 it is not launched; its $97 link is NOT on the site until he says so), The CRM, and one "More packs" row. 404.html is a copy of index.html; keep them in step. v2.46 kept at archive/v2.46/.
 
-**In progress (Claude Code, local, not pushed yet): v2.47** = courses page made much simpler and clearer, digital products brought up to date. If you (Duet) edit `#/courses` before v2.47 lands, say so in this file so the two do not collide; always diff against the live commit.
+**Open for Jay (do not decide for him):** show the $97 AI agents pack as live or not; Agent Dojo Kit, The Closer, General AI Agents pack, $499 agents version, drop servicing / bootcamp / coaching products have no price or link on file so they are off the site; the old "Academy" crew row vs "Mission Moon = the Academy" (kept at the bottom of the list); Artists and Mastermind unchanged.
 
 **Jay's structure for the site (his words, structured; still being shaped, not final):**
 - Silenzio = the lifestyle brand that wraps everything.
