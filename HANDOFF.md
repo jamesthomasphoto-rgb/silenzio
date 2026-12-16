@@ -1,7 +1,7 @@
 # Silenzio site: handoff
 
 Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version replaces it)
-Current version: v2.38 (December 16, 2026)
+Current version: v2.39 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
 
 ## Repo layout
@@ -52,6 +52,8 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 - Three globes: home `#h-globe`, Le Club `#c-globe`, Method `.sz-horizon`. Engine is `window.__x15gl` (globe view, planes, radar sweep).
 - v2.36 (`steady1216`): site globes turn at one steady pace whenever in view. Scrolling does not turn them, the home fade-in has no extra spin, and a vertical swipe on a phone does not nudge them. "( The places )" label removed from the home globe.
 - v2.37 (`bighome1216`): home globe drawn 1.27x so it fills most of the screen with the rim still showing; canvas height 84vh desktop, min(112vw,72vh) phone, so the whole rim sits between the top and bottom bars.
+- v2.39 (Jay by voice: "too many planes, too chaotic"): home and Experience show about 46 flight lines already drawn (26 on phone) with only 4 planes moving (3 on phone) (`calm1216c`); Method globe unchanged at 14 / 8, Jay likes it. Rich Fit Sick on Method is one block now: the definition, with the old title line as its second sense (`rfsone1216`). Copy pass: only one "The Mission" on the site now (home bottom block is "The Idea", Experience dinner block is "How it started"); "Coming soon" only on locations and unopened courses; "See the locations" (was "eight", list has 23); em dashes out of the prose.
+- OPEN for Jay: Method FAQ states Le Club at $50,000 a year ($25,000 founding) while the Experience page says the price is shared on the call. Pick one.
 - v2.38 (Jay by voice): home globe 1.36x; planes spread so no part of the visible globe is empty (`spread1216`: each new flight takes the visible route farthest from the ones in the air; 28 desktop / 16 phone); Method globe calmer (14 / 8, `calm1216`); no black box behind city names on any globe (`noplate1216`, soft shadow instead); Experience globe is a half moon on the left with the places list beside it on desktop (`halfmoon1216`); home hint on touch reads "Swipe to turn | Pinch to zoom".
 - Pinch zoom on touch is allowed again on Jay's word (he asked for a pinch cue). Still no wheel zoom and no scroll zoom. Earlier rule: (no pinch, no wheel, no zoom-out). Home globe fades in once.
 - Each page keeps its own globe view (different framing per page). The phone must show the same globe as desktop, scaled to fit.
