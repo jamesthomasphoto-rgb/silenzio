@@ -134,3 +134,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v2.57 (December 16, 2026)
 - Jay on call: "make the globe bigger... on the home screen loading." Home globe start radius raised (desktop min(bx/2*1.12, bb/2*1.45), was 0.97/1.18). Bigger on desktop and phone, no zoom, other globes unchanged, hero locked. Backup of v2.56 on backups branch archive/v2.56.
+
+## v2.58 (December 16, 2026)
+- Jay on call: phone home globe box should be a tall rectangle, not a square. Phone (max-width 600px) height min(104vw,74vh) -> min(140vw,78vh). Desktop unchanged, no zoom, hero locked. Backup of v2.57 at backups archive/v2.57.
