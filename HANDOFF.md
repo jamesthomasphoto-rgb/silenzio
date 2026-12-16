@@ -1,5 +1,12 @@
 # Silenzio site: handoff
 
+## HARD RULE: one link, one version (Jay, December 16, on a call)
+"It's one Silencio link that's getting updated. Versions and one OS link that's getting updated versions. That's it." "I don't want multiple versions of things... it's one link, one version... You can have like backup files if you need it for yourself, but there's one link."
+- The only public Silenzio address is https://jamesthomasphoto-rgb.github.io/silenzio/ (main branch, root). Every change replaces index.html (and 404.html, an identical copy) there.
+- Never publish a version on another link, path, folder, preview page, branch site, Netlify or anything else.
+- Backups of old versions are private: they live on the `backups` branch (not served) and in git history. Before each push, copy the outgoing index.html to `backups` as backups branch archive/vX.XX/index.html. Nothing under archive/ or preview/ goes on main.
+- v2.53: archive/ (all old versions) and preview/ were taken off main; every copy is kept on the `backups` branch.
+
 Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version replaces it)
 Current version: v2.45 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
@@ -25,7 +32,7 @@ Live = **v2.47** (main 5d87fd7). v2.46: "Dating & confidence" removed everywhere
 ## Repo layout
 - `index.html`: the whole site, one file (HTML, CSS and JS inline). Hash routes: `#/home`, `#/club`, `#/mentorship` (Method), `#/courses`, `#/call`, `#/james`, `#/waitlist`, `#/legal`.
 - `404.html`: exact copy of `index.html` (GitHub Pages fallback so deep links work). Always ship both together.
-- `archive/vX/index.html`: every past version. Image paths there are rewritten to `../../img/` and `../../favicon.png`. `archive/index.html` lists them.
+- `backups branch archive/vX/index.html`: every past version. Image paths there are rewritten to `../../img/` and `../../favicon.png`. `archive/index.html` lists them.
 - `img/`: all photos. `favicon.png`, `og.png`: icon and share image.
 - `preview/`: side previews (for example `preview/globe/`), not linked from the live site.
 - `.nojekyll`, `_redirects`: hosting files. Leave them.
