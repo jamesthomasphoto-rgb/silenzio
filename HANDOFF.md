@@ -1,7 +1,7 @@
 # Silenzio site: handoff
 
 Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version replaces it)
-Current version: v2.35 (December 16, 2026)
+Current version: v2.36 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
 
 ## Repo layout
@@ -39,10 +39,10 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 - Everything on desktop must also be on the phone. Check phone width every pass.
 
 ### Current copy to keep
-- Mission (home, 2nd section), "mis·sion / ˈmɪʃ.ən / noun":
-  1. Time, location, financial freedom.
-  2. To keep learning, keep becoming, and do extraordinary things.
-  3. Among remarkable people, and invested alongside them.
+- Mission (home, 2nd section), "mis·sion / ˈmɪʃ.ən / noun" (v2.36, Jay: lifestyle and private members club, not coaching):
+  1. To bring together the people who move their industries.
+  2. To make important things happen, and see the world doing it.
+  3. To live well, in private, on our own time.
 - Le Club definition, "Le Club / lə ˈklœb / noun": A private members club for founders, investors and builders. By referral, from the waitlist. The experience side of Silenzio: the houses, the tables and the trips, kept apart from Method.
 - Method definition, "Method / ˈmɛθ.əd / noun": A company that runs without you, and the way to build one. Taught by the people who built theirs. For founders and CEOs, freelancers, and anyone with a job who wants their time back.
 - Hours line lives on Method only (not the homepage): "We built businesses that run without us, so our hours, our address and our money are our own."
@@ -50,6 +50,7 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 
 ### Globes
 - Three globes: home `#h-globe`, Le Club `#c-globe`, Method `.sz-horizon`. Engine is `window.__x15gl` (globe view, planes, radar sweep).
+- v2.36 (`steady1216`): site globes turn at one steady pace whenever in view. Scrolling does not turn them, the home fade-in has no extra spin, and a vertical swipe on a phone does not nudge them. "( The places )" label removed from the home globe.
 - No zoom on any globe (no pinch, no wheel, no zoom-out). Home globe fades in once.
 - Each page keeps its own globe view (different framing per page). The phone must show the same globe as desktop, scaled to fit.
 - Drag hint: gold fingertip sliding on a hairline track plus "Drag to explore" (desktop) or "Swipe to explore" (touch). Fades in when the globe is in view, goes away on first touch. CSS/JS marked `globehint1216`.
@@ -58,11 +59,15 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 ### Pills (buttons)
 - Slim serif caps: 11px, letter-spacing .24em, padding 12px 24px; on phone 10px, padding 10px 18px. Bottom sticky bar on phone is slim and centered. CSS marked `pills1216b` (needs `html body` specificity because an older global `!important` button rule sits earlier in the file).
 
+## v2.36 also
+- Home: "Coming soon" removed from the Le Club kicker, door card and sticky bar (now "Join the waitlist" / "by referral").
+- Photo mosaic on phone: two, two, one wide (no empty cells). CSS marked `mosaic1216`.
+
 ## Open list
+- Ask Jay: city name tags on the home globe (desktop only): keep or remove.
 - Method globe on the phone: confirm it shows and is framed right.
 - Each page's own globe view on the phone (home, Le Club, Method).
 - Phone screenshot audit of every page, then fix what's off.
-- Duplicate course 13 in the courses list.
 - Spacing and fonts on phone (section gaps about 120px feel large, event rows gap, Vault card corners).
 - Tablet width check.
 - Globe previews in `preview/globe/`: Jay to pick one.
