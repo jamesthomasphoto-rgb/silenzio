@@ -117,3 +117,9 @@ Jay: "make sure that the Silencio doesn't give away too much information" / "be 
 - Courses, Starter Box, How it makes money: "A customer hires you. You assign the job to one of your approved people. The customer pays you, you pay them, the business keeps the difference."
 - Method FAQ "I'm not a creative?": ": get leads, sell properly, price for margin, deliver without you, hire and keep people. None of that changes by industry." (now ". None of it changes by industry.")
 Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the first Starter Box, drop servicing one-line definition, the Run it / month-by-month outlines, prices on buyable offers.
+
+
+## Changelog: v2.54 (December 16) speed + Access
+- Jay on call: 2.53 loaded slow, hero photo not showing. Hero photo (img/5d7fa5ffac6c.jpg) now preloaded first; Google Fonts no longer block the page from drawing; three heavy photos recompressed at the same paths (about 490 KB less).
+- "Four ways in" label is now "Access". Options went from four to three (Jay: coaching and Mission Moon are the same, call it Academy): 01 The course, 02 Academy (The Academy, all year; your course's group with a coach, and a live call with James every week), 03 One to one. Mission Moon is still named in the FAQ, prices, waitlist and legal text: not changed.
+- Outgoing v2.53 copied to the backups branch at archive/v2.53/index.html. Nothing published anywhere but the one link.
