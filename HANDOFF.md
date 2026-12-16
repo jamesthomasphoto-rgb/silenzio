@@ -1,7 +1,7 @@
 # Silenzio site: handoff
 
 Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version replaces it)
-Current version: v2.36 (December 16, 2026)
+Current version: v2.37 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
 
 ## Repo layout
@@ -51,6 +51,7 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 ### Globes
 - Three globes: home `#h-globe`, Le Club `#c-globe`, Method `.sz-horizon`. Engine is `window.__x15gl` (globe view, planes, radar sweep).
 - v2.36 (`steady1216`): site globes turn at one steady pace whenever in view. Scrolling does not turn them, the home fade-in has no extra spin, and a vertical swipe on a phone does not nudge them. "( The places )" label removed from the home globe.
+- v2.37 (`bighome1216`): home globe drawn 1.27x so it fills most of the screen with the rim still showing; canvas height 84vh desktop, min(112vw,72vh) phone, so the whole rim sits between the top and bottom bars.
 - No zoom on any globe (no pinch, no wheel, no zoom-out). Home globe fades in once.
 - Each page keeps its own globe view (different framing per page). The phone must show the same globe as desktop, scaled to fit.
 - Drag hint: gold fingertip sliding on a hairline track plus "Drag to explore" (desktop) or "Swipe to explore" (touch). Fades in when the globe is in view, goes away on first touch. CSS/JS marked `globehint1216`.

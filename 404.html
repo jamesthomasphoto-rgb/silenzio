@@ -2491,17 +2491,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.36 · December 16, 2026</span></span>
+  <span class="cr"><span class="rnote-foot">Results described on this site are individual and not typical. Nothing here is a promise of income or a specific outcome, and nothing here is financial, legal, tax or medical advice.</span><br />© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.37 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, and we keep written backing for every figure we publish &mdash; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.36 · December 16, 2026</div>
+<div class="vtag" aria-hidden="true">v2.37 · December 16, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.36 · December 16, 2026';
+const VER='v2.37 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3191,7 +3191,7 @@ window.__x5mapView='globe';
     var bx = W, by = y0 + topR, bb = bh - topR - botR; if (bb < 40) bb = bh;
     var Z = window.__x15z, zz = !inl && Z && Z.z > 1.001 ? Z.z : 1;
     S.zc += (S.zt - S.zc) * (1 - Math.exp(-dt * 9)); if (Math.abs(S.zt - S.zc) < 0.0005) S.zc = S.zt; /* zoom1212: eased */
-    R = Math.min(bx / 2, bb / 2) * 0.9 * zz * S.zc; CX = W / 2; CY = by + bb / 2; S.R = R;
+    R = Math.min(bx / 2, bb / 2) * 0.9 * zz * S.zc * (root && root.id === 'h-globe' ? 1.27 : 1); /* bighome1216 Jay: home globe fills most of the screen, rim still visible */ CX = W / 2; CY = by + bb / 2; S.R = R;
     var sn = API.sun(new Date()), T = (now - S.T0) / 1000, fadeAll = cl((T - 1.5) / 3), ph = W < 560;
     var ga = Math.min(1, t / 1.2);
     /* atmosphere glow, then the sea */
@@ -3396,6 +3396,10 @@ html body .hero .btn{min-width:172px}
 #stickycta .acts{width:auto!important;gap:8px!important}
 html body #stickycta .btn{flex:0 0 auto!important;padding:9px 16px!important;font-size:9.5px!important;letter-spacing:.2em!important}
 }
+/* bighome1216 Jay: home globe sized so the whole rim sits between the top bar and the bottom bar */
+#h-globe canvas.sz-globe{height:min(84vh,980px)!important}
+@media (max-width:600px){#h-globe canvas.sz-globe{height:min(112vw,72vh)!important}}
+html body #h-globe .sz-hint{bottom:8px}
 /* globehint1216 Jay: quiet cue that the globe can be moved */
 #h-globe,#c-globe,.sz-horizon{position:relative}
 .sz-hint{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;font-family:var(--serif);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);opacity:0;pointer-events:none;z-index:3;transition:opacity 1.4s ease}
