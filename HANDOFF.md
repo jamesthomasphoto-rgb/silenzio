@@ -4,6 +4,24 @@ Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version 
 Current version: v2.45 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
 
+
+## December 16, afternoon (Jay by voice, working session) — READ THIS FIRST, Duet
+Live = **v2.46** (main fa6bbea): "Dating & confidence" removed everywhere; Online business (drop servicing) moved to 01; new "Four ways in" 4-cell block above the course list on `#/courses` (class `grid3 g4`).
+
+**In progress (Claude Code, local, not pushed yet): v2.47** = courses page made much simpler and clearer, digital products brought up to date. If you (Duet) edit `#/courses` before v2.47 lands, say so in this file so the two do not collide; always diff against the live commit.
+
+**Jay's structure for the site (his words, structured; still being shaped, not final):**
+- Silenzio = the lifestyle brand that wraps everything.
+- The Method = the teaching side ("Method Academy"), year round, ONE place where every course is easy to find.
+- Who we help: anyone in a business who wants time, location and financial freedom; anyone who wants to learn sales; anyone who wants to learn AI; anyone who wants an online business / side hustle (= drop servicing); content creators, videographers, photographers (build a real business, get your time back).
+- Courses: Online business = drop servicing (first) · Sales (three months) · Masters of AI (4-week bootcamp) · Photographers & videographers (freelancer to business owner) · Business owners · Real estate (commercial / multifamily: social, ads, leasing) · Personal brand (Become a coach sits with it) · The Starter Box (the drop servicing box: "not a blank page, a ready-to-run business") · Mission Moon = the Academy, all year · Artists (unclear) · Mastermind (undecided).
+- Four ways in: 1) the course, do it yourself; 2) coaching, your course's group with one of our coaches, one weekly call; 3) Mission Moon, the Academy all year; 4) one to one mentoring with James, the highest tier. One-to-one can book a call.
+- The experience = private members club + community of founders, tiered: inner circle, big trips, founder meetups.
+- Jay: "so much wording on this courses page, it needs to be extremely clear and simple." Digital products must match what is actually for sale.
+- Do not change: home hero (HERO-LOCK), prices, Stripe links. No Le Club price on the site.
+
+**Publishing from the Mac:** local git has no GitHub login; publish through the Composio GitHub connection (contents API, PUT with the live file sha).
+
 ## Repo layout
 - `index.html`: the whole site, one file (HTML, CSS and JS inline). Hash routes: `#/home`, `#/club`, `#/mentorship` (Method), `#/courses`, `#/call`, `#/james`, `#/waitlist`, `#/legal`.
 - `404.html`: exact copy of `index.html` (GitHub Pages fallback so deep links work). Always ship both together.
