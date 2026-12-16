@@ -1,7 +1,7 @@
 # Silenzio site: handoff
 
 Live: https://jamesthomasphoto-rgb.github.io/silenzio/ (one link, every version replaces it)
-Current version: v2.44 (December 16, 2026)
+Current version: v2.45 (December 16, 2026)
 Brand guide (voice, words to use and avoid): https://claude.ai/artifact/KZfWMsj5UgCBxAcbF2doth
 
 ## Repo layout
@@ -52,6 +52,7 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 - Three globes: home `#h-globe`, Le Club `#c-globe`, Method `.sz-horizon`. Engine is `window.__x15gl` (globe view, planes, radar sweep).
 - v2.36 (`steady1216`): site globes turn at one steady pace whenever in view. Scrolling does not turn them, the home fade-in has no extra spin, and a vertical swipe on a phone does not nudge them. "( The places )" label removed from the home globe.
 - v2.37 (`bighome1216`): home globe drawn 1.27x so it fills most of the screen with the rim still showing; canvas height 84vh desktop, min(112vw,72vh) phone, so the whole rim sits between the top and bottom bars.
+- v2.45 (Jay on the Joseph call: "make the phone version really, really sick"; "the drop servicing offer… there's a shit ton of information"): phone (<=600px) section padding 128px to 68px so there is no dead air between sections; home hero fills the whole phone screen (100svh). Method intro drops "Drop servicing, done properly"; the two-doors closing paragraph cut to one sentence. (`phone1216`)
 - v2.44 (Jay: "Yes, remove it"): Le Club price ($50,000 a year, $25,000 founding) taken out of the Method FAQ; it now says the price is shared on the call, matching Experience. No dollar figure for Le Club anywhere on the site.
 - v2.43 (Jay by voice: "act like a super professional designer and copywriter... remove any duplicate stuff... show me"): all 14 views read and swept (`pro1216`). Duplicates removed: home II/III text blocks (the two door cards right under them say it; their best lines moved onto the cards); "We travel, we speak..." repeated on Method; "Six figures a month" twice on Method; the Rich Fit Sick lead-in right above its own definition; "The Courses" twice in a row on Method (now The Call); Le Club/Method line said twice on the James page; Experience: waitlist buttons 7 to 4, "Fifty seats" 4 to 2, one "Time Location Financial Freedom", "Members only" once on The House, per-row "Coming soon" x23 replaced by one line ("Twenty-three places, opening one at a time"; photo tiles keep "Coming soon"); two footer disclaimers merged into one (all legal points kept). Naming: "Mentorship" row and "one-on-one" now "Private Coaching"; request-form options match course names; Call buttons read "RSVP for the Call". Headlines balance their line breaks.
   NOT changed, Jay's call: hero (locked); Le Club price in the Method FAQ; waitlist CTA wording; form fields.
