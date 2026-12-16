@@ -101,3 +101,12 @@ A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Befor
 - Tablet width check.
 - Globe previews in `preview/globe/`: Jay to pick one.
 - Clubs research (other members clubs, for reference).
+
+
+## Changelog: v2.53 (December 16) trim, so the site teases and doesn't teach
+Jay: "make sure that the Silencio doesn't give away too much information" / "be careful". Only lines that taught how it's done were cut. Full v2.52 is in archive/v2.52. Cut lines, word for word, to restore any:
+- Method, The proof: "...and charges ten times what he pays them."
+- Method FAQ "Do I have to do the work myself?": "A customer hires your company, you assign the job to one of your approved people, the customer pays you, you pay them, and the business keeps the difference."
+- Courses, Starter Box, How it makes money: "A customer hires you. You assign the job to one of your approved people. The customer pays you, you pay them, the business keeps the difference."
+- Method FAQ "I'm not a creative?": ": get leads, sell properly, price for margin, deliver without you, hire and keep people. None of that changes by industry." (now ". None of it changes by industry.")
+Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the first Starter Box, drop servicing one-line definition, the Run it / month-by-month outlines, prices on buyable offers.
