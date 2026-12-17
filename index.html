@@ -2484,17 +2484,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.58 · December 16, 2026</span></span>
+  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.59 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.58 · December 16, 2026</div>
+<div class="vtag" aria-hidden="true">v2.59 · December 16, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.58 · December 16, 2026';
+const VER='v2.59 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3205,7 +3205,7 @@ window.__x5mapView='globe';
     var bx = W, by = y0 + topR, bb = bh - topR - botR; if (bb < 40) bb = bh;
     var Z = window.__x15z, zz = !inl && Z && Z.z > 1.001 ? Z.z : 1;
     S.zc += (S.zt - S.zc) * (1 - Math.exp(-dt * 9)); if (Math.abs(S.zt - S.zc) < 0.0005) S.zc = S.zt; /* zoom1212: eased */
-    R = Math.min(bx / 2, bb / 2) * 0.9 * zz * S.zc * (root && root.id === 'h-globe' ? 1.36 : root.id === 'c-globe' ? 1.25 : 1); if (root && root.id === 'h-globe') R = Math.min(bx / 2 * 1.12, bb / 2 * 1.45) * zz * S.zc / 0.8; /* fill1216d Jay v2.57: "make the globe bigger... on the home screen loading": bigger start size on desktop and phone, no zoom */ /* fill1216c Jay: home globe should start nearly filling its section (bigger on wide screens; phone unchanged, no zoom) */ /* fill1216b Jay: "but not fully... you can see the edges of the globe": whole circle in view, almost touching the screen edges */ /* fill1216 Jay: "so it fills the whole screen": the home globe spans the long side, cropped on the short side, curve still showing */ S.mz = !!(root && root.classList && root.classList.contains('sz-horizon')); /* bighome1216 Jay: home globe fills most of the screen, rim still visible */ CX = W / 2; CY = by + bb / 2; S.R = R;
+    R = Math.min(bx / 2, bb / 2) * 0.9 * zz * S.zc * (root && root.id === 'h-globe' ? 1.36 : root.id === 'c-globe' ? 1.25 : 1); if (root && root.id === 'h-globe') R = (bx < 600 ? Math.min(bx / 2 * 1.24, bb / 2 * 0.98) : Math.min(bx / 2 * 1.12, bb / 2 * 1.45)) * zz * S.zc / 0.8; /* taller1217 Jay v2.59: phone globe taller (box + globe), desktop unchanged */ /* fill1216d Jay v2.57: "make the globe bigger... on the home screen loading": bigger start size on desktop and phone, no zoom */ /* fill1216c Jay: home globe should start nearly filling its section (bigger on wide screens; phone unchanged, no zoom) */ /* fill1216b Jay: "but not fully... you can see the edges of the globe": whole circle in view, almost touching the screen edges */ /* fill1216 Jay: "so it fills the whole screen": the home globe spans the long side, cropped on the short side, curve still showing */ S.mz = !!(root && root.classList && root.classList.contains('sz-horizon')); /* bighome1216 Jay: home globe fills most of the screen, rim still visible */ CX = W / 2; CY = by + bb / 2; S.R = R;
     var sn = API.sun(new Date()), T = (now - S.T0) / 1000, fadeAll = cl((T - 1.5) / 3), ph = W < 560;
     var ga = Math.min(1, t / 1.2);
     /* atmosphere glow, then the sea */
@@ -3412,7 +3412,7 @@ html body #stickycta .btn{flex:0 0 auto!important;padding:9px 16px!important;fon
 }
 /* bighome1216 Jay: home globe sized so the whole rim sits between the top bar and the bottom bar */
 #h-globe canvas.sz-globe{height:calc(100vh - 112px)!important;height:calc(100svh - 112px)!important}
-@media (max-width:600px){#h-globe canvas.sz-globe{height:min(140vw,78vh)!important}} /* tall1216 Jay v2.58: on the phone the home globe box is a tall rectangle, not a square */
+@media (max-width:600px){#h-globe canvas.sz-globe{height:min(172vw,86vh)!important}} /* tall1216 Jay v2.58: on the phone the home globe box is a tall rectangle, not a square */
 html body #h-globe .sz-hint{bottom:10px;font-size:10.5px;color:var(--bright);text-shadow:0 1px 8px rgba(0,0,0,.9)}html body #h-globe .sz-hint svg{opacity:1}
 @media (max-width:600px){html body #h-globe .sz-hint{font-size:9px;letter-spacing:.2em;gap:6px}.sz-hint b{margin:0 8px}}
 /* halfmoon1216 Jay: Experience globe is a big half moon on the left; on desktop the places list sits beside it */

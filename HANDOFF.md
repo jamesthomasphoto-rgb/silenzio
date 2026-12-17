@@ -140,3 +140,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v2.58 (December 16, 2026)
 - Jay on call: phone home globe box should be a tall rectangle, not a square. Phone (max-width 600px) height min(104vw,74vh) -> min(140vw,78vh). Desktop unchanged, no zoom, hero locked. Backup of v2.57 at backups archive/v2.57.
+
+## v2.59 (December 16, 2026)
+- Jay on call: "I want the globe on the homepage to be taller" (phone). Phone box height min(140vw,78vh) -> min(172vw,86vh); phone globe radius min(bx/2*1.24, bb/2*0.98). Desktop unchanged, no zoom, hero locked. Backup of v2.58 at backups archive/v2.58. OS venture profile note sent.
