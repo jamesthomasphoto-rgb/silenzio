@@ -161,3 +161,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - "Method" tab is now "Courses" (#/courses) in the nav, phone menu, phone bottom bar and footer; the Courses tab lights up on every course page.
 - The old Method page (#/mentorship) is now one course page inside Courses, called The Method ("( A course · The Method )"); the Courses list row reads The Method. Home doors and hero unchanged.
 - Backup of v2.61: backups branch archive/v2.61/index.html.
+
+## v2.63 · December 16, 2026 (Jay, live call 8:20 PM)
+- Tab keeps the name "Method" (nav, phone menu, bottom bar, footer) but opens the all-courses page (#/courses). Home door II also opens it.
+- The Method course row: "You sell the service, approved people deliver it, and the company runs without you." (Jay: the Method is basically drop servicing.)
+- Two tiers: Le Club = ultra private, by referral (home door + definition). "The Method community" is now "The founders community": open to founders and everyone in Method.
+- Backup of v2.62: backups branch archive/v2.62/index.html.
