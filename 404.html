@@ -3,7 +3,7 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v2.79 · December 17, 2026</title>
+<title>SILENZIO — A Private Members Club · v2.80 · December 17, 2026</title>
 <meta name="description" content="SILENZIO — a private members club and Method. The daily Call, the Agency Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -3005,17 +3005,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.79 · December 17, 2026</span></span>
+  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.80 · December 17, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.79 · December 17, 2026</div>
+<div class="vtag" aria-hidden="true">v2.80 · December 17, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.79 · December 17, 2026';
+const VER='v2.80 · December 17, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3991,6 +3991,7 @@ html{overscroll-behavior-y:none}
 <button id="vtop" type="button" aria-expanded="false" aria-controls="vhist" title="Version history"></button>
 <div id="vhist" role="dialog" aria-label="Version history">
 <div class="vh-k">Version history</div>
+<p><b>v2.80</b>Phone spacing: course rows size to their content, smaller pills, buttons and cards, tighter sections.</p>
 <p><b>v2.79</b>A new course, Digital Products (waitlist open), and a section on the Method page for people who want a side business that runs without them: Drop Servicing, Digital Products, done with you, then what to do with what it earns. A goal, not a promise. No new price.</p>
 <p><b>v2.78</b>For photographers &amp; videographers: a page of their own (#/creators) that you can send straight to them. Their real problems, what we teach for each, how we do it with them, who it is for, and questions. Linked from Drop Servicing and the Method page. Same offer, same terms, no new price.</p>
 <p><b>v2.77</b>Experience is two groups: The Club (the mastermind) and The Founders Club (the retreats), with a compact places strip. Method courses are one size. Drop Servicing leads with the middleman model, AI, and an application with real questions. Agency Box, Vault, the Call and the roadmap now sit with the page they belong to. Definitions share the Silenzio wordmark type.</p>
@@ -4118,5 +4119,91 @@ window.addEventListener('resize',pos);upd();setTimeout(pos,600);})();</script>
 /* Apply: about-you questions */
 .dsq{display:grid;gap:14px;padding:18px 20px;border:1px solid var(--line-2);border-radius:14px;background:var(--bg-2)}
 .dsq .fine{font-family:var(--caps);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+</style>
+<style id="sz80">/* v2.80 Jay 12/17: phone spacing pass. Mobile only (<=640px), desktop untouched. One scale: sections 48 / 36, cards 18, gaps 10-14. */
+@media(max-width:640px){
+html body section.block{padding:48px 0}
+html body section.block.tight{padding:38px 0}
+html body #courses-list.block{padding-top:0}
+html body section.mrule{padding:44px 0 34px}
+html body section.mba{padding:44px 0 20px}
+html body section.mdoors{padding:44px 0 16px}
+html body section.mproof{padding:52px 0 30px}
+html body section.jm{padding:44px 0 6px}
+html body #m-define,html body #cr-define,html body #c-define{padding-top:44px}
+html body .pagecta{margin-top:36px;padding:40px 0 4px}
+html body .pagecta h2{font-size:26px}
+/* headlines */
+html body .view:not([data-view="home"]) h1{font-size:clamp(34px,10.2vw,42px);line-height:1.06}
+html body #mentorship-top h1{font-size:clamp(34px,10.2vw,42px)}
+html body section h2.title,html body section .jm-h,html body .mproof h2{font-size:clamp(25px,7.4vw,29px);line-height:1.12}
+html body .lede{font-size:15px;line-height:1.55}
+html body .kicker{font-size:10px;letter-spacing:.18em;margin-bottom:12px}
+html body .hm-w{font-size:clamp(34px,10vw,40px)!important}
+/* cards: Three ways in, stat/outline cards */
+html body .grid3{gap:0}
+html body .grid3 .cell,html body #courses .grid3 .cell{padding:18px 18px 16px}
+html body .grid3 .cell h3,html body #courses .grid3 .cell h3{font-size:20px;margin:8px 0 6px}
+html body .grid3 .cell p{font-size:14.5px;line-height:1.5}
+html body .grid3 .cell svg{width:34px;height:34px}
+html body .ways li a{padding:12px 14px;min-height:0;gap:2px 12px;grid-template-columns:44px 1fr 18px}
+html body .ways .wt{font-size:18px}
+html body .ways .wd{font-size:13.5px}
+/* stat tiles */
+html body .proofbar .cell{padding:14px 18px}
+html body .proofbar b{font-size:22px;margin-bottom:4px}
+html body .proofbar span{font-size:11.5px}
+html body #courses-list .proofbar .grid{grid-template-columns:1fr!important}
+html body #courses-list .proofbar .cell{border-left:0;border-top:1px solid var(--line-2)}
+html body #courses-list .proofbar .cell:first-child{border-top:0}
+html body .proofbar .cell b{white-space:normal}
+/* course list: rows size to content, not to the tallest */
+html body #courses-list .clist{grid-auto-rows:auto;gap:10px!important;margin-top:16px!important}
+html body #courses-list .crow-c{grid-template-columns:30px minmax(0,1fr);gap:0 12px;padding:16px 16px 14px;border-radius:16px;min-height:0;align-items:start}
+html body #courses-list .crow-c .cn{width:28px;height:28px;font-size:11.5px;box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--line);margin-top:2px}
+html body #courses-list .crow-c .cst{font-size:9.5px;letter-spacing:.16em;margin:0 0 6px;line-height:1.5}
+html body #courses-list .crow-c .cbadge{font-size:8px;letter-spacing:.14em;padding:2px 7px;margin-right:6px}
+html body #courses-list .crow-c .ct,html body #courses-list #c-method .ct{font-size:21px!important;line-height:1.1}
+html body #courses-list .crow-c .ctm{font-size:.6em}
+html body #courses-list .crow-c .csub{font-size:14.5px;margin:4px 0 6px;line-height:1.35}
+html body #courses-list .crow-c .cd{font-size:14px;line-height:1.45;margin-top:6px}
+html body #courses-list .crow-c .cd.cfor{font-size:9.5px;letter-spacing:.12em;line-height:1.55;margin-top:8px}
+html body #courses-list .crow-c .clink{font-size:9.5px;letter-spacing:.12em;margin-top:8px;display:inline-block}
+html body #courses-list .crow-c .cright{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);width:auto;flex-wrap:nowrap}
+html body #courses-list .crow-c .cp{font-size:16px;min-height:0;line-height:1.2}
+html body #courses-list .crow-c .cgo{width:136px;max-width:136px;min-width:0;height:34px;min-height:34px;padding:0 10px;font-size:9.5px;letter-spacing:.1em;flex:none;border-radius:var(--r-sm)}
+/* every button: one size per row, compact */
+html body .btnrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,148px),1fr));gap:10px;align-items:stretch}
+html body .btnrow .btn,html body .view .btnrow .btn{min-width:0!important;width:100%;box-sizing:border-box;min-height:40px;padding:10px 12px!important;font-size:10px!important;letter-spacing:.12em!important;line-height:1.3;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal;flex:none}
+html body .btnrow .btn:only-child{grid-column:1/-1}
+html body .btnrow{margin-top:18px}
+html body #call h2.title,html body #one-on-one h2.title,html body #consulting h2.title{font-size:clamp(30px,9vw,38px)}
+html body #call.block{padding-top:44px!important}
+html body .mother a{padding:14px 18px}
+html body .mother b{font-size:18px;margin-bottom:2px}
+html body .mother span{font-size:12.5px}
+html body #m-other.block{padding:36px 0}
+html body .jm-steps{grid-template-columns:1fr!important;margin-top:20px!important}
+html body .jm-steps>div{border-left:0!important;border-top:1px solid var(--line);padding:14px 4px!important}
+html body .jm-steps>div:first-child{border-top:0}
+html body .jm-steps h3{font-size:21px}
+html body #stickycta .inner{padding-left:14px!important;padding-right:14px!important;box-sizing:border-box;max-width:100%}
+html body #stickycta .acts{gap:8px;min-width:0;max-width:100%}
+html body #stickycta .acts .btn{min-width:0!important;padding:10px 8px!important;letter-spacing:.1em!important;font-size:10px!important}
+/* FAQ + other rows */
+html body .faq details,html body .faq .qa{padding:2px 0}
+html body .faq summary,html body .faq .q{padding:14px 0;font-size:16px;line-height:1.35}
+html body .cpage .jm-steps>div{padding:14px 0}
+html body .xc{padding:20px 18px 18px}
+html body .xc h3{font-size:22px}
+html body .dsq{padding:14px 14px}
+}
+@media(max-width:380px){
+html body #courses-list .crow-c{grid-template-columns:26px minmax(0,1fr);gap:0 10px;padding:14px 14px 12px}
+html body #courses-list .crow-c .cn{width:24px;height:24px;font-size:10.5px}
+html body #courses-list .crow-c .ct,html body #courses-list #c-method .ct{font-size:20px!important}
+html body #courses-list .crow-c .cgo{width:124px;max-width:124px}
+html body .wrap{padding-left:18px;padding-right:18px}
+}
 </style>
 </body></html>
