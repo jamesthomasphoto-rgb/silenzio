@@ -167,3 +167,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - The Method course row: "You sell the service, approved people deliver it, and the company runs without you." (Jay: the Method is basically drop servicing.)
 - Two tiers: Le Club = ultra private, by referral (home door + definition). "The Method community" is now "The founders community": open to founders and everyone in Method.
 - Backup of v2.62: backups branch archive/v2.62/index.html.
+
+## v2.64 · December 16, 2026 (Jay, live call 8:22 PM)
+- Method tab page (#/courses) now opens with the Method definition block (words unchanged), then the courses and how it works.
+- The Method row is first, labelled "The flagship", gold edge, bigger title; its description back to the original words. The Method page (#/mentorship) keeps all its original words (Jay: "I liked what we had there").
+- Backup of v2.63: backups branch archive/v2.63/index.html.
