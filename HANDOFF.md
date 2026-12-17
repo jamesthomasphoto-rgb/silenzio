@@ -172,3 +172,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Method tab page (#/courses) now opens with the Method definition block (words unchanged), then the courses and how it works.
 - The Method row is first, labelled "The flagship", gold edge, bigger title; its description back to the original words. The Method page (#/mentorship) keeps all its original words (Jay: "I liked what we had there").
 - Backup of v2.63: backups branch archive/v2.63/index.html.
+
+## v2.65 · December 16, 2026 (Jay, live call 8:24 PM)
+- Method tab page lede: "Method is how we teach it. The skills that buy back your time, your location and your money, learned live with James and his coaches. Every course below is part of it."
+- Access block is now "Three ways through it": 01 Academy, 02 Digital products (links to #products), 03 One to one. No prices.
+- Backup of v2.64: backups branch archive/v2.64/index.html.
