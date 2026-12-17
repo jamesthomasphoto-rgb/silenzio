@@ -186,3 +186,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v2.67 · December 16, 2026 (Jay, live call 8:28 PM)
 - The Method page headline (h1) is now "Be the company, not the freelancer." (was "A company that pays for the life you want."). The Method course card shows the same line under its title. Nothing else changed.
 - Backup of v2.66: backups branch archive/v2.66/index.html.
+
+## v2.68 · December 16, 2026 (Jay, live call 8:29 PM)
+- Merged the Drop servicing course into The Method ("I just don't wanna lose any of the stuff"). Its line "Drop servicing: you sell the service, approved people do the work, you keep the difference." is now the third line of The Method definition on the Method course page. Its separate card is off the course list; rows renumbered (and "What we help people do" labels to match). Old #/waitlist?d=dropserv links still work. Nothing cut; the drop servicing deck in project files is untouched.
+- Backup of v2.67 (both pages as they were): backups branch archive/v2.67/index.html.
