@@ -2492,17 +2492,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/mentorship">Method</a><a href="#/mentorship#call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.60 · December 16, 2026</span></span>
+  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.61 · December 16, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.60 · December 16, 2026</div>
+<div class="vtag" aria-hidden="true">v2.61 · December 16, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.60 · December 16, 2026';
+const VER='v2.61 · December 16, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3473,7 +3473,8 @@ html{overscroll-behavior-y:none}
 <button id="vtop" type="button" aria-expanded="false" aria-controls="vhist" title="Version history"></button>
 <div id="vhist" role="dialog" aria-label="Version history">
 <div class="vh-k">Version history</div>
-<p><b>v2.60</b>Version history at the top. Pull down at the very top to refresh. Rounded corners. Bigger buttons at the bottom on the phone. A back button. The Call and the bootcamp now sit on Method.</p>
+<p><b>v2.61</b>Bigger buttons at the bottom on the phone.</p>
+<p><b>v2.60</b>Version history at the top. Pull down at the very top to refresh. Rounded corners. A back button. The Call and the bootcamp now sit on Method.</p>
 <p><b>v2.59</b>A taller globe on the phone.</p>
 <p><b>v2.58</b>A tall frame for the globe on the phone.</p>
 <p><b>v2.57</b>A larger globe on the home page.</p>
@@ -3510,7 +3511,7 @@ addEventListener('wheel',function(e){if(busy||e.ctrlKey||!atTop())return;
 .grid3,.faq,.mdoor,.mba-grid,.jm-steps{overflow:hidden}
 .view[data-view="one-on-one"] .pcrow,.view[data-view="one-on-one"] .pcmonth{border-radius:20px!important}
 /* tap1217 Jay v2.60: taller bottom buttons on the phone */
-@media (max-width:700px){#stickycta .inner{padding:10px 14px calc(10px + env(safe-area-inset-bottom))!important}#stickycta .btn{min-height:50px;padding:16px 18px!important;font-size:12.5px!important;display:inline-flex;align-items:center}}
+@media (max-width:700px){#stickycta .inner{padding:10px 14px calc(10px + env(safe-area-inset-bottom))!important}html body #stickycta .btn{min-height:48px!important;padding:15px 24px!important;font-size:10.5px!important;display:inline-flex!important;align-items:center!important}}
 /* back1217 Jay v2.60: back control on inner pages */
 #szback{position:fixed;left:14px;top:70px;z-index:105;display:none;align-items:center;min-height:36px;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(10,9,8,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--soft);font-family:var(--caps);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
 #szback.on{display:inline-flex}

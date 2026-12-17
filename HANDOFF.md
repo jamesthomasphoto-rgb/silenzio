@@ -152,3 +152,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Back button (top left, inner pages only). Marker back1217.
 - The Call page folded into Method (#/mentorship#call); #/call redirects there; links updated. New bootcamp section on Method (Masters of AI, four weeks, enrolling January; facts already on the site only).
 - Backup of v2.59: backups branch archive/v2.59/index.html.
+
+## v2.61 · December 16, 2026
+- Phone bottom bar buttons: the v2.60 rule lost to an older `html body #stickycta .btn` rule; now 48px tall with the same selector. Width and look unchanged.
+- Backup of v2.60: backups branch archive/v2.60/index.html.
