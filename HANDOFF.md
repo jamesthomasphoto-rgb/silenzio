@@ -143,3 +143,12 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v2.59 (December 16, 2026)
 - Jay on call: "I want the globe on the homepage to be taller" (phone). Phone box height min(140vw,78vh) -> min(172vw,86vh); phone globe radius min(bx/2*1.24, bb/2*0.98). Desktop unchanged, no zoom, hero locked. Backup of v2.58 at backups archive/v2.58. OS venture profile note sent.
+
+## v2.60 · December 16, 2026 (Jay, live call)
+- Tiny version tag top right on every page; tap opens the version history.
+- Pull down at the very top (phone and trackpad) stretches, springs back and reloads.
+- Rounded corners (20px, same as the home doors) on the Method doors and every card and box. Marker round1217.
+- Phone bottom bar (Join the waitlist / Method) buttons 50px tall. Marker tap1217.
+- Back button (top left, inner pages only). Marker back1217.
+- The Call page folded into Method (#/mentorship#call); #/call redirects there; links updated. New bootcamp section on Method (Masters of AI, four weeks, enrolling January; facts already on the site only).
+- Backup of v2.59: backups branch archive/v2.59/index.html.
