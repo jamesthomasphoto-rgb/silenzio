@@ -182,3 +182,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Jay: never say "digital products" to buyers; they are "Playbooks". Playbooks moved off the Method page to their own page #/playbooks (footer link). Internal form values unchanged.
 - Method page (#/courses) order: Method definition, lede, "Three ways through it" (01 Courses, 02 Academy, 03 One to one, each with a small gold line drawing), every course (The Method first, flagship), then "What we help people do".
 - Backup of v2.65: backups branch archive/v2.65/index.html.
+
+## v2.67 · December 16, 2026 (Jay, live call 8:28 PM)
+- The Method page headline (h1) is now "Be the company, not the freelancer." (was "A company that pays for the life you want."). The Method course card shows the same line under its title. Nothing else changed.
+- Backup of v2.66: backups branch archive/v2.66/index.html.
