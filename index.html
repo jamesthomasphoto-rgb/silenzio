@@ -3,11 +3,11 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v2.74 · December 17, 2026</title>
-<meta name="description" content="SILENZIO — a private members club and Method. The free daily Call, the Agency Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
+<title>SILENZIO — A Private Members Club · v2.76 · December 17, 2026</title>
+<meta name="description" content="SILENZIO — a private members club and Method. The daily Call, the Agency Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
-<meta property="og:description" content="The free daily Call, private coaching, the courses, and Le Club." />
+<meta property="og:description" content="The daily Call, private coaching, the courses, and Le Club." />
 <meta property="og:image" content="https://jamesthomasphoto-rgb.github.io/silenzio/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SILENZIO" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="SILENZIO — A Private Members Club" />
-<meta name="twitter:description" content="The free daily Call, private coaching, the courses, and Le Club." />
+<meta name="twitter:description" content="The daily Call, private coaching, the courses, and Le Club." />
 <meta name="twitter:image" content="https://jamesthomasphoto-rgb.github.io/silenzio/og.png" />
 <meta name="theme-color" content="#1A1A18" />
 <meta name="robots" content="index,follow" />
@@ -867,7 +867,7 @@ body::after{
 .mk{display:inline-block;width:110px;height:110px;background:center/contain no-repeat}
 
 /* v2.70 Jay 12/17: definitions match the home one, all caps; course rows cleaner; Method hero image; who it's for */
-#h-mission .hm-w,#c-define .hm-w,#m-define .hm-w,#rfs .hm-w,.hm-w{font-family:var(--head)!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.01em!important;font-size:clamp(40px,6vw,68px)!important;line-height:1!important;color:var(--bright);margin:0 0 12px}
+/* v2.75 Jay 12/17: removed the headword override (all caps, title font) so every definition renders exactly like the home one. */
 #courses-list .crow-c{padding:26px 30px!important;border-radius:16px}
 #courses-list .crow-c .ct{font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(22px,2.6vw,30px);line-height:1.05}
 #courses-list .crow-c .cst{margin-bottom:10px}
@@ -1068,7 +1068,7 @@ section.block{border-top:1px solid rgba(233,228,216,.14)!important;padding:128px
       <a class="door2" href="#/courses" style="--d:var(--img-rome);">
         <span class="d2k">( II ) &middot; Education</span>
         <span class="d2t">Method</span>
-        <span class="d2d">How it is built: the courses, Private Coaching, and an open call every day.</span>
+        <span class="d2d">How it is built: Drop Servicing and the courses, Private Coaching, and an open call every day.</span>
         <span class="d2g">Enter &rarr;</span>
       </a>
     </div>
@@ -1156,7 +1156,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <p>The houses, the dinners, the nights.</p>
   </div>
 </section>
-<section class="block sz-grid" id="c-define">
+<section class="block" id="c-define">
   <div class="wrap">
     <p class="hm-w">Le Club</p>
     <p class="hm-p">/ l&#601; &#712;kl&#339;b / <i>noun</i></p>
@@ -1196,7 +1196,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <p>Private, and by referral only. Remarkable places, and the right people in them. A membership of its own; Method is not required.</p>
     </div>
     <div class="tbl-rows">
-      <details><summary><span class="t">Community &amp; Network</span><span class="n">01</span></summary><p class="d">Founders, investors and builders, at one table. Deals, partners and hires tend to follow.</p></details>
+      <details><summary><span class="t">Community &amp; Network</span><span class="n">01</span></summary><p class="d">Founders, investors and builders, at one table, and the Mastermind for those further along. Deals, partners and hires tend to follow.</p></details>
       <details><summary><span class="t">The Trips</span><span class="n">02</span></summary><p class="d">Four a year. A private house, never a hotel, with dates held for members first. <a href="#locations">See the locations &rarr;</a></p></details>
       <details><summary><span class="t">Dinners &amp; Gatherings</span><span class="n">03</span></summary><p class="d">Long tables and late nights, with mornings kept for work. Once a year, the Ball.</p></details>
       <details><summary><span class="t">Business &amp; Investing</span><span class="n">04</span></summary><p class="d">Real estate, digital assets and private deals, discussed by those who hold the positions.</p></details>
@@ -1446,8 +1446,8 @@ section.block.comingsec{padding:96px 0 148px!important;}
 <section class="jp-ch flip">
   <div>
     <p class="num">VI</p>
-    <h2>Give it back. Most of it free.</h2>
-    <p class="first">He means to reach millions of lives, and to give back as he does. So a big part of this is free and always will be. The open call, every day, where anyone can ask anything, anonymously, and get a straight answer. The community. The lessons that took him a decade and real money to learn, written down and given away.</p>
+    <h2>Give it back.</h2>
+    <p class="first">He means to reach millions of lives, and to give back as he does. So a big part of this is open to everyone, and always will be. The open call, every day, where anyone can ask anything, anonymously, and get a straight answer. The community. The lessons that took him a decade and real money to learn, written down and shared.</p>
     <p>Le Club is for the ones who arrived. Method is for everyone on the way there. The point of both is the same: to get back to a world worth loving, and to bring as many people into it as possible.</p>
   </div>
 </section>
@@ -1457,7 +1457,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
   <p class="by">&mdash; James</p>
   <div class="btnrow" style="justify-content:center;">
     <a href="#/waitlist?d=club" class="btn solid">Join the waitlist</a>
-    <a href="#/mentorship#call" class="btn ghost">The Call &middot; free, every day</a>
+    <a href="#/mentorship#call" class="btn ghost">The Call &middot; every day</a>
   </div>
   <p class="free">The call is private and questions are anonymous. Ask what you actually need to ask.</p>
 </div></section>
@@ -1518,7 +1518,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
 <section class="figband mhero" id="mentorship-top">
   <div class="art art-knight"></div>
   <div class="wrap">
-    <p class="lbl">( A course &middot; The Method )</p>
+    <p class="lbl">( Drop Servicing &middot; The Method )</p>
     <p class="mh-mission">Own your time, your place and your money. That is true wealth.</p>
     <h1>Be the company, not the freelancer.</h1>
     <p class="mh-sub"><span class="hl">Method is how it is built.</span> A service company you own, delivered by approved people and run by systems and AI, while you live anywhere. Six months with James, every step shown. Six figures a month is the target.</p>
@@ -1529,7 +1529,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
   </div>
 </section>
 
-<section class="block sz-grid" id="m-define">
+<section class="block" id="m-define">
   <div class="wrap">
     <p class="hm-w">Method</p>
     <p class="hm-p">/ &#712;m&#603;&#952;.&#601;d / <i>noun</i></p>
@@ -1539,12 +1539,12 @@ section.block.comingsec{padding:96px 0 148px!important;}
 
 <section class="block" id="m-drop" style="padding-top:8px;">
   <div class="wrap">
-    <p class="kicker">Inside the course</p>
+    <p class="kicker">Where it starts</p>
     <div class="clist">
-      <a class="crow-c" href="#/waitlist?d=dropserv">
+      <a class="crow-c" href="#/apply?s=james">
         <span class="cn">&middot;</span>
-        <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">Online business</span><span class="csub">Drop servicing: turn a skill into a company.</span><span class="cd">Like dropshipping, but services. You sell it, approved people do the work, the business keeps the difference. Find your niche, cold call, cold email, hire and delegate. Brand new or already running something.</span></span>
-        <span class="cright"><span class="cp">Four weeks</span><span class="cgo">Request access &rarr;</span></span>
+        <span class="cbody"><span class="cst">Apply &middot; a few seats at a time</span><span class="ct">Drop Servicing (The Method)</span><span class="csub">Drop servicing: turn a skill into a company.</span><span class="cd">Like dropshipping, but services. You sell it, approved people do the work, the business keeps the difference. Find your niche, cold call, cold email, hire and delegate. Brand new or already running something.</span></span>
+        <span class="cright"><span class="cp">Six months</span><span class="cgo">Apply &rarr;</span></span>
       </a>
     </div>
   </div>
@@ -1787,7 +1787,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
   <div class="wrap">
     <p class="lbl">( The courses )</p>
     <h2 class="title" style="max-width:20ch;">Every course, on one page.</h2>
-    <p class="lede" style="max-width:640px;">From Silenzio, taught by James. Sales, AI, online business, photographers, business owners, real estate, personal brand and the rest: what each one teaches and how to start.</p>
+    <p class="lede" style="max-width:640px;">From Silenzio, taught by James. Drop Servicing, Sales Mastery, AI Mastery, Creative &amp; Social Media Mastery and the Agency Box: what each one teaches, who it is for and how to start.</p>
     <div class="btnrow" style="margin-top:28px;"><a href="#/courses" class="btn solid">See the courses &rarr;</a></div>
   </div>
 </section>
@@ -1797,7 +1797,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <p class="lbl">( Other ways in )</p>
     <div class="mother">
       <a href="#/consulting"><b>Consulting</b><span>One call. One problem.</span></a>
-      <a href="#/mentorship#call"><b>The Call</b><span>Free. Every day.</span></a>
+      <a href="#/mentorship#call"><b>The Call</b><span>Open. Every day.</span></a>
       <a href="#/courses#vault"><b>The Vault</b><span>Playbook, scripts, templates.</span></a>
     </div>
   </div>
@@ -1920,11 +1920,11 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <p class="kicker"><span class="n">04</span> Questions</p>
     <h2 class="title" style="max-width:16ch;">The questions we get on every call.</h2>
     <div class="faq">
-      <details class="faq-item"><summary>Where should I start?<span class="plus">+</span></summary><div class="a"><p>The Call. It&rsquo;s free, it&rsquo;s every day, and you can just listen. By the end you&rsquo;ll know whether you want a course, one call on one problem, or someone in your corner every week.</p></div></details>
+      <details class="faq-item"><summary>Where should I start?<span class="plus">+</span></summary><div class="a"><p>The Call. It&rsquo;s every day, and you can just listen. By the end you&rsquo;ll know whether you want a course, one call on one problem, or someone in your corner every week.</p></div></details>
       <details class="faq-item"><summary>How much is Le Club?<span class="plus">+</span></summary><div class="a"><p>Le Club is waitlist only, by referral. The price is shared on the call. Membership includes the four trips, the house and every dinner, and the first twenty-five seats keep a founding rate for as long as they keep the seat. It is its own membership: you do not need a course to be considered, and a course does not come with a seat.</p></div></details>
-      <details class="faq-item"><summary>Can I buy something without a call?<span class="plus">+</span></summary><div class="a"><p>The Call is free and open. Academy ($2,500 a year, or $250 a month) and the Consult ($2,500) you can claim right now. Private Coaching and Le Club start with a conversation, because we&rsquo;d rather tell you it isn&rsquo;t a fit than take your money.</p></div></details>
+      <details class="faq-item"><summary>Can I buy something without a call?<span class="plus">+</span></summary><div class="a"><p>The Call is open. Academy ($2,500 a year, or $250 a month) and the Consult ($2,500) you can claim right now. Private Coaching and Le Club start with a conversation, because we&rsquo;d rather tell you it isn&rsquo;t a fit than take your money.</p></div></details>
       <details class="faq-item"><summary>I&rsquo;m not a creative. Is this still for me?<span class="plus">+</span></summary><div class="a"><p>Yes. James came up through photo and video, so that&rsquo;s the version he can prove fastest, but the machine isn&rsquo;t creative-specific. Trades, consulting, staffing, local services, online. None of it changes by industry.</p></div></details>
-      <details class="faq-item"><summary>What is the Agency Box?<span class="plus">+</span></summary><div class="a"><p>A business handed to you built, instead of information and a blank page. The course teaches exactly how that one business works. The CRM comes prebuilt with both sides inside it, the customers who could hire you and the people who do the work, plus every email, text, call script and follow-up you&rsquo;ll send. You own the company and run it from your laptop. The first box is Airbnb cleaning.</p></div></details>
+      <details class="faq-item"><summary>What is the Agency Box?<span class="plus">+</span></summary><div class="a"><p>A business handed to you built, instead of information and a blank page. Method teaches exactly how that one business works. The CRM comes prebuilt with both sides inside it, the customers who could hire you and the people who do the work, plus every email, text, call script and follow-up you&rsquo;ll send. You own the company and run it from your laptop. The first box is Airbnb cleaning.</p></div></details>
       <details class="faq-item"><summary>Do I have to do the work myself?<span class="plus">+</span></summary><div class="a"><p>No. You don&rsquo;t have to perform the service to own the service business. Your job is the customers, the people, the schedule, the money and the result.</p></div></details>
       <details class="faq-item"><summary>Can I just get the CRM?<span class="plus">+</span></summary><div class="a"><p>Yes. The CRM is available on its own, on a monthly plan, prebuilt with the scripts inside it. It comes included with every course and with Private Coaching.</p></div></details>
       <details class="faq-item"><summary>Do I need a business already?<span class="plus">+</span></summary><div class="a"><p>No. Plenty of people come in with a job and an idea. The first two months are money in: the offer, the leads, you selling. Hiring comes when the revenue can carry it.</p></div></details>
@@ -1949,7 +1949,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
 
 </div>
 <div class="view" data-view="courses">
-<section class="block sz-grid" id="cr-define">
+<section class="figband mhero" id="courses-top">
+  <div class="art" role="img" aria-label="Silenzio Academy"></div>
+  <div class="wrap">
+    <p class="lbl">( Method &middot; The courses )</p>
+    <p class="mh-mission">Skills that buy back your time, your location and your money.</p>
+    <h1>Learn it from the person who built it.</h1>
+    <p class="mh-sub">Open any course to see who it is for, what changes and what we do together. Every page ends with a way to sign up or book a call.</p>
+    <div class="btnrow" style="margin-top:28px;"><a href="#/courses#list" class="btn solid">Our courses</a><a href="#/apply?s=box" class="btn ghost">Book a call</a></div>
+  </div>
+</section>
+<section class="block" id="cr-define">
   <div class="wrap">
     <p class="hm-w">Method</p>
     <p class="hm-p">/ &#712;m&#603;&#952;.&#601;d / <i>noun</i></p>
@@ -1958,9 +1968,9 @@ section.block.comingsec{padding:96px 0 148px!important;}
 </section>
 <section class="block" id="courses" style="padding-top:64px;">
   <div class="wrap">
-    <p class="kicker"><span class="n">01</span> The courses</p>
-    <h2 class="title" style="max-width:16ch;">The courses.</h2>
-    <p class="lede" style="max-width:640px;color:var(--bright);">Method is how we teach it. The skills that buy back your time, your location and your money, learned live with James and his coaches. Every course below is part of it. <span class="hl">The next groups open in January.</span></p>
+    <p class="kicker"><span class="n">01</span> Ways in</p>
+    <h2 class="title" style="max-width:16ch;">How you learn it.</h2>
+    <p class="lede" style="max-width:640px;color:var(--bright);">Four courses and a ready-to-run business, taught live by James and his coaches. The skills that buy back your time, your location and your money. Start with Drop Servicing, the flagship. <span class="hl">The next groups open in January.</span></p>
     <div class="btnrow" style="margin-top:26px;"><a href="#/courses#list" class="btn solid">See every course</a></div>
     <style>
     .clist{display:grid;gap:12px;margin-top:44px;}
@@ -1989,16 +1999,16 @@ section.block.comingsec{padding:96px 0 148px!important;}
     </style>
     <div style="margin-top:56px;" id="ways">
       <div class="ix">Access</div>
-      <h3 style="font-size:30px;margin-top:12px;line-height:1.15;max-width:22ch;color:var(--bright);">Three ways through it.</h3>
-      <p class="lede" style="max-width:620px;margin-top:12px;">One Method. Pick how close you want us.</p>
+      <h3 style="font-size:30px;margin-top:12px;line-height:1.15;max-width:22ch;color:var(--bright);">Three ways in.</h3>
+      <p class="lede" style="max-width:620px;margin-top:12px;">Same teaching, three levels of closeness. Pick how close you want us.</p>
       <style>.wayic{width:58px;height:58px;display:block;margin:2px 0 18px}</style><div class="grid3" style="margin-top:22px;">
-      <div class="cell"><svg class="wayic" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 50 C24 50 22 14 54 14" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/><circle cx="10" cy="50" r="3.5" fill="#CAAF86"/><path d="M47 9 L54 14 L48 20" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/></svg><div class="ix">01</div><h3>Courses</h3><p>One course, taken live, start to finish. The Method comes first.</p><p style="margin-top:14px;"><a href="#/courses#list" class="claimlink">Every course &rarr;</a></p></div>
-      <div class="cell"><svg class="wayic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/><circle cx="32" cy="32" r="5" fill="#CAAF86"/><circle cx="32" cy="12" r="3" fill="#CAAF86"/><circle cx="49.3" cy="42" r="3" fill="#CAAF86"/><circle cx="14.7" cy="42" r="3" fill="#CAAF86"/></svg><div class="ix">02</div><h3>Academy</h3><p>All year. Your course&rsquo;s group with one of our coaches, and a live call with James every week.</p></div>
-      <div class="cell"><svg class="wayic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="20" cy="32" r="7" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/><circle cx="44" cy="32" r="7" fill="#CAAF86"/><path d="M27 32 H37" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/></svg><div class="ix">03</div><h3>One to one</h3><p>Private mentoring with James. The highest tier.</p><p style="margin-top:14px;"><a href="#/one-on-one" class="claimlink">Book a call &rarr;</a></p></div>
+      <div class="cell"><svg class="wayic" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 50 C24 50 22 14 54 14" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/><circle cx="10" cy="50" r="3.5" fill="#CAAF86"/><path d="M47 9 L54 14 L48 20" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/></svg><div class="ix">01</div><h3>Courses</h3><p>One course, taken live with a group, start to finish. The flagship is Drop Servicing (The Method). The five are below.</p><p style="margin-top:14px;"><a href="#/courses#list" class="claimlink">Every course &rarr;</a></p></div>
+      <div class="cell"><svg class="wayic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/><circle cx="32" cy="32" r="5" fill="#CAAF86"/><circle cx="32" cy="12" r="3" fill="#CAAF86"/><circle cx="49.3" cy="42" r="3" fill="#CAAF86"/><circle cx="14.7" cy="42" r="3" fill="#CAAF86"/></svg><div class="ix">02</div><h3>Academy</h3><p>A full year, not a one-off course. Your course&rsquo;s group with one of our coaches, a live call with James every week, the full course, the private chat and the CRM.</p><p style="margin-top:10px;color:var(--gold);"><span class="px" data-hide="On the call">$2,500</span> a year &middot; or <span class="px" data-hide="On the call">$250</span> a month</p><p style="margin-top:14px;"><a href="https://buy.stripe.com/9B68wQ5oD2R60J28161ZS0E" target="_blank" rel="noopener" class="claimlink">Claim a seat &rarr;</a></p></div>
+      <div class="cell"><svg class="wayic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="20" cy="32" r="7" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/><circle cx="44" cy="32" r="7" fill="#CAAF86"/><path d="M27 32 H37" stroke="#CAAF86" fill="none" stroke-width="1.4" stroke-linecap="round"/></svg><div class="ix">03</div><h3>One to one</h3><p>Private mentoring with James, one call a week for six months. The highest tier. By application.</p><p style="margin-top:14px;"><a href="#/one-on-one" class="claimlink">See Private Coaching &rarr;</a></p></div>
       </div>
     </div>
     </div></section>
-<section class="mdoors" id="c-doors" style="padding-bottom:0;">
+<!-- v2.75 Jay 12/17: repeated from the Method page; the course rows now say who each is for. Was: <section class="mdoors" id="c-doors" style="padding-bottom:0;">
   <div class="wrap">
     <p class="lbl">( Two doors. One method. )</p>
     <div class="mdoor-grid">
@@ -2019,25 +2029,25 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <li><b>Freelancers</b> in any service who want to be the company, not the freelancer.</li>
     </ul></div>
   </div>
-</section>
-<section class="block" id="courses-list" style="padding-top:0;"><div class="wrap"><div style="margin-top:28px;"><div class="ix" id="list">Every course</div></div>
+</section> -->
+<section class="block" id="courses-list" style="padding-top:0;"><div class="wrap"><div style="margin-top:28px;"><p class="kicker" id="list"><span class="n">02</span> Our courses</p><h2 class="title" style="max-width:16ch;">Our courses.</h2><p class="lede" style="max-width:600px;margin-top:12px;">Open any one to see who it is for, what changes and what we do together.</p></div>
     <div class="clist" style="margin-top:22px;">
-      <a class="crow-c" id="c-method" href="#/mentorship"> <span class="cn">01</span> <span class="cbody"><span class="cst">The flagship &middot; The Method</span><span class="ct">Drop Servicing <span class="ctm">(The Method)</span></span><span class="csub">Be the company, not the freelancer.</span><span class="cd">You sell the service, approved people do the work, you keep the difference. A company that runs without you, and the way to build one.</span><span class="cd cfor">For business owners &middot; anyone with a job &middot; photographers &amp; videographers &middot; freelancers</span></span> <span class="cright"><span class="cp">Six months</span><span class="cgo">Enter &rarr;</span></span> </a> 
-      <a class="crow-c" href="#/waitlist?d=sales">
+      <a class="crow-c" id="c-method" href="#/mentorship"> <span class="cn">01</span> <span class="cbody"><span class="cst"><span class="cbadge">Primary</span>The flagship &middot; The Method</span><span class="ct">Drop Servicing <span class="ctm">(The Method)</span></span><span class="csub">Be the company, not the freelancer.</span><span class="cd">You sell the service, approved people do the work, you keep the difference. A company that runs without you, and the way to build one.</span><span class="cd cfor">For business owners &middot; anyone with a job &middot; photographers &amp; videographers &middot; freelancers</span></span> <span class="cright"><span class="cp">Six months</span><span class="cgo">Enter &rarr;</span></span> </a> 
+      <a class="crow-c" href="#/course?c=sales">
         <span class="cn">02</span>
-        <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">Sales Mastery</span><span class="cd">Cold calls, cold email, the follow-up and the close.</span></span>
-        <span class="cright"><span class="cp">Three months</span><span class="cgo">Request access &rarr;</span></span>
+        <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">Sales Mastery</span><span class="cd">Cold calls, cold email, the follow-up and the close.</span><span class="cd cfor">For anyone who wants to sell</span></span>
+        <span class="cright"><span class="cp">Three months</span><span class="cgo">See the course &rarr;</span></span>
       </a>
-      <a class="crow-c" href="#/waitlist?d=ai">
+      <a class="crow-c" href="#/course?c=ai">
         <span class="cn">03</span>
-        <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">AI Mastery</span><span class="cd">A bootcamp: AI agents, workflows and delegation, and how to put them to work in a business.</span></span>
-        <span class="cright"><span class="cp">Four weeks</span><span class="cgo">Request access &rarr;</span></span>
+        <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">AI Mastery</span><span class="cd">A bootcamp: AI agents, workflows and delegation, and how to put them to work in a business.</span><span class="cd cfor">For anyone who wants to learn AI</span></span>
+        <span class="cright"><span class="cp">Four weeks</span><span class="cgo">See the course &rarr;</span></span>
       </a>
       <!-- v2.70 Jay 12/17: photographers & videographers moved inside The Method (who it is for). Was: <a class="crow-c" href="#/waitlist?d=photo">
         <span class="cn">04</span>
         <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">Photographers &amp; videographers</span><span class="cd">Drop servicing for photographers and videographers. Freelancer to business owner, content creators too.</span></span>
         <span class="cright"><span class="cp">Four weeks</span><span class="cgo">Request access &rarr;</span></span>
-      </a> --> <a class="crow-c" id="c-social" href="#/waitlist?d=social"> <span class="cn">04</span> <span class="cbody"><span class="cst">Free</span><span class="ct">Creative &amp; Social Media Mastery</span><span class="cd">Content, ads, social and what makes a thing travel.</span><span class="cd cfor">For business owners &middot; commercial real estate &middot; apartment buildings &middot; portfolio managers &middot; artists</span></span> <span class="cright"><span class="cp">Free</span><span class="cgo">Join the waitlist &rarr;</span></span> </a> <!-- v2.71 Jay 12/17: commercial real estate now inside Creative & Social Media Mastery. Was: <a class="crow-c soon" id="c-social-cre" href="#/waitlist?d=socialcre"> <span class="cn">05</span> <span class="cbody"><span class="cst">Coming soon</span><span class="ct">Creative &amp; social media mastery: commercial real estate</span><span class="cd">The same craft, built for real estate companies and commercial teams.</span></span> <span class="cright"><span class="cgo">Join the waitlist &rarr;</span></span> </a> -->
+      </a> --> <a class="crow-c" id="c-social" href="#/course?c=social"> <span class="cn">04</span> <span class="cbody"><span class="cst">Waitlist open</span><span class="ct">Creative &amp; Social Media Mastery</span><span class="cd">Content, ads, social and what makes a thing travel.</span><span class="cd cfor">For business owners &middot; commercial real estate &middot; apartment buildings &middot; portfolio managers &middot; artists</span></span> <span class="cright"><span class="cgo">See the course &rarr;</span></span> </a> <!-- v2.71 Jay 12/17: commercial real estate now inside Creative & Social Media Mastery. Was: <a class="crow-c soon" id="c-social-cre" href="#/waitlist?d=socialcre"> <span class="cn">05</span> <span class="cbody"><span class="cst">Coming soon</span><span class="ct">Creative &amp; social media mastery: commercial real estate</span><span class="cd">The same craft, built for real estate companies and commercial teams.</span></span> <span class="cright"><span class="cgo">Join the waitlist &rarr;</span></span> </a> -->
       <!-- v2.72 Jay 12/17: Business owners is inside The Method (who it is for). Was: <a class="crow-c" href="#/waitlist?d=owners">
         <span class="cn">05</span>
         <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">Business owners</span><span class="cd">Systems, hiring and sales, so the company stops needing you for everything.</span></span>
@@ -2048,16 +2058,16 @@ section.block.comingsec{padding:96px 0 148px!important;}
         <span class="cbody"><span class="cst">Enrolling &middot; January</span><span class="ct">Real estate</span><span class="cd">Commercial and multifamily: social media, advertising and leasing. Taught by James.</span></span>
         <span class="cright"><span class="cp">Four weeks</span><span class="cgo">Request access &rarr;</span></span>
       </a> -->
-      <a class="crow-c soon" href="#/waitlist?d=personalbrand">
+      <!-- v2.75 Jay 12/17: Personal brand is not in the course lineup. Was: <a class="crow-c soon" href="#/waitlist?d=personalbrand">
         <span class="cn">05</span>
         <span class="cbody"><span class="cst">Coming soon</span><span class="ct">Personal brand: sell what you know</span><span class="cd">Package what you already do into a product, and teach it while you build it.</span></span>
         <span class="cright"><span class="cgo">Join the waitlist &rarr;</span></span>
-      </a>
+      </a> -->
      
-      <a class="crow-c" href="#/apply?s=starter">
-        <span class="cn">06</span>
-        <span class="cbody"><span class="cst">Live</span><span class="ct">The Agency Box</span><span class="cd">Not a blank page. A ready-to-run business with the CRM and every script. First box: Airbnb cleaning.</span></span>
-        <span class="cright"><span class="cp">On the call</span><span class="cgo">Apply &rarr;</span></span>
+      <a class="crow-c" href="#/course?c=agency">
+        <span class="cn">05</span>
+        <span class="cbody"><span class="cst">Live</span><span class="ct">The Agency Box</span><span class="cd">Not a blank page. A ready-to-run business with the CRM and every script. First box: Airbnb cleaning.</span><span class="cd cfor">For anyone with a job who wants a business handed to them, built</span></span>
+        <span class="cright"><span class="cp">On the call</span><span class="cgo">See the course &rarr;</span></span>
       </a>
       <!-- v2.73 Jay 12/17: Academy is not a course; it is explained at the top of Courses (three ways in). Was: <a class="crow-c" href="https://buy.stripe.com/9B68wQ5oD2R60J28161ZS0E" target="_blank" rel="noopener">
         <span class="cn">07</span>
@@ -2082,7 +2092,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <div class="cell"><b>Chipotle &rarr; CEO</b><span>Matthew, caddying and working at Chipotle, now runs a staffed remote company at 24. His result, not a promise</span></div>
       <div class="cell"><b>6 &rarr; 7 figures</b><span>Agency owners who wanted the next tier, and their time back</span></div>
     </div></div>
-  <div style="margin-top:56px;">
+  <!-- v2.75 Jay 12/17: repeated the "who it is for" lines now on every course row. Was: <div style="margin-top:56px;">
       <div class="ix">What we help people do</div>
       <div class="grid3" style="margin-top:22px;">
       <div class="cell"><div class="ix">Course 01</div><h3>Anyone who wants an online business</h3><p>A side hustle that can grow into a company: drop servicing.</p></div>
@@ -2092,7 +2102,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <div class="cell"><div class="ix">Course 07</div><h3>Anyone in a business</h3><p>Who wants time, location and financial freedom.</p></div>
       <div class="cell"><div class="ix">Course 08</div><h3>Real estate teams</h3><p>Social media, advertising and leasing.</p></div>
       </div>
-    </div>
+    </div> -->
       </div>
 </section>
 <section class="block" id="starter" style="padding-top:88px;">
@@ -2135,6 +2145,139 @@ section.block.comingsec{padding:96px 0 148px!important;}
 
 
 </div>
+<style>/* v2.76 Jay 12/17: course pages */
+.cpage[hidden]{display:none!important}
+.cpage .mhero h1{font-size:clamp(38px,5.4vw,76px);max-width:18ch}
+.cpage .mhero .cfor{font-family:var(--caps);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:18px 0 0;max-width:640px;line-height:1.7}
+.cpage .jm-steps{grid-template-columns:repeat(4,1fr)}
+.cpage .jm-steps>div:nth-child(n+2){border-left:1px solid var(--line)}
+@media(max-width:900px){.cpage .jm-steps{grid-template-columns:repeat(2,1fr)}.cpage .jm-steps>div{border-left:0!important;border-top:1px solid var(--line)}.cpage .jm-steps>div:nth-child(-n+2){border-top:0}}
+@media(max-width:560px){.cpage .jm-steps{grid-template-columns:1fr}.cpage .jm-steps>div:nth-child(2){border-top:1px solid var(--line)}.cpage .mba-grid{grid-template-columns:1fr}.cpage .mba-arrow{justify-content:center;transform:rotate(90deg);padding:6px 0}}
+.cpage .pagecta .btnrow{flex-wrap:wrap}
+#courses-top .art{background-image:var(--img-academy);background-position:50% 42%}
+</style>
+<div class="view" data-view="course">
+<div class="cpage" data-c="sales" hidden>
+<section class="figband mhero" id="cp-sales-top">
+  <div class="art" style="background-image:var(--img-legion);background-position:50% 35%;" role="img" aria-label="Sales Mastery"></div>
+  <div class="wrap">
+    <p class="lbl">( Course 02 &middot; Three months )</p>
+    <p class="mh-mission">Everything starts when someone buys.</p>
+    <h1>Sales Mastery</h1>
+    <p class="mh-sub">Cold calls, cold email, the follow-up and the close. Taught live by James and his coaches.</p>
+    <p class="cfor">For anyone who wants to sell</p>
+    <div class="btnrow" style="margin-top:28px;"><a href="#/waitlist?d=sales" class="btn solid">Join the waitlist</a><a href="#/apply?s=box" class="btn ghost">Book a call</a></div>
+  </div>
+</section>
+<section class="mba"><div class="wrap"><div class="mba-grid">
+  <div class="mba-col"><p class="lbl">( The transformation &middot; from )</p><ul><li>Waiting on referrals and luck.</li><li>Not sure what to say on the call.</li><li>Follow-ups that never happen.</li></ul></div>
+  <div class="mba-arrow">&rarr;</div>
+  <div class="mba-col after"><p class="lbl">( To )</p><ul><li>A way to find customers and reach them.</li><li>Scripts you can use the same day.</li><li>A follow-up that runs on a schedule.</li></ul></div>
+</div></div></section>
+<section class="jm"><div class="wrap">
+  <p class="kicker" style="justify-content:flex-start;"><span class="n">01</span> What we do together</p>
+  <h2 class="jm-h">The outline.</h2>
+  <div class="jm-steps"><div><p class="ix"><span class="n">I</span></p><h3>The offer</h3><p>What you sell, to whom, and what to charge.</p></div><div><p class="ix"><span class="n">II</span></p><h3>The outreach</h3><p>Cold calls and cold email, with the scripts.</p></div><div><p class="ix"><span class="n">III</span></p><h3>The follow-up</h3><p>A cadence, so nobody gets dropped.</p></div><div><p class="ix"><span class="n">IV</span></p><h3>The close</h3><p>Objections, pricing and asking for the money.</p></div></div>
+  <div class="proofbar" style="margin:40px 0 0;"><div class="grid" style="max-width:none;"><div class="cell"><b>Three months</b><span>Length</span></div><div class="cell"><b>Live</b><span>With James and his coaches</span></div><div class="cell"><b>January</b><span>Next group opens</span></div></div></div>
+</div></section>
+<section class="block" style="padding-top:24px;"><div class="wrap"><div class="pagecta">
+  <h2>Ready when you are.</h2>
+  <p>Join the waitlist for the January group, or book a call and we will tell you if it is the right fit.</p>
+  <div class="btnrow"><a href="#/waitlist?d=sales" class="btn solid">Join the waitlist</a><a href="#/apply?s=box" class="btn ghost">Book a call</a><a href="#/courses#list" class="btn ghost">All courses</a></div>
+  <p style="margin-top:22px;font-size:13px;color:var(--muted);">Results are individual and not typical. Nothing here is a promise of income or a specific outcome. <a href="#/legal">Terms, refunds and privacy.</a></p>
+</div></div></section>
+</div>
+<div class="cpage" data-c="ai" hidden>
+<section class="figband mhero" id="cp-ai-top">
+  <div class="art" style="background-image:var(--img-ascend);background-position:50% 25%;" role="img" aria-label="AI Mastery"></div>
+  <div class="wrap">
+    <p class="lbl">( Course 03 &middot; Four weeks )</p>
+    <p class="mh-mission">Put it to work, so it does not replace you.</p>
+    <h1>AI Mastery</h1>
+    <p class="mh-sub">A bootcamp: AI agents, workflows and delegation, and how to put them to work in a business. In plain language.</p>
+    <p class="cfor">For anyone who wants to learn AI</p>
+    <div class="btnrow" style="margin-top:28px;"><a href="#/waitlist?d=ai" class="btn solid">Join the waitlist</a><a href="#/apply?s=box" class="btn ghost">Book a call</a></div>
+  </div>
+</section>
+<section class="mba"><div class="wrap"><div class="mba-grid">
+  <div class="mba-col"><p class="lbl">( The transformation &middot; from )</p><ul><li>Hearing about AI everywhere, using it for nothing.</li><li>Doing every task by hand.</li><li>Worried it comes for the work.</li></ul></div>
+  <div class="mba-arrow">&rarr;</div>
+  <div class="mba-col after"><p class="lbl">( To )</p><ul><li>Knowing what it can and cannot do.</li><li>Agents and workflows doing real work in your business.</li><li>You in charge of it, not replaced by it.</li></ul></div>
+</div></div></section>
+<section class="jm"><div class="wrap">
+  <p class="kicker" style="justify-content:flex-start;"><span class="n">01</span> What we do together</p>
+  <h2 class="jm-h">The outline.</h2>
+  <div class="jm-steps"><div><p class="ix"><span class="n">I</span></p><h3>How it works</h3><p>In plain language, no jargon.</p></div><div><p class="ix"><span class="n">II</span></p><h3>Agents</h3><p>What they are, and what to hand them.</p></div><div><p class="ix"><span class="n">III</span></p><h3>Workflows</h3><p>Connect the steps so the work moves on its own.</p></div><div><p class="ix"><span class="n">IV</span></p><h3>Delegation</h3><p>Give the work out, check it, and put it to work in your business.</p></div></div>
+  <div class="proofbar" style="margin:40px 0 0;"><div class="grid" style="max-width:none;"><div class="cell"><b>Four weeks</b><span>Length</span></div><div class="cell"><b>Live</b><span>A bootcamp, taught by James and his coaches</span></div><div class="cell"><b>January</b><span>Next group opens</span></div></div></div>
+</div></section>
+<section class="block" style="padding-top:24px;"><div class="wrap"><div class="pagecta">
+  <h2>Ready when you are.</h2>
+  <p>Join the waitlist for the January bootcamp, or book a call and we will tell you if it is the right fit.</p>
+  <div class="btnrow"><a href="#/waitlist?d=ai" class="btn solid">Join the waitlist</a><a href="#/apply?s=box" class="btn ghost">Book a call</a><a href="#/courses#list" class="btn ghost">All courses</a></div>
+  <p style="margin-top:22px;font-size:13px;color:var(--muted);">Results are individual and not typical. Nothing here is a promise of income or a specific outcome. <a href="#/legal">Terms, refunds and privacy.</a></p>
+</div></div></section>
+</div>
+<div class="cpage" data-c="social" hidden>
+<section class="figband mhero" id="cp-social-top">
+  <div class="art" style="background-image:var(--img-ballroom);background-position:50% 40%;" role="img" aria-label="Creative and Social Media Mastery"></div>
+  <div class="wrap">
+    <p class="lbl">( Course 04 &middot; Waitlist open )</p>
+    <p class="mh-mission">Make something worth sharing.</p>
+    <h1>Creative &amp; Social Media Mastery</h1>
+    <p class="mh-sub">Content, ads, social and what makes a thing travel. Built for business owners, commercial real estate, apartment buildings, portfolio managers and artists.</p>
+    <p class="cfor">For business owners &middot; commercial real estate &middot; apartment buildings &middot; portfolio managers &middot; artists</p>
+    <div class="btnrow" style="margin-top:28px;"><a href="#/waitlist?d=social" class="btn solid">Join the waitlist</a><a href="#/apply?s=box" class="btn ghost">Book a call</a></div>
+  </div>
+</section>
+<section class="mba"><div class="wrap"><div class="mba-grid">
+  <div class="mba-col"><p class="lbl">( The transformation &middot; from )</p><ul><li>Posting and hoping.</li><li>Content that looks like everyone else&rsquo;s.</li><li>Attention that never turns into leads.</li></ul></div>
+  <div class="mba-arrow">&rarr;</div>
+  <div class="mba-col after"><p class="lbl">( To )</p><ul><li>A look and a voice that are yours.</li><li>Content and ads built to travel.</li><li>Attention that turns into leads, leasing and money.</li></ul></div>
+</div></div></section>
+<section class="jm"><div class="wrap">
+  <p class="kicker" style="justify-content:flex-start;"><span class="n">01</span> What we do together</p>
+  <h2 class="jm-h">The outline.</h2>
+  <div class="jm-steps"><div><p class="ix"><span class="n">I</span></p><h3>Your look and voice</h3><p>What you stand for, and how it shows up.</p></div><div><p class="ix"><span class="n">II</span></p><h3>Content that travels</h3><p>What makes a thing get shared, and how to make it.</p></div><div><p class="ix"><span class="n">III</span></p><h3>Ads</h3><p>Putting money behind what already works.</p></div><div><p class="ix"><span class="n">IV</span></p><h3>Social, every week</h3><p>A steady rhythm, and turning attention into money.</p></div></div>
+  <div class="proofbar" style="margin:40px 0 0;"><div class="grid" style="max-width:none;"><div class="cell"><b>Waitlist open</b><span>Join and we will be in touch</span></div><div class="cell"><b>Content, ads, social</b><span>What it covers</span></div><div class="cell"><b>Five audiences</b><span>Owners, commercial real estate, apartment buildings, portfolio managers, artists</span></div></div></div>
+</div></section>
+<section class="block" style="padding-top:24px;"><div class="wrap"><div class="pagecta">
+  <h2>Ready when you are.</h2>
+  <p>Join the waitlist, or book a call and tell us what you are building.</p>
+  <div class="btnrow"><a href="#/waitlist?d=social" class="btn solid">Join the waitlist</a><a href="#/apply?s=box" class="btn ghost">Book a call</a><a href="#/courses#list" class="btn ghost">All courses</a></div>
+  <p style="margin-top:22px;font-size:13px;color:var(--muted);">Results are individual and not typical. Nothing here is a promise of income or a specific outcome. <a href="#/legal">Terms, refunds and privacy.</a></p>
+</div></div></section>
+</div>
+<div class="cpage" data-c="agency" hidden>
+<section class="figband mhero" id="cp-agency-top">
+  <div class="art" style="background-image:var(--img-seated);background-position:50% 25%;" role="img" aria-label="The Agency Box"></div>
+  <div class="wrap">
+    <p class="lbl">( Course 05 &middot; On the call )</p>
+    <p class="mh-mission">Here is your business. Now we teach you to run it.</p>
+    <h1>The Agency Box</h1>
+    <p class="mh-sub">Not a blank page. A ready-to-run business with the CRM and every script. The first box is Airbnb cleaning.</p>
+    <p class="cfor">For anyone with a job who wants a business handed to them, built</p>
+    <div class="btnrow" style="margin-top:28px;"><a href="#/apply?s=starter" class="btn solid">Apply for the Agency Box</a><a href="#/apply?s=box" class="btn ghost">Book a call</a></div>
+  </div>
+</section>
+<section class="mba"><div class="wrap"><div class="mba-grid">
+  <div class="mba-col"><p class="lbl">( The transformation &middot; from )</p><ul><li>A job, and a blank page.</li><li>Courses that sell you information.</li><li>No customers, no people, no system.</li></ul></div>
+  <div class="mba-arrow">&rarr;</div>
+  <div class="mba-col after"><p class="lbl">( To )</p><ul><li>A business that already works, handed to you built.</li><li>The CRM and every script, ready on day one.</li><li>You own it and run it from your laptop.</li></ul></div>
+</div></div></section>
+<section class="jm"><div class="wrap">
+  <p class="kicker" style="justify-content:flex-start;"><span class="n">01</span> What we do together</p>
+  <h2 class="jm-h">The outline.</h2>
+  <div class="jm-steps"><div><p class="ix"><span class="n">I</span></p><h3>The business, ready to run</h3><p>Exactly how it works, what you sell and how to price it.</p></div><div><p class="ix"><span class="n">II</span></p><h3>The CRM, prebuilt</h3><p>Customers and the people who do the work, already inside.</p></div><div><p class="ix"><span class="n">III</span></p><h3>Every script</h3><p>Emails, texts, calls and follow-up, ready to send.</p></div><div><p class="ix"><span class="n">IV</span></p><h3>Run it, grow it</h3><p>Customers, people, schedule and money, then more territory.</p></div></div>
+  <div class="proofbar" style="margin:40px 0 0;"><div class="grid" style="max-width:none;"><div class="cell"><b>On the call</b><span>Price, shared on the call</span></div><div class="cell"><b>Airbnb cleaning</b><span>The first box</span></div><div class="cell"><b>Monthly</b><span>The CRM is yours on a monthly plan</span></div></div></div>
+</div></section>
+<section class="block" style="padding-top:24px;"><div class="wrap"><div class="pagecta">
+  <h2>Ready when you are.</h2>
+  <p>Apply for the Agency Box, or book a call and we will walk you through it.</p>
+  <div class="btnrow"><a href="#/apply?s=starter" class="btn solid">Apply for the Agency Box</a><a href="#/apply?s=box" class="btn ghost">Book a call</a><a href="#/courses#list" class="btn ghost">All courses</a></div>
+  <p style="margin-top:22px;font-size:13px;color:var(--muted);">Results are individual and not typical. Nothing here is a promise of income or a specific outcome. <a href="#/legal">Terms, refunds and privacy.</a></p>
+</div></div></section>
+</div>
+</div>
 <div class="view" data-view="playbooks">
 <section class="block" id="products" style="padding-top:64px;"><div class="wrap"><p class="kicker">Playbooks</p><h2 class="title">The pieces, on their own.</h2><p class="lede">The tools without the teaching, for those who only want the tools.</p><div class="clist">
       
@@ -2169,7 +2312,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <p class="lede" style="max-width:720px;">I&rsquo;ve built that company. I&rsquo;ve shown other people how to build theirs, people who started exactly where you are. Six months, one call with me every week, and I show you how to do everything: the offer, the clients, the hires, the systems, the AI. Not advice. The whole thing, step by step, until it runs without you.</p>
 
     <div class="pcmonth" style="margin-top:34px;">
-      <div><b>You have a job.</b><span>You want a company. You start with a Agency Box, a business already built with the CRM prebuilt, and we teach you to run it. Any service business, any industry.</span></div>
+      <div><b>You have a job.</b><span>You want a company. You start with an Agency Box, a business already built with the CRM prebuilt, and we teach you to run it. Any service business, any industry.</span></div>
       <div><b>You have a company.</b><span>It runs through you. We put systems and people under it, and take you out of the day-to-day.</span></div>
       <div><b>Either way.</b><span>AI goes to work inside your business, so you&rsquo;re the one using it, not the one it replaces.</span></div>
     </div>
@@ -2348,7 +2491,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
   <div class="wrap">
     <p class="kicker"><span class="n">01</span> The Call</p>
     <h2 class="title" style="max-width:16ch;">RSVP for the Call.</h2>
-    <p class="lede" style="max-width:720px;">Every day at 9 AM Eastern, online, free. The link comes to you, and a reminder before it starts. Questions on the call are anonymous.</p>
+    <p class="lede" style="max-width:720px;">Every day at 9 AM Eastern, online. The link comes to you, and a reminder before it starts. Questions on the call are anonymous.</p>
     <form class="lform" id="f-rsvp" data-kind="call" name="silenzio-call" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
       <input type="hidden" name="form-name" value="silenzio-call" /><p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off" /></label></p>
       <div class="two">
@@ -2420,7 +2563,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <div><label>What you do</label><input name="business" required placeholder="In one line" /></div>
       <div><label>Why you want in</label><textarea name="why" rows="3" placeholder="A sentence or two"></textarea></div>
       <div class="two">
-        <div><label>For</label><select name="door" id="wl-door"><option value="Le Club">Le Club</option><option value="Founding seat">A founding seat</option><option value="Academy — the year ($2,500)">Academy: the year</option><option value="A coach from the crew">Private Coaching: a coach from the crew</option><option value="Course: Artists">Course: Artists</option><option value="The Agency Box — Airbnb cleaning">The Agency Box: Airbnb cleaning</option><option value="The CRM (monthly)">The CRM, monthly</option><option value="Course: AI for everybody">Course: Masters of AI</option><option value="Course: Real estate companies">Course: Real estate</option><option value="Course: Photographers &amp; videographers">Course: Photographers &amp; videographers</option><option value="Course: Creative &amp; social media mastery">Course: Creative &amp; social media mastery</option><option value="Course: Creative &amp; social media mastery, commercial real estate">Course: Creative &amp; social media mastery, commercial real estate</option><option value="Course: Online business">Course: Online business</option><option value="Course: Business owners">Course: Business owners</option><option value="Course: Sales">Course: Sales</option><option value="Course: Personal brand">Course: Personal brand</option><option value="Course: Become a coach">Course: Become a coach</option><option value="A course in the works">A course in the works</option><option value="The Mastermind">The Mastermind</option><option value="The Live Session">The Live Session</option><option value="Digital products">The playbooks</option><option value="BUILT">BUILT, the free community</option></select></div>
+        <div><label>For</label><select name="door" id="wl-door"><option value="Le Club">Le Club</option><option value="Founding seat">A founding seat</option><option value="Academy — the year ($2,500)">Academy: the year (a way in)</option><option value="A coach from the crew">Private Coaching: a coach from the crew</option><option value="Course: Artists">Creative &amp; Social Media Mastery: artists</option><option value="The Agency Box — Airbnb cleaning">The Agency Box: Airbnb cleaning</option><option value="The CRM (monthly)">The CRM, monthly</option><option value="Course: AI for everybody">AI Mastery</option><option value="Course: Real estate companies">Creative &amp; Social Media Mastery: real estate</option><option value="Course: Photographers &amp; videographers">Drop Servicing: photographers &amp; videographers</option><option value="Course: Creative &amp; social media mastery">Creative &amp; Social Media Mastery</option><option value="Course: Creative &amp; social media mastery, commercial real estate">Creative &amp; Social Media Mastery: commercial real estate</option><option value="Course: Online business">Drop Servicing (The Method)</option><option value="Course: Business owners">Drop Servicing: business owners</option><option value="Course: Sales">Sales Mastery</option><option value="Course: Personal brand">Personal brand (not open yet)</option><option value="Course: Become a coach">Course: Become a coach</option><option value="A course in the works">A course in the works</option><option value="The Mastermind">Le Club: the Mastermind</option><option value="The Live Session">The Live Session</option><option value="Digital products">The playbooks</option><option value="BUILT">BUILT, the community</option></select></div>
         <div><label>Who sent you (optional)</label><input name="ref" placeholder="A name" /></div>
       </div>
       <p class="fine">Nothing is committed by asking. <a href="#/legal#privacy" style="color:var(--soft);">Privacy.</a></p>
@@ -2483,7 +2626,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
       <li><b>What we sell.</b> Teaching, coaching, consulting and a private members club. We sell our time, our process and our room. We do not sell results.</li>
       <li><b>No income promises.</b> Nothing on this site, on a call, or in a chat is a promise that you will earn, save or grow by any amount. Any figure about James, the crew or a student is that person's own history, not a forecast of yours. Your results depend on you, your market and things nobody controls.</li>
       <li><b>Not advice.</b> Nothing here is financial, investment, legal, tax or medical advice, and coaching is not therapy or counselling. Talk to a licensed professional before acting on anything that needs one.</li>
-      <li><b>The Call.</b> Free, open, recorded. Questions are shown anonymously; recordings may be published. Don't share anything on the call you wouldn't want published.</li>
+      <li><b>The Call.</b> Open, recorded. Questions are shown anonymously; recordings may be published. Don't share anything on the call you wouldn't want published.</li>
       <li><b>Private Coaching.</b> By application. Six-month term, billed monthly in advance. The hours are capped as written on the page and in your agreement; they don't roll over. Cancel in writing before your first call for a full refund of anything paid. After the first call, the current month is not refundable and the minimum term applies as written in your agreement.</li>
       <li><b>The Consult.</b> One call, one problem, paid in advance. Full refund until the call is scheduled. Reschedule once with a day's notice. No refund after the call takes place.</li>
       <li><b>Academy and the courses.</b> Monthly plans cancel any time; the current month is not refunded. Annual plans: full refund within fourteen days of purchase if you have not attended a live call; after that, not refundable.</li>
@@ -2497,7 +2640,7 @@ section.block.comingsec{padding:96px 0 148px!important;}
 
     <h3 id="refunds">Refunds and cancellation, in one place</h3>
     <ul>
-      <li><b>The Call</b> &mdash; free; nothing to refund.</li>
+      <li><b>The Call</b> &mdash; nothing to refund.</li>
       <li><b>The Consult</b> &mdash; full refund until scheduled; none after the call.</li>
       <li><b>Private Coaching</b> &mdash; full refund before the first call. With James: month one refunded if you give written notice before the second charge, having attended the four calls. Otherwise the month is non-refundable and the minimum term applies.</li>
       <li><b>Academy / courses</b> &mdash; monthly: cancel any time, no partial-month refund; annual: fourteen days, if you haven't attended a live call.</li>
@@ -2552,17 +2695,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/mentorship#call">The Call</a><a href="#/james">James</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.74 · December 17, 2026</span></span>
+  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.76 · December 17, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.74 · December 17, 2026</div>
+<div class="vtag" aria-hidden="true">v2.76 · December 17, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.74 · December 17, 2026';
+const VER='v2.76 · December 17, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -2577,24 +2720,27 @@ if(burger){const setMenu=open=>{mobile.classList.toggle('open',open);burger.setA
 mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));}
 
 /* ---- view router ---- */
-const VIEWS=['home','club','james','mentorship','courses','playbooks','one-on-one','consulting','rsvp','apply','waitlist','consult-intake','thanks','legal','404'];
+const VIEWS=['home','club','james','mentorship','courses','course','playbooks','one-on-one','consulting','rsvp','apply','waitlist','consult-intake','thanks','legal','404'];
 const MOVED={call:'mentorship#call',start:'home',prices:'mentorship',learn:'courses',about:'james',journey:'mentorship',group:'courses',creative:'courses',service:'courses','agency-box':'courses',coaching:'mentorship',mentor:'mentorship',faq:'mentorship#faq'};
-const TITLES={home:'A Private Members Club',club:'Le Club',james:'James Thomas',mentorship:'The Method',call:'The Call',courses:'Method',playbooks:'Playbooks',"one-on-one":'Private Coaching',consulting:'Consulting',rsvp:'RSVP for the Call',apply:'Apply',waitlist:'Waitlist',"consult-intake":'The Consult · Intake',thanks:'Thank you',legal:'Terms · Refunds · Privacy','404':'Not found'};
+const TITLES={home:'A Private Members Club',club:'Le Club',james:'James Thomas',mentorship:'The Method',call:'The Call',courses:'Method',course:'Course',playbooks:'Playbooks',"one-on-one":'Private Coaching',consulting:'Consulting',rsvp:'RSVP for the Call',apply:'Apply',waitlist:'Waitlist',"consult-intake":'The Consult · Intake',thanks:'Thank you',legal:'Terms · Refunds · Privacy','404':'Not found'};
 const NOSTICKY=['rsvp','apply','waitlist','consult-intake','thanks','legal','404'];
 let PARAMS={};
 function showView(name,anchor){
   const q=name.indexOf('?');PARAMS={};if(q>-1){new URLSearchParams(name.slice(q+1)).forEach((v,k)=>PARAMS[k]=v);name=name.slice(0,q);}
+  const CT={sales:'Sales Mastery',ai:'AI Mastery',social:'Creative & Social Media Mastery',agency:'The Agency Box'};
+  if(name==='course'&&!CT[PARAMS.c])name='courses';
   if(MOVED[name]){const t=MOVED[name].split('#');name=t[0];anchor=anchor||t[1]||'';}
   if(!VIEWS.includes(name)) name=(name?'404':'home');
   document.body.classList.toggle('nosticky',NOSTICKY.includes(name));
-  document.title='SILENZIO — '+(TITLES[name]||'')+' · '+VER;
+  document.title='SILENZIO — '+(name==='course'?CT[PARAMS.c]:(TITLES[name]||''))+' · '+VER;
   if(name==='thanks') renderThanks(); if(name==='waitlist'&&PARAMS.d){const m={club:'Le Club',founding:'Founding seat',mmyear:'Academy — the year ($2,500)',coach:'A coach from the crew',artists:'Course: Artists',online:'The Agency Box — Airbnb cleaning',starter:'The Agency Box — Airbnb cleaning',crm:'The CRM (monthly)',ai:'Course: AI for everybody',realestate:'Course: Real estate companies',photo:'Course: Photographers & videographers',social:'Course: Creative & social media mastery',socialcre:'Course: Creative & social media mastery, commercial real estate',dropserv:'Course: Online business',owners:'Course: Business owners',sales:'Course: Sales',mastermind:'The Mastermind',personalbrand:'Course: Personal brand',becomecoach:'Course: Become a coach',product:'Playbooks','course-04':'A course in the works','course-05':'A course in the works','course-06':'A course in the works','course-07':'A course in the works','course-08':'A course in the works',live:'The Live Session',products:'Playbooks',built:'BUILT'};const el=document.getElementById('wl-door');if(el&&m[PARAMS.d])el.value=m[PARAMS.d];}
   if(name==='apply'&&PARAMS.s){const m={james:'James, personally',starter:'The Agency Box — Airbnb cleaning',coach:'A coach from the crew (opening soon)',partner:'Partner: cash + equity',consult:'One Consult',box:'Not sure — tell me'};const el=document.getElementById('apply-seat');if(el&&m[PARAMS.s])el.value=m[PARAMS.s];}
   if(window.gtag&&GA_ID) gtag('event','page_view',{page_title:document.title,page_location:location.href,page_path:'/'+name});
   if(window.fbq&&META_PIXEL) fbq('track','PageView');
   document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.dataset.view===name));
+  document.querySelectorAll('.cpage').forEach(x=>{x.hidden=!(name==='course'&&x.dataset.c===PARAMS.c);});
   document.querySelectorAll('.subnav a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===name));
-  const SECTION={mentorship:'courses',call:'courses',courses:'courses','one-on-one':'courses',consulting:'courses',club:'club',waitlist:'waitlist'};
+  const SECTION={mentorship:'courses',call:'courses',courses:'courses',course:'courses','one-on-one':'courses',consulting:'courses',club:'club',waitlist:'waitlist'};
   document.querySelectorAll('.navlinks a').forEach(a=>a.classList.toggle('here',a.getAttribute('href')==='#/'+(SECTION[name]||name)));
   requestAnimationFrame(()=>{
     if(anchor){const el=document.querySelector('.view.active #'+CSS.escape(anchor));if(el){el.scrollIntoView({behavior:'smooth',block:'start'});return;}}
@@ -2835,7 +2981,6 @@ footer .globaldisc{max-width:var(--max);margin:26px auto 0;padding:18px 28px 92p
 #m-define ol.hm-d{list-style:none;counter-reset:hm;margin:0;padding:0 0 0 20px;border-left:1px solid var(--line)}
 #m-define ol.hm-d li{counter-increment:hm;position:relative;padding-left:30px;margin:0 0 12px;font-size:clamp(17px,1.9vw,21px);line-height:1.5;color:var(--bright);font-weight:300}
 #m-define ol.hm-d li::before{content:counter(hm) ".";position:absolute;left:0;font-family:var(--serif);color:var(--gold)}
-#c-define .hm-w,#m-define .hm-w{font-family:var(--head)!important;font-weight:700!important;letter-spacing:-.02em!important;font-size:clamp(44px,6.4vw,72px)!important;line-height:1!important;color:var(--bright);margin:0 0 12px} /* headword1216 Jay: title font */
 #c-define .hm-w{font-family:var(--serif);font-size:clamp(40px,6vw,64px);line-height:1;color:var(--bright);margin:0 0 10px;letter-spacing:-.01em}
 #c-define .hm-p{font-family:var(--mono,ui-monospace,monospace);font-size:12px;letter-spacing:.12em;color:var(--muted);margin:0 0 22px}
 #c-define .hm-p i{font-family:var(--serif);font-size:16px;letter-spacing:0;color:var(--gold);margin-left:12px}
@@ -3533,6 +3678,8 @@ html{overscroll-behavior-y:none}
 <button id="vtop" type="button" aria-expanded="false" aria-controls="vhist" title="Version history"></button>
 <div id="vhist" role="dialog" aria-label="Version history">
 <div class="vh-k">Version history</div>
+<p><b>v2.76</b>Every course has its own page: who it is for, what changes, what we do together, and where to sign up or book a call. Courses page gets a hero image and an &ldquo;Our courses&rdquo; title.</p>
+<p><b>v2.75</b>The story reads start to finish: five courses in order (Drop Servicing, Sales, AI, Creative &amp; Social Media, Agency Box), each with who it is for. Academy sits in the three ways in, the Mastermind in the club. Definitions match the home one. Cleaner course rows.</p>
 <p><b>v2.69</b>The full drop servicing card is back inside The Method, word for word. Page title fixed.</p>
 <p><b>v2.68</b>Drop servicing is now part of The Method, one course instead of two. Nothing cut.</p>
 <p><b>v2.67</b>The Method headline: Be the company, not the freelancer.</p>
@@ -3592,4 +3739,22 @@ window.addEventListener('hashchange',function(){n++;upd();});
 b.addEventListener('click',function(){if(n>0){n=Math.max(0,n-2);history.back();}else{location.hash='#/home';}});
 window.addEventListener('resize',pos);upd();setTimeout(pos,600);})();</script>
 <style>/* flag1217 v2.64 */ #c-method{border-color:rgba(202,175,134,.6)!important;box-shadow:0 0 0 1px rgba(202,175,134,.18) inset!important} #c-method .ct{font-size:32px!important} #cr-define{padding-top:72px}</style>
+<style>/* v2.75 Jay 12/17: definitions on Le Club, Method and Courses copy the home one exactly; course rows: ring, pills, badge */
+#c-define,#m-define,#cr-define{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+#c-define .wrap,#m-define .wrap,#cr-define .wrap{max-width:760px}
+#cr-define .hm-w{font-family:var(--serif);font-size:clamp(40px,6vw,64px);line-height:1;color:var(--bright);margin:0 0 10px;letter-spacing:-.01em}
+#cr-define .hm-p{font-family:var(--mono,ui-monospace,monospace);font-size:12px;letter-spacing:.12em;color:var(--muted);margin:0 0 22px}
+#cr-define .hm-p i{font-family:var(--serif);font-size:16px;letter-spacing:0;color:var(--gold);margin-left:12px}
+#cr-define ol.hm-d{list-style:none;counter-reset:hm;margin:0;padding:0 0 0 20px;border-left:1px solid var(--line)}
+#cr-define ol.hm-d li{counter-increment:hm;position:relative;padding-left:30px;margin:0 0 12px;font-size:clamp(17px,1.9vw,21px);line-height:1.5;color:var(--bright);font-weight:300}
+#cr-define ol.hm-d li::before{content:counter(hm) ".";position:absolute;left:0;font-family:var(--serif);color:var(--gold)}
+#m-define .hm-w{font-family:var(--serif);font-size:clamp(40px,6vw,64px);line-height:1;color:var(--bright);margin:0 0 10px;letter-spacing:-.01em}
+#courses-list .crow-c .cn{width:52px;height:52px;border:1px solid var(--line-2);color:var(--gold);font-family:var(--serif);font-size:19px;letter-spacing:.04em;box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--line);transition:background .25s,border-color .25s,color .25s}
+#courses-list .crow-c:hover .cn{background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:var(--gold);color:var(--bright)}
+#courses-list .crow-c .cgo{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:188px;height:44px;padding:0 16px;border:1px solid var(--line-2);border-radius:999px;font-family:var(--caps);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--bright);background:transparent;white-space:nowrap;transition:background .25s,border-color .25s,color .25s}
+#courses-list .crow-c:hover .cgo{background:var(--bright);color:var(--bg);border-color:var(--bright)}
+#courses-list .crow-c .cright{align-items:flex-end}
+#courses-list .cbadge{display:inline-block;margin-right:10px;padding:3px 9px;border:1px solid var(--gold);border-radius:999px;font-size:9px;letter-spacing:.2em;color:var(--gold);vertical-align:1px}
+@media(max-width:720px){#courses-list .crow-c .cn{width:40px;height:40px;font-size:15px;box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--line)} #courses-list .crow-c .cright{align-items:flex-start;flex-direction:column;gap:10px} #courses-list .crow-c .cgo{width:100%;max-width:240px}}
+</style>
 </body></html>
