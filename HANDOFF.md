@@ -177,3 +177,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Method tab page lede: "Method is how we teach it. The skills that buy back your time, your location and your money, learned live with James and his coaches. Every course below is part of it."
 - Access block is now "Three ways through it": 01 Academy, 02 Digital products (links to #products), 03 One to one. No prices.
 - Backup of v2.64: backups branch archive/v2.64/index.html.
+
+## v2.66 · December 16, 2026 (Jay, live call 8:25 PM)
+- Jay: never say "digital products" to buyers; they are "Playbooks". Playbooks moved off the Method page to their own page #/playbooks (footer link). Internal form values unchanged.
+- Method page (#/courses) order: Method definition, lede, "Three ways through it" (01 Courses, 02 Academy, 03 One to one, each with a small gold line drawing), every course (The Method first, flagship), then "What we help people do".
+- Backup of v2.65: backups branch archive/v2.65/index.html.
