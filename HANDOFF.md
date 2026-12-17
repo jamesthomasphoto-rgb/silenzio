@@ -190,3 +190,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v2.68 · December 16, 2026 (Jay, live call 8:29 PM)
 - Merged the Drop servicing course into The Method ("I just don't wanna lose any of the stuff"). Its line "Drop servicing: you sell the service, approved people do the work, you keep the difference." is now the third line of The Method definition on the Method course page. Its separate card is off the course list; rows renumbered (and "What we help people do" labels to match). Old #/waitlist?d=dropserv links still work. Nothing cut; the drop servicing deck in project files is untouched.
 - Backup of v2.67 (both pages as they were): backups branch archive/v2.67/index.html.
+
+### v2.69 (December 16, 2026)
+- The full old drop servicing card (Online business, "Drop servicing: turn a skill into a company.", like dropshipping but services, niche, cold call, cold email, hire and delegate, Four weeks) is back word for word on The Method page, under the definition (section m-drop). Restored from archive/v2.46.
+- Static <title> fixed: was "v304 · 15 Dec", now matches the version label.
+- "Six months with James" left in both places on purpose.
