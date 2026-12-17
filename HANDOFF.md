@@ -156,3 +156,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v2.61 · December 16, 2026
 - Phone bottom bar buttons: the v2.60 rule lost to an older `html body #stickycta .btn` rule; now 48px tall with the same selector. Width and look unchanged.
 - Backup of v2.60: backups branch archive/v2.60/index.html.
+
+## v2.62 · December 16, 2026 (Jay, live call 8:19 PM)
+- "Method" tab is now "Courses" (#/courses) in the nav, phone menu, phone bottom bar and footer; the Courses tab lights up on every course page.
+- The old Method page (#/mentorship) is now one course page inside Courses, called The Method ("( A course · The Method )"); the Courses list row reads The Method. Home doors and hero unchanged.
+- Backup of v2.61: backups branch archive/v2.61/index.html.
