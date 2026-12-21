@@ -251,3 +251,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.95 (December 21, 2026)
 - Home founder block: "Le Club is where those who have done the same gather." -> "Le Club is his inner circle, where he brings together the people who move their industries." (Jay: the old line was not true.)
+
+### v2.96 (December 21, 2026)
+- Jay: the v2.95 Le Club line in the founder block is "not it either". Le Club sentence taken out of the founder block for now; block ends "He teaches how it was done." Waiting on his wording. Old lines in archive/v2.94 and v2.95.
