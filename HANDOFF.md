@@ -198,3 +198,13 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.82 (December 21, 2026)
 - Jay (call): remove "$250 a month" from The Method. Removed from the Academy cell in the three ways in, the FAQ answer, and the commented-out old Academy row. Academy now reads $2,500 a year only. Nothing else changed.
+
+### v2.83 (December 21, 2026)
+- Jay (call): "I want the page to totally make sense." Method page (#/courses) only, small edits:
+  - Roadmap: "After the call, the next step is yours." -> "What happens after the call." Three steps: Join the Call, Map your plan (the $2,500 Consult), Start your path (course, Academy or Mentoring; Vault comes with every course). Private Coaching and the separate Vault option removed from the roadmap.
+  - Section kicker "Three ways in" -> "How it works" (it repeated the "Three ways in." heading below it).
+  - Courses cell: "The six are below." -> "Every course is below, and each one comes with the Vault."
+  - Other ways in, Vault tile: "Comes with every course."
+  - "Heard enough?" button: "See Private Coaching" -> "See Mentoring".
+  - FAQ (Drop Servicing page): "Private Coaching and Le Club" -> "Mentoring and Le Club".
+- v2.82 note: monthly price also removed from the public version history line.
