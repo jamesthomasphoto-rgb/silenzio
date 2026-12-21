@@ -271,3 +271,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - The Mint: the student portal, as an empty preview at #/mint. Button "The Mint" in the desktop nav (gold), the phone menu and the footer.
 - OS-style shell: left rail with Courses, Modules, Vault; each one empty (count 0, lock, "Join The Mint" to #/courses#ways). Definition under the title: "Mint / mɪnt / verb. To make money, the way a mint strikes coins. The Mint is where you learn to build what makes yours."
 - On purpose: no sign-in, no data, no links to the OS or any real portal (the live link is shared). Edit the definition in the .mt-dd paragraph.
+
+## v3.01 · December 21, 2026 (Jay, voice)
+- The Mint is where people who join a course enter: "Enter The Mint" line under Our courses (#/courses#list). "Join The Mint" buttons go to the course list.
+- Definition is now the dictionary meaning (Merriam-Webster / Oxford sense): mint, noun 1. a place where money is made; 2. a large sum of money ("to make a mint"); verb, to make coins by stamping metal; to make money.
+- Still no sign-in, no payment, nothing real behind The Mint. Course waitlist buttons unchanged.
