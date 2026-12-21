@@ -290,3 +290,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.05 · December 21, 2026 (Jay, voice)
 - All sound removed (ambient code, speaker button, "Enter with sound", saved preference cleared).
 - New silent opening (about 2.7s, once per visit, Skip/tap/Esc ends it, reduced-motion skips it): the coin is struck with a gold ring and a small shake, gold cracks run across the hero image, the shards open outward and the hero settles as locked.
+
+## v3.06 · December 21, 2026 (Jay, voice: "too cheesy")
+- Opening made restrained: no shake, no gold flash, no word. The coin presses in with a soft shadow, one fine hairline fracture (thin white, low opacity) runs down the image, the two halves part slightly and fade onto the hero. About 2.3s.
+- Dojo preview tile toned down to a quiet dark gradient.
