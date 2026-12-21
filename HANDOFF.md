@@ -195,3 +195,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - The full old drop servicing card (Online business, "Drop servicing: turn a skill into a company.", like dropshipping but services, niche, cold call, cold email, hire and delegate, Four weeks) is back word for word on The Method page, under the definition (section m-drop). Restored from archive/v2.46.
 - Static <title> fixed: was "v304 · 15 Dec", now matches the version label.
 - "Six months with James" left in both places on purpose.
+
+### v2.82 (December 21, 2026)
+- Jay (call): remove "$250 a month" from The Method. Removed from the Academy cell in the three ways in, the FAQ answer, and the commented-out old Academy row. Academy now reads $2,500 a year only. Nothing else changed.
