@@ -231,3 +231,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.89 (December 21, 2026)
 - Jay: "I want to plug a whole thing on spirituality. Mindset." / "Under drop servicing, you could call it rich, fit, sick." New course card #c-rfs right after Drop Servicing: Waitlist open; Rich·Fit·Sick; "The mindset and the spirit behind the work. A clear mind, a body trained every day, and the inner discipline to build a company and a life that last."; for founders, anyone in Method, anyone who wants all three; links to #/one-on-one#rfs (existing Rich·Fit·Sick definition). Course numbers renumbered. No price.
+
+### v2.90 (December 21, 2026)
+- Jay: Rich·Fit·Sick "should be the mindset course" (rich life and wealth, fit/strong/best shape, best version of yourself, spiritual and powerful mindset, "living a beautiful life"). Card #c-rfs: sub-line "The mindset course."; text "Rich in life and wealth, fit in body, strong in mind and spirit. The art of becoming your best self, and living beautifully." No separate Mindset section exists.
