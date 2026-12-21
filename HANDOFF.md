@@ -245,3 +245,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.93 (December 21, 2026)
 - Course numbers renumbered over visible rows only (01 Drop Servicing ... 07 Agency Box); v2.89 had counted hidden rows. Agency Box and Rich·Fit·Sick buttons now line up like the other cards.
+
+### v2.94 (December 21, 2026)
+- Jay: course titles "shouldn't all be all caps, just the first letters." #courses-list .crow-c .ct text-transform none (titles already written in title case). Roadmap step 2 $2,500 untouched (it was on the One Consult item before tonight; coordinator asking Jay).
