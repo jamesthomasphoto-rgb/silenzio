@@ -326,3 +326,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.12 · December 21, 2026
 - Fix: desktop hero photo now takes the new whole-head framing (the old rule had won), so the gold seams line up; hero gold softer behind the headline (shimmer 36 to 60 percent).
+
+## v3.13 · December 21, 2026 (Jay, voice)
+- Home globe replaced with the Drop Servicing half globe (.sz-horizon, same engine, same crop, drag hint). The old full #h-globe section markup is in archive/v3.12 on backups; its CSS left in place, unused.
