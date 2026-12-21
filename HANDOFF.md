@@ -234,3 +234,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.90 (December 21, 2026)
 - Jay: Rich·Fit·Sick "should be the mindset course" (rich life and wealth, fit/strong/best shape, best version of yourself, spiritual and powerful mindset, "living a beautiful life"). Card #c-rfs: sub-line "The mindset course."; text "Rich in life and wealth, fit in body, strong in mind and spirit. The art of becoming your best self, and living beautifully." No separate Mindset section exists.
+
+### v2.91 (December 21, 2026)
+- Phone (max 720px): course cards compact, all same size (less padding, smaller type, two-line descriptions, "who it is for" line and photographers link hidden on phone only; desktop unchanged).
+- Stat: "Billions" -> "$10B+" in real estate marketed (Jay: figures, not the word; 1,500 properties at $30M-$100M+ each).
+- Roadmap step 2 text: "A private session with James on where you stand, what's in your way, and the clearest path forward. $2,500."
