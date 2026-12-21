@@ -276,3 +276,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - The Mint is where people who join a course enter: "Enter The Mint" line under Our courses (#/courses#list). "Join The Mint" buttons go to the course list.
 - Definition is now the dictionary meaning (Merriam-Webster / Oxford sense): mint, noun 1. a place where money is made; 2. a large sum of money ("to make a mint"); verb, to make coins by stamping metal; to make money.
 - Still no sign-in, no payment, nothing real behind The Mint. Course waitlist buttons unchanged.
+
+## v3.02 · December 21, 2026
+- Phone: The Mint starts below the floating Back button (was overlapping its corner).
