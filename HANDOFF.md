@@ -398,3 +398,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.43 · December 21, 2026
 - On the home page the whole top-left logo (coin and name) replays the opening, so a tap anywhere on it works.
+
+## v3.44 · December 21, 2026
+- Desktop hero picture sized to the window (112% of its height) and placed exactly like the opening, so the statue no longer grows when the opening hands over.
