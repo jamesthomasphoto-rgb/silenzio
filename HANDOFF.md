@@ -389,3 +389,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.41 · December 21, 2026
 - Small plain-text version number at the very top on every screen (centred on phones, top right on desktop). Not clickable, opens nothing. Full version history lives only on the Silenzio card in OS Ventures and in this file.
+
+## v3.42 · December 21, 2026
+- Desktop home hero keeps the opening's look: black (#080D13) runs to both edges, the blue cast is gone (hero background, blue haze and navy overlay replaced with neutral black; picture at full strength). Phone hero unchanged.
+- Japanese line under "Silenzio" on the home hero removed (phone and desktop). Share preview og-v342.png: the katakana under the coin replaced by "Silenzio" with the z in gold.
+- The z in the hero "Silenzio" is the wordmark gold (#CAAF86).
+- On the home page, tapping the top-left coin replays the opening (skip still works; reduced motion just scrolls to top). From other pages the coin still goes home.
