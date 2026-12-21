@@ -257,3 +257,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.97 (December 21, 2026)
 - Founder block Le Club line (Jay: it's his own network, people he met along the way, and others invited in): "Le Club is his network: the people he's built with along the way, and those they invite in."
+
+### v2.98 (December 21, 2026)
+- Founder block Le Club line, final pass (Jay: a mixture of people who have done the same, his network, and people invited in; share ideas, make an impact, "do sick shit together", "it's a gang, say it better"): "Le Club is his circle: people who have built what he has, people he has met along the way, and those they bring in. Together they share ideas, make an impact, and live remarkably doing it." ("brotherhood" from the coordinator note not used: the club is not men only.)
