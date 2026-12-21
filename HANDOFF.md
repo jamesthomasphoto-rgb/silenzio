@@ -286,3 +286,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.04 · December 21, 2026 (Jay, voice)
 - Each locked tile in The Mint reads "Unlock required"; each tab has one line on what unlocks and an Unlock button.
 - New fourth tab, Dojo (locked): "Your Dojo is your training world inside The Mint. It levels up with your tier, opens AI tools as you go, and changes how The Mint looks as you rise." Frosted forest-tone preview tile.
+
+## v3.05 · December 21, 2026 (Jay, voice)
+- All sound removed (ambient code, speaker button, "Enter with sound", saved preference cleared).
+- New silent opening (about 2.7s, once per visit, Skip/tap/Esc ends it, reduced-motion skips it): the coin is struck with a gold ring and a small shake, gold cracks run across the hero image, the shards open outward and the hero settles as locked.
