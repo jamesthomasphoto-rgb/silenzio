@@ -329,3 +329,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.13 · December 21, 2026 (Jay, voice)
 - Home globe replaced with the Drop Servicing half globe (.sz-horizon, same engine, same crop, drag hint). The old full #h-globe section markup is in archive/v3.12 on backups; its CSS left in place, unused.
+
+## v3.14 · December 21, 2026 (Jay, voice)
+- Opening rebuilt: coin falls and stops (no bounce), spins three turns with a gold ring flash and fine sparks, then gold draws into the statue's real cracks one by one (SVG strokes with a travelling spark), the metallic gold layer settles in, and シレンツィオ writes itself in character by character on the jaw. Then the hero opens. About 3.9 seconds; tap or Skip ends it.
+- Crack scan: 21 seams traced along the photo's real cracks (ridge detection snapped to hand-picked corridors), gold varies lighter and darker along each seam. img/kintsugi.png regenerated; kintsugi-glint.png regenerated; kintsugi-jp.png no longer used (Japanese is live text in the opening).
+- Hero at rest: gold toned down (34 percent, muted), faint glint every ~11 seconds.
+- Coin: beads and lettering now gold, crack traced on the coin's own crack, gold rim, シレンツィオ on the face.
