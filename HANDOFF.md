@@ -383,3 +383,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.39 · December 21, 2026
 - Experience hero framed higher on desktop so the tops of the Temple of Saturn columns show.
+
+## v3.40 · December 21, 2026
+- Phone pass: with the menu open, the tab row and the Back button hide behind it; the Japanese next to Concierge (and Mint) drops to its own line on phones instead of being cut off.
