@@ -309,3 +309,10 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
   - Method: hero line "Build online businesses for time, location and financial freedom."; Our courses intro "Online business, taught by the people who built it. Every course, on one page..."; Drop Servicing card adds "For anyone who wants an online business"; FAQ "Are there live calls?" (daily 9 AM Call, Academy weekly call with James, Mentoring every week).
   - Consult: "Private Coaching" leftovers renamed to Mentoring.
 - Kept as decided today: Le Club over the Founders Club; no tier labels; $2,500 consult unchanged.
+
+## v3.10 · December 21, 2026 (Jay, voice)
+- Method page more visual (like Drop Servicing): three image doors (Courses, Academy, Mentoring), a quote band ("Skills that buy back your time, your location and your money."), a faint image on every course row, and a large "The Mint, the Method dashboard" card before the Call.
+- Course pages (Sales, AI, Creative & Social, Digital Products): "Why it matters" now sits beside a black and white image.
+- Le Club card image is now the Ball (img-ball).
+- The Mint labelled "The Method dashboard".
+- New: The Concierge (#/concierge), the Experience dashboard, reached from "Enter The Concierge" on the Experience page (page otherwise unchanged), phone menu and footer. Preview only, "Invitation required": Home (Ball image, definition of concierge), The Trips (Monaco, Ibiza, Bali, Tulum + itinerary days), The Table (seating, the evening), The House (rooms), Calendar (four trips and the Ball marked), The Circle (members, no names). "Request an introduction" goes to the Le Club waitlist.
