@@ -279,3 +279,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.02 · December 21, 2026
 - Phone: The Mint starts below the floating Back button (was overlapping its corner).
+
+## v3.03 · December 21, 2026 (Jay, voice)
+- The Mint never says empty: Courses, Modules and Vault each show blurred locked tiles, a lock, "Members only" and an Unlock button (to the course list). No course titles or numbers.
