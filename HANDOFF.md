@@ -242,3 +242,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.92 (December 21, 2026)
 - Stat "$10B+" -> "$40B+" in real estate marketed (Jay: some properties are hundreds of millions; floor about $30M x 1,374 Ledger deals = about $41B).
+
+### v2.93 (December 21, 2026)
+- Course numbers renumbered over visible rows only (01 Drop Servicing ... 07 Agency Box); v2.89 had counted hidden rows. Agency Box and Rich·Fit·Sick buttons now line up like the other cards.
