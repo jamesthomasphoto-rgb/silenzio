@@ -427,3 +427,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.49 · December 21, 2026
 - Share picture back to the coin with the Japanese (same image as og-v334.png, renamed og-coin-v349.png so iMessage and WhatsApp fetch it fresh). Site unchanged.
 - STANDING (Jay Dec 21): the coin is the Silenzio share picture. Do not swap it when the site changes unless Jay asks. Statue preview og-v347.png kept in the repo as a private backup.
+
+
+## v3.50 · December 21, 2026
+- Desktop hero statue back to the darker look from before v3.42 (Jay: too bright since). Statue brightness .58 (was .95 since v3.42), crack gold .8. Black edges, gold cracks, phone and coin share picture unchanged. Measured statue brightness (90th percentile) at 1440: v3.41 45, v3.42 to v3.49 76 to 82.
