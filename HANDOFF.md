@@ -352,3 +352,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Opening rebuilt on the v3.20 order: statue in at 0.1s; シレンツィオ brushes in large in the centre (about half the old full-height size) from 0.6s while the gold traces every crack (2.4s each, 0.04s apart) with sparks; hold; at 4.0s the whole picture twists 540 degrees with motion blur and shrinks into the coin; coin spins 4.6s to 6.5s and stops upright; page at 6.8s, end 7.7s.
 - Home hero: シレンツィオ in brush under the Silenzio title (hero line unchanged).
 - Phone nav fix from v3.28 kept. Link preview og-v321.png (coin + シレンツィオ) still matches the look.
+
+## v3.30 · December 21, 2026 (Jay, voice)
+- 13 more cracks found by a ridge scan limited to the face and neck (drapery edges excluded), added as gold traces (thinner, 0.7s + 0.06s apart) on top of the 21 originals; mapped onto the coin trace (11 segments inside the coin face). Coin logo image itself unchanged.
