@@ -340,5 +340,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Coin carries the same crack pattern as the statue face (face crack scan mapped onto the coin by a scale/rotate fit on the main crack), in the logo, the opening trace and the link preview.
 - Link preview (og:image / twitter:image) = og-v321.png: the gold-cracked coin with シレンツィオ on dark, 1200x630. Description = the hero line. og.png kept for older shares.
 
-## v3.23 · December 21, 2026
-- Big brushed シレンツィオ: brush clip widened so the right edge of each stroke is no longer cut off.
+## v3.24 · December 21, 2026 (Jay, voice)
+- Opening back to coin first (v3.19 order): coin drops in, spins like a wheel, stops upright, zooms into the face. Coin carries the face-mapped cracks.
+- Then シレンツィオ brushes in top to bottom (about half the screen height on phone, full height on desktop), then shrinks onto its spot on the face; then the gold draws into the cracks; hero at about 12.9s.
+- Face crack timeline shifted +3.9s from v3.19 to make room. Copy changes from v3.22 kept.
