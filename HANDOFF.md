@@ -254,3 +254,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.96 (December 21, 2026)
 - Jay: the v2.95 Le Club line in the founder block is "not it either". Le Club sentence taken out of the founder block for now; block ends "He teaches how it was done." Waiting on his wording. Old lines in archive/v2.94 and v2.95.
+
+### v2.97 (December 21, 2026)
+- Founder block Le Club line (Jay: it's his own network, people he met along the way, and others invited in): "Le Club is his network: the people he's built with along the way, and those they invite in."
