@@ -386,3 +386,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.40 · December 21, 2026
 - Phone pass: with the menu open, the tab row and the Back button hide behind it; the Japanese next to Concierge (and Mint) drops to its own line on phones instead of being cut off.
+
+## v3.41 · December 21, 2026
+- Small plain-text version number at the very top on every screen (centred on phones, top right on desktop). Not clickable, opens nothing. Full version history lives only on the Silenzio card in OS Ventures and in this file.
