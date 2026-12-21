@@ -345,10 +345,5 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Then シレンツィオ brushes in top to bottom (about half the screen height on phone, full height on desktop), then shrinks onto its spot on the face; then the gold draws into the cracks; hero at about 12.9s.
 - Face crack timeline shifted +3.9s from v3.19 to make room. Copy changes from v3.22 kept.
 
-## v3.26 · December 21, 2026 (Jay, voice)
-- v3.25 shipped with a broken splice (part of the page cut); replaced within minutes by v3.26, built from v3.24.
-- Opening restored to the v3.18 animation (coin first, wheel spin, stops upright, grows into the face, gold + シレンツィオ), only change: coin trace uses the face-matched cracks and the new coin image.
-- Nav: tiny シレンツィオ beside the SILENZIO wordmark (9px, 8px on phone).
-- Nav coin pops and spins (0.9s) on every page change.
-- Kept: link preview og-v321.png, after-the-call copy, call times inside The Mint.
-- Standing rule (Jay): every visual change that alters the look refreshes the link preview (og:image 1200x630, centre square safe for WhatsApp) under a new filename, og:title/description current; check og tags on each release.
+## v3.27 · December 21, 2026 (Jay, voice)
+- Opening in sync (from v3.18 pieces): statue fades in from 0.3s behind the coin drop; coin spins 1.3s to 3.5s and stops upright; gold cracks (1.3s, light stagger) and シレンツィオ (1.5s, 0.18s apart) come in during the spin; coin grows into the face at 3.5s; hero at about 5.6s.
