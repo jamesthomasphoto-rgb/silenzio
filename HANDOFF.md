@@ -370,3 +370,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Phone top bar: hamburger is a 40px button, vertically centred, flush right; bar padding 10px 18px; wordmark 17px and "with James Thomas" 7.5px so the row fits 390 and 430 (sub hidden at 380 and below, as before).
 - Version label is plain text only: no button, no tap target. The public version history panel is removed from the site; history lives in this file, the backups branch and the OS venture profile.
 - Top-right version label hidden on phones and tablets; footer keeps the small version.
+
+## v3.36 · December 21, 2026
+- Concierge now sits in Experience and Mint in Method: a tab row under the top bar on those pages (Experience: Le Club, Retreats, Concierge; Method: Courses, The Call, Mint). Phone menu lists Mint under Method and Concierge under Experience.
+- Labels: "The Mint" is now "Mint", "The Concierge" is now "Concierge", everywhere on the site.
