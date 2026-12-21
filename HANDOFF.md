@@ -435,3 +435,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.51 · December 21, 2026
 - Desktop hero matched to the phone look Jay likes: statue softer and dimmed (contrast 1.15, brightness .72, slight blur, .78 strength), crack gold .55 like phone, dark veil top to bottom in pure black. Replaces v3.50 darkening. Phone, words, layout and coin share picture unchanged.
+
+
+## v3.52 · December 21, 2026
+- Request access form (#/waitlist) gets an optional "How you came in" choice: James sent me, I know James personally, Through someone else, I found it on my own. Never required. "Who sent you" name box kept.
+- A link ending ?via=james or ?via=known preselects the first two answers.
+- Where answers go: the form has no live inbox on GitHub Pages (Netlify forms only work on Netlify). It falls back to opening the visitor's own email app with a filled-in email to james@thomasproductionsco.com, VIA line included, plus a copy in their browser. Arrives only if they press send. Fix needs a form endpoint (FORM_ENDPOINT) such as a Google Apps Script into the backup Sheet or the OS.
