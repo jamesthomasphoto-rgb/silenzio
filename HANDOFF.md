@@ -347,3 +347,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.27 · December 21, 2026 (Jay, voice)
 - Opening in sync (from v3.18 pieces): statue fades in from 0.3s behind the coin drop; coin spins 1.3s to 3.5s and stops upright; gold cracks (1.3s, light stagger) and シレンツィオ (1.5s, 0.18s apart) come in during the spin; coin grows into the face at 3.5s; hero at about 5.6s.
+
+## v3.28 · December 21, 2026 (Jay, voice)
+- Opening about 7s: coin spin 1.3s to 3.9s, zoom at 4.2s; gold traces each crack with its spark (2s per crack, 0.09s apart from 1.5s); シレンツィオ from 1.8s, 0.24s apart; gold glow 2.8s; hero 5.6s, end 7s. Statue still fades in from 0.3s.
+- Phone nav: tiny シレンツィオ sits under the wordmark (7px) so "with James Thomas" stays readable.
