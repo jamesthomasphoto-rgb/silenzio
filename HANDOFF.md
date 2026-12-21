@@ -353,5 +353,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Home hero: シレンツィオ in brush under the Silenzio title (hero line unchanged).
 - Phone nav fix from v3.28 kept. Link preview og-v321.png (coin + シレンツィオ) still matches the look.
 
-## v3.30 · December 21, 2026 (Jay, voice)
-- 13 more cracks found by a ridge scan limited to the face and neck (drapery edges excluded), added as gold traces (thinner, 0.7s + 0.06s apart) on top of the 21 originals; mapped onto the coin trace (11 segments inside the coin face). Coin logo image itself unchanged.
+## v3.31 · December 21, 2026 (Jay, voice)
+- Coin logo (favicon.png, nav coin, opening coin) now carries the 13 new cracks as well (gold lines drawn along the mapped paths). Cache bust ?v=331.
+- Link preview refreshed: og-v331.png (same layout, updated coin). og:image and twitter:image point to it.
