@@ -380,3 +380,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.38 · December 21, 2026
 - Experience (Le Club) hero image: the Roman Forum at golden hour, Temple of Saturn (Pexels photo 36846564, free to use under the Pexels license), img/exp-hero-forum.jpg 2400x1350. Copy unchanged; home hero untouched; link preview unchanged (home look did not change).
+
+## v3.39 · December 21, 2026
+- Experience hero framed higher on desktop so the tops of the Temple of Saturn columns show.
