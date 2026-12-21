@@ -330,7 +330,5 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.13 · December 21, 2026 (Jay, voice)
 - Home globe replaced with the Drop Servicing half globe (.sz-horizon, same engine, same crop, drag hint). The old full #h-globe section markup is in archive/v3.12 on backups; its CSS left in place, unused.
 
-## v3.15 · December 21, 2026 (Jay, voice: "give the whole page a fresh look")
-- Look only; copy, hero line, nav and page order unchanged. Backup of v3.14 on backups.
-- Gold kintsugi seams between sections, gold kickers, gold edge on cards on hover, gold frame on image tiles, coin logo in the menu bar, hanko seal 静 ("quiet") in the footer.
-- Japanese beside names and definitions (Yuji Syuku font): Mission 使命, Le Club ル・クラブ, Method 方法, Studio owner スタジオオーナー, mint 造幣, concierge コンシェルジュ, The Founders Club ファウンダーズ・クラブ, Dojo 道場; Mint tabs Courses 講座, Modules モジュール, Vault 金庫; Concierge tabs The Trips 旅, The Table 食卓, The House 邸宅, Calendar 暦, The Circle 仲間.
+## v3.16 · December 21, 2026 (Jay, voice)
+- Opening slower (about 5.6 seconds). Coin falls (no bounce), lands, turns like a wheel (one and a half turns, easing to a stop) while gold traces its rim, an inner ring and its crack; the plain coin warms into the gold coin as it turns. Then the face cracks draw in, シレンツィオ writes in, and the hero opens. img/coin-plain.png = the coin before gold (used only at the start of the opening).
