@@ -248,3 +248,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.94 (December 21, 2026)
 - Jay: course titles "shouldn't all be all caps, just the first letters." #courses-list .crow-c .ct text-transform none (titles already written in title case). Roadmap step 2 $2,500 untouched (it was on the One Consult item before tonight; coordinator asking Jay).
+
+### v2.95 (December 21, 2026)
+- Home founder block: "Le Club is where those who have done the same gather." -> "Le Club is his inner circle, where he brings together the people who move their industries." (Jay: the old line was not true.)
