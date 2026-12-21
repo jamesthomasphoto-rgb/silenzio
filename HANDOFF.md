@@ -323,3 +323,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - LOGO RULE (Jay 12/21): from now on the Silenzio logo is the kintsugi coin: gold seams in the face, a gold rim, シレンツィオ over the face. favicon.png replaced; old logo kept privately on the backups branch (archive/logo/favicon-before-v3.11.png). Use this coin everywhere (site icon, nav, The Mint, The Concierge, venture profile).
 - Desktop hero no longer zoomed in: the whole head shows centered (phone unchanged).
 - Dojo tab in The Mint carries シレンツィオ beside the title.
+
+## v3.12 · December 21, 2026
+- Fix: desktop hero photo now takes the new whole-head framing (the old rule had won), so the gold seams line up; hero gold softer behind the headline (shimmer 36 to 60 percent).
