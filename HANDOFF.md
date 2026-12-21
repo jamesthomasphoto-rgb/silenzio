@@ -422,3 +422,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.48 · December 21, 2026
 - Phone hero: crack gold at .55 so it sits in the dimmer phone statue instead of sitting on top. Desktop unchanged.
+
+
+## v3.49 · December 21, 2026
+- Share picture back to the coin with the Japanese (same image as og-v334.png, renamed og-coin-v349.png so iMessage and WhatsApp fetch it fresh). Site unchanged.
+- STANDING (Jay Dec 21): the coin is the Silenzio share picture. Do not swap it when the site changes unless Jay asks. Statue preview og-v347.png kept in the repo as a private backup.
