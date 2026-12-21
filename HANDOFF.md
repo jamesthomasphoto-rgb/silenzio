@@ -401,3 +401,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.44 · December 21, 2026
 - Desktop hero picture sized to the window (112% of its height) and placed exactly like the opening, so the statue no longer grows when the opening hands over.
+
+
+## v3.45 · December 21, 2026
+- Desktop hero and opening background set to true black (#000) so the statue picture and both side edges read as one black surface (was navy #080D13 beside a black picture).
+- No haze or tint: hero ::before off, ::after uses pure black only (soft dark behind the words, fade to black at the bottom). Phone unchanged.
