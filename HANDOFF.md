@@ -225,3 +225,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.87 (December 21, 2026)
 - Club page "Two groups" line: was "Private, and by referral only. A membership of its own; Method is not required." (contradicted the Founders Club). Now "Le Club is by invitation only, and no course buys a seat. The Founders Club is for members of The Method."
+
+### v2.88 (December 21, 2026)
+- Home mission (Jay: bring together people who move their industries, ideas that matter, real impact, see the world and live well; "not to be taken literally", brand voice). Now: 1. To bring together the people who move their industries. 2. To turn ideas that matter into real impact. 3. To see the world and live well, on our own time. (was: "To do work that matters, and see the world while we do it." / "To live well, in private, on our own time.") Libertinus Serif kept.
