@@ -208,3 +208,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
   - "Heard enough?" button: "See Private Coaching" -> "See Mentoring".
   - FAQ (Drop Servicing page): "Private Coaching and Le Club" -> "Mentoring and Le Club".
 - v2.82 note: monthly price also removed from the public version history line.
+
+### v2.84 (December 21, 2026)
+- Jay (call): "I want the page to totally make sense." Method page: "Other ways in" block removed; Call heading "Start on the Call." -> "Ask James anything, live."; the six call topics each get one line on what is covered; roadmap step 1 says "Every day at 9am Eastern. Listen, or ask James anything."; repeated sentence removed from the How it works lede; side-business kicker -> "Where to start"; stat "$100M+ in real estate assets marketed" -> "Billions in real estate marketed" (Jay: ~1,500 properties, each $30M-$100M+).
+- Course cards all the same size (equal rows; Drop Servicing title no longer larger).
+- Agency Box: name is "Agency Box" everywhere; status "Waitlist open"; "Apply for the Agency Box" buttons -> "Join the waitlist" (#/waitlist?d=starter). Form values unchanged.
+- Home mission: line 2 -> "To do work that matters, and see the world while we do it."; mission block set in Libertinus Serif (Wikipedia look).
