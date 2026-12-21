@@ -344,3 +344,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Opening back to coin first (v3.19 order): coin drops in, spins like a wheel, stops upright, zooms into the face. Coin carries the face-mapped cracks.
 - Then シレンツィオ brushes in top to bottom (about half the screen height on phone, full height on desktop), then shrinks onto its spot on the face; then the gold draws into the cracks; hero at about 12.9s.
 - Face crack timeline shifted +3.9s from v3.19 to make room. Copy changes from v3.22 kept.
+
+## v3.25 · December 21, 2026 (Jay, voice)
+- Opening: coin first (spin, upright, zoom into face). Then one beat at 4.6s: all six シレンツィオ characters brush in at once (smaller: about 36% of screen height on phone, 66% on desktop) while the gold draws into every crack at once; the Japanese settles onto the face at 7.1s; hero at about 9.4s.
+- Crack overlay sized from the intro box itself (not the window), so it stays on the photo cracks when phone toolbars change the height.
+- Standing rule (Jay): every visual change that alters the look refreshes the link preview (og:image 1200x630, centre square safe for WhatsApp) under a new filename, and og:title/description stay current; check the og tags on each release.
