@@ -222,3 +222,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ### v2.86 (December 21, 2026)
 - Jay: Le Club is the signature, the inner circle, his own network plus people met along the way; invitation or referral only ("you don't just get into it"). Founders Club is exclusive too, but a tier below, for Method and Mentoring members; some may be invited into Le Club by referral.
 - Club page: Le Club card now first, "( I ) The inner circle", button "Request an introduction"; Founders Club card second, "( II ) The mastermind", "Open to founders and to everyone in Method" removed, "Select members may be invited into Le Club". Definition line 3: "A tier below it, the Founders Club..."
+
+### v2.87 (December 21, 2026)
+- Club page "Two groups" line: was "Private, and by referral only. A membership of its own; Method is not required." (contradicted the Founders Club). Now "Le Club is by invitation only, and no course buys a seat. The Founders Club is for members of The Method."
