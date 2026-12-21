@@ -360,3 +360,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Audit: only one opening script exists (no old copy running). Heavy parts removed: drop-shadow filters on 68 animated SVG crack paths, full-screen blur on the twist, blur on the brush and katakana. Cracks now: fine gold line (1.35px) + soft wide halo stroke (no filters) + spark.
 - Big Japanese waits for the Yuji Syuku font (max 0.9s) and keeps the timeline in sync; nav and hero katakana fade in once the font is ready (no late swap).
 - Opening images preloaded in <head>. Home globe skips drawing while the opening is on.
+
+## v3.34 · December 21, 2026 (Jay, voice: "lines are drawing on the clothes", "too many gold lines on the coin", "not following real cracks")
+- Crack map rebuilt by eye at 2x and snapped to the ridge map: 8 real cracks only (long face crack, cheek, chin branch, under-eye, temple, neck vertical, two neck). Everything on clothes, edges, shadows or guessed dropped.
+- New img/kintsugi.png + kintsugi-glint.png (gold filling the cracks, tapered, modest glow) used by the opening and the hero; opening SVG traces = the same 8, thinner and softer.
+- Coin (favicon, nav coin, opening coin): rebuilt from the plain coin with only 3 cracks (long crack, cheek, chin). Link preview og-v334.png. Cache bust ?v=334.
