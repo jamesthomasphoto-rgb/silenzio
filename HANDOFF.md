@@ -282,3 +282,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.03 · December 21, 2026 (Jay, voice)
 - The Mint never says empty: Courses, Modules and Vault each show blurred locked tiles, a lock, "Members only" and an Unlock button (to the course list). No course titles or numbers.
+
+## v3.04 · December 21, 2026 (Jay, voice)
+- Each locked tile in The Mint reads "Unlock required"; each tab has one line on what unlocks and an Unlock button.
+- New fourth tab, Dojo (locked): "Your Dojo is your training world inside The Mint. It levels up with your tier, opens AI tools as you go, and changes how The Mint looks as you rise." Frosted forest-tone preview tile.
