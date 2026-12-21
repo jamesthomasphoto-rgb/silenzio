@@ -265,3 +265,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Jay (call): opening animation built from the coin and the hero image, plus background music.
 - Intro overlay #szintro (first visit per browser session only; skipped for reduced-motion): the coin (favicon.png) turns in with "SILENZIO" under it, then the hero image (--img-laurel, same position/filter as the hero) opens out from the coin as a widening circle and settles, then fades onto the real hero. About 3.3 seconds; tap anywhere, Esc/Enter or "Skip" ends it.
 - Sound: no audio file and nothing licensed; a calm ambient chord pad generated in the browser (Web Audio). Browsers block autoplay with sound, so it starts only on "Enter with sound" or the small speaker button (bottom left, above the sticky bar). Choice remembered (localStorage szSound); if on, it resumes on the first tap of a later visit.
+
+
+## v3.00 · December 21, 2026 (Jay, voice)
+- The Mint: the student portal, as an empty preview at #/mint. Button "The Mint" in the desktop nav (gold), the phone menu and the footer.
+- OS-style shell: left rail with Courses, Modules, Vault; each one empty (count 0, lock, "Join The Mint" to #/courses#ways). Definition under the title: "Mint / mɪnt / verb. To make money, the way a mint strikes coins. The Mint is where you learn to build what makes yours."
+- On purpose: no sign-in, no data, no links to the OS or any real portal (the live link is shared). Edit the definition in the .mt-dd paragraph.

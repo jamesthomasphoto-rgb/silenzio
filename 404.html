@@ -3,7 +3,7 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v2.99 · December 21, 2026</title>
+<title>SILENZIO — A Private Members Club · v3.00 · December 21, 2026</title>
 <meta name="description" content="SILENZIO — a private members club and Method. The daily Call, Agency Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -945,6 +945,7 @@ setTimeout(end,3300);
   <div class="navwrap"><div class="navlinks">
     <a href="#/courses">Method</a>
     <a href="#/club">Experience</a>
+    <a href="#/mint" class="mintbtn">The Mint</a>
     <a href="#/waitlist" class="cta">Join the waitlist</a>
   </div></div>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile"><span></span><span></span><span></span></button>
@@ -952,7 +953,7 @@ setTimeout(end,3300);
 <div class="mobile" id="mobile" role="dialog" aria-label="Menu">
   <div class="mgroup">
     <p class="mlabel">Silenzio</p>
-    <a href="#/home">Home</a><a href="#/courses">Method</a><a href="#/club">Experience</a>
+    <a href="#/home">Home</a><a href="#/courses">Method</a><a href="#/club">Experience</a><a href="#/mint">The Mint</a>
   </div>
   <a href="#/waitlist" class="mcta">Join the waitlist</a>
 </div>
@@ -2980,6 +2981,22 @@ section.block.comingsec{padding:96px 0 148px!important;}
 </section>
 </div>
 
+<div class="view mint" data-view="mint">
+<!-- v3.00 Jay 12/21: The Mint = student portal, empty preview only. No sign-in, no data, no links to the OS. -->
+<section class="mt-wrap"><div class="mt-app">
+  <aside class="mt-side">
+    <div class="mt-brand"><span class="mt-coin" aria-hidden="true"></span><span class="mt-name">The Mint</span></div>
+    <div class="mt-tabs" role="tablist" aria-label="The Mint"><button type="button" class="mt-tab on" data-mt="courses" role="tab" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M18 8h2v11"/></svg><span>Courses</span></button><button type="button" class="mt-tab" data-mt="modules" role="tab" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg><span>Modules</span></button><button type="button" class="mt-tab" data-mt="vault" role="tab" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15"/><circle cx="12" cy="12.5" r="3"/><path d="M12 9.5V8M7 20v1.5M17 20v1.5"/></svg><span>Vault</span></button></div>
+    <a href="#/courses#ways" class="mt-join mt-sidejoin">Join The Mint</a>
+  </aside>
+  <div class="mt-main">
+    <div class="mt-top"><p class="mt-k">The Mint &middot; Student portal</p><span class="mt-badge">Preview</span></div>
+    <div class="mt-def"><p class="mt-dw">Mint <span>/ mɪnt / verb</span></p><p class="mt-dd">To make money, the way a mint strikes coins. The Mint is where you learn to build what makes yours.</p></div>
+    <div class="mt-pane on" data-mtp="courses" role="tabpanel"><div class="mt-head"><h3>Courses</h3><span class="mt-count">0</span></div><div class="mt-empty"><span class="mt-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><p class="mt-e1">No courses yet.</p><p class="mt-e2">The courses you join will live here.</p><a href="#/courses#ways" class="mt-join">Join The Mint</a></div></div><div class="mt-pane" data-mtp="modules" role="tabpanel"><div class="mt-head"><h3>Modules</h3><span class="mt-count">0</span></div><div class="mt-empty"><span class="mt-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><p class="mt-e1">No modules yet.</p><p class="mt-e2">Your modules and your progress will live here.</p><a href="#/courses#ways" class="mt-join">Join The Mint</a></div></div><div class="mt-pane" data-mtp="vault" role="tabpanel"><div class="mt-head"><h3>Vault</h3><span class="mt-count">0</span></div><div class="mt-empty"><span class="mt-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><p class="mt-e1">The Vault is empty.</p><p class="mt-e2">The templates, scripts and files that come with every course will live here.</p><a href="#/courses#ways" class="mt-join">Join The Mint</a></div></div>
+  </div>
+</div></section>
+</div>
+
 <div class="view legal" data-view="legal">
 <section class="block" style="padding-top:120px;">
   <div class="wrap">
@@ -3059,20 +3076,20 @@ section.block.comingsec{padding:96px 0 148px!important;}
 <footer><div class="wrap frow">
   <a href="#/home" class="mk"><span class="navmark" aria-hidden="true"></span><span>SILENZIO</span></a>
   <div class="flinks">
-    <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a>
+    <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a><a href="#/mint">The Mint</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v2.99 · December 21, 2026</span></span>
+  <span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v3.00 · December 21, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v2.99 · December 21, 2026</div>
+<div class="vtag" aria-hidden="true">v3.00 · December 21, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v2.99 · December 21, 2026';
+const VER='v3.00 · December 21, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3087,10 +3104,10 @@ if(burger){const setMenu=open=>{mobile.classList.toggle('open',open);burger.setA
 mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));}
 
 /* ---- view router ---- */
-const VIEWS=['home','club','james','mentorship','creators','courses','course','playbooks','one-on-one','consulting','rsvp','apply','waitlist','consult-intake','thanks','legal','404'];
+const VIEWS=['home','club','james','mentorship','creators','courses','course','playbooks','one-on-one','consulting','rsvp','apply','waitlist','consult-intake','thanks','legal','mint','404'];
 const MOVED={call:'courses#call',start:'home',prices:'mentorship',learn:'courses',about:'james',journey:'mentorship',group:'courses',creative:'courses',service:'courses','agency-box':'courses',coaching:'mentorship',mentor:'mentorship',faq:'mentorship#faq'};
-const TITLES={home:'A Private Members Club',club:'Le Club',james:'James Thomas',mentorship:'The Method',creators:'Photographers & videographers',call:'The Call',courses:'Method',course:'Course',playbooks:'Playbooks',"one-on-one":'Private Coaching',consulting:'Consulting',rsvp:'RSVP for the Call',apply:'Apply',waitlist:'Waitlist',"consult-intake":'The Consult · Intake',thanks:'Thank you',legal:'Terms · Refunds · Privacy','404':'Not found'};
-const NOSTICKY=['rsvp','apply','waitlist','consult-intake','thanks','legal','404'];
+const TITLES={home:'A Private Members Club',club:'Le Club',james:'James Thomas',mentorship:'The Method',creators:'Photographers & videographers',call:'The Call',courses:'Method',course:'Course',playbooks:'Playbooks',"one-on-one":'Private Coaching',consulting:'Consulting',rsvp:'RSVP for the Call',apply:'Apply',waitlist:'Waitlist',"consult-intake":'The Consult · Intake',thanks:'Thank you',legal:'Terms · Refunds · Privacy',mint:'The Mint','404':'Not found'};
+const NOSTICKY=['rsvp','apply','waitlist','consult-intake','thanks','legal','mint','404'];
 let PARAMS={};
 (function(){const hb=document.getElementById('ap-hasbiz'),bz=document.getElementById('ap-biz');if(hb&&bz)hb.addEventListener('change',()=>{bz.required=(hb.value!=='No');});})();
 function showView(name,anchor){
@@ -4048,6 +4065,7 @@ html{overscroll-behavior-y:none}
 <button id="vtop" type="button" aria-expanded="false" aria-controls="vhist" title="Version history"></button>
 <div id="vhist" role="dialog" aria-label="Version history">
 <div class="vh-k">Version history</div>
+<p><b>v3.00</b>The Mint: the student portal, shown as an empty preview, with what minting means. Join The Mint.</p>
 <p><b>v2.99</b>An opening: the coin turns in and the hero opens out from it. Optional sound, made for Silenzio.</p>
 <p><b>v2.98</b>The founder note on Le Club, said the right way: builders, the people met along the way, and those they bring in.</p>
 <p><b>v2.97</b>The founder note says what Le Club is: his network, and the people they invite in.</p>
@@ -4311,4 +4329,59 @@ html body #courses-list .crow-c .cgo{height:30px;min-height:30px;width:120px;max
 <style>/* v2.94 Jay 12/21: course titles in title case, not all caps */
 html body #courses-list .crow-c .ct,html body #courses-list .crow-c .ct .ctm{text-transform:none!important;letter-spacing:-.005em!important}
 </style>
+<style>/* v3.00 The Mint (student portal preview) */
+.navlinks a.mintbtn{color:var(--gold)!important}
+.navlinks a.mintbtn:hover{color:var(--bright)!important}
+.mt-wrap{padding:104px 20px 60px;max-width:1200px;margin:0 auto}
+.mt-app{display:grid;grid-template-columns:230px 1fr;min-height:72vh;border:1px solid var(--line-2);background:var(--bg-2)}
+.mt-side{border-right:1px solid var(--line-2);padding:22px 14px;display:flex;flex-direction:column;gap:22px;background:var(--bg)}
+.mt-brand{display:flex;align-items:center;gap:10px;padding:0 8px}
+.mt-coin{width:28px;height:28px;border-radius:50%;background:url(favicon.png) center/cover;box-shadow:0 0 0 1px rgba(202,175,134,.5)}
+.mt-name{font-family:var(--display);font-size:22px;color:var(--bright);letter-spacing:.01em}
+.mt-tabs{display:flex;flex-direction:column;gap:4px}
+.mt-tab{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;border-left:2px solid transparent;color:var(--muted);padding:11px 10px;cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-align:left}
+.mt-tab svg,.mt-lock svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.4;flex-shrink:0}
+.mt-tab:hover{color:var(--soft)}
+.mt-tab.on{color:var(--bright);border-left-color:var(--gold);background:var(--bg-3)}
+.mt-join{display:inline-block;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;padding:11px 18px;border-radius:40px;text-align:center;transition:background .2s,color .2s}
+.mt-join:hover{background:var(--gold);color:var(--bg)}
+.mt-sidejoin{margin-top:auto}
+.mt-main{padding:22px 28px;display:flex;flex-direction:column}
+.mt-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px}
+.mt-k{margin:0;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.mt-badge{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(202,175,134,.45);padding:5px 10px;border-radius:40px}
+.mt-def{padding:18px 0 2px;border-bottom:1px solid var(--line)}
+.mt-dw{margin:0;font-family:"Libertinus Serif",var(--display);font-size:24px;color:var(--bright)}
+.mt-dw span{font-family:"Libertinus Serif",Georgia,serif;font-style:italic;font-size:15px;color:var(--muted);margin-left:8px}
+.mt-dd{margin:6px 0 16px;font-family:"Libertinus Serif",Georgia,serif;font-size:16.5px;line-height:1.5;color:var(--soft);max-width:52ch}
+.mt-pane{display:none;flex:1;flex-direction:column}
+.mt-pane.on{display:flex}
+.mt-head{display:flex;align-items:baseline;gap:12px;padding:22px 0 10px}
+.mt-head h3{margin:0;font-family:var(--display);font-weight:400;font-size:34px;color:var(--bright)}
+.mt-count{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.mt-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed var(--line-2);padding:46px 20px;gap:8px}
+.mt-lock{color:var(--gold);width:46px;height:46px;border:1px solid rgba(202,175,134,.4);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+.mt-e1{margin:0;color:var(--bright);font-size:17px}
+.mt-e2{margin:0 0 14px;color:var(--muted);font-size:14px;max-width:34ch}
+@media (max-width:720px){
+ .mt-wrap{padding:88px 12px 40px}
+ .mt-app{grid-template-columns:84px 1fr;min-height:70vh}
+ .mt-side{padding:16px 6px;gap:16px;align-items:center}
+ .mt-brand{flex-direction:column;gap:6px;padding:0}
+ .mt-name{font-size:13px;text-align:center;line-height:1.1}
+ .mt-tab{flex-direction:column;gap:6px;padding:10px 2px;font-size:8.5px;letter-spacing:.12em;border-left:0;border-bottom:2px solid transparent;align-items:center;text-align:center}
+ .mt-tab.on{border-bottom-color:var(--gold)}
+ .mt-sidejoin{display:none}
+ .mt-main{padding:16px 14px}
+ .mt-k{font-size:9px;letter-spacing:.14em}
+ .mt-head h3{font-size:28px}
+ .mt-empty{padding:34px 12px}
+ .mt-e2{font-size:13px}
+ .mt-dw{font-size:21px}
+ .mt-dd{font-size:15px}
+}
+</style>
+<script>/* v3.00 The Mint tabs (preview only) */
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.mt-tab');if(!b)return;var k=b.dataset.mt;document.querySelectorAll('.mt-tab').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');});document.querySelectorAll('.mt-pane').forEach(function(p){p.classList.toggle('on',p.dataset.mtp===k);});});
+</script>
 </body></html>
