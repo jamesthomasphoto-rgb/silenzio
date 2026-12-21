@@ -365,3 +365,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Crack map rebuilt by eye at 2x and snapped to the ridge map: 8 real cracks only (long face crack, cheek, chin branch, under-eye, temple, neck vertical, two neck). Everything on clothes, edges, shadows or guessed dropped.
 - New img/kintsugi.png + kintsugi-glint.png (gold filling the cracks, tapered, modest glow) used by the opening and the hero; opening SVG traces = the same 8, thinner and softer.
 - Coin (favicon, nav coin, opening coin): rebuilt from the plain coin with only 3 cracks (long crack, cheek, chin). Link preview og-v334.png. Cache bust ?v=334.
+
+## v3.35 · December 21, 2026 (hotfix)
+- Phone top bar: hamburger is a 40px button, vertically centred, flush right; bar padding 10px 18px; wordmark 17px and "with James Thomas" 7.5px so the row fits 390 and 430 (sub hidden at 380 and below, as before).
+- Version label is plain text only: no button, no tap target. The public version history panel is removed from the site; history lives in this file, the backups branch and the OS venture profile.
+- Top-right version label hidden on phones and tablets; footer keeps the small version.
