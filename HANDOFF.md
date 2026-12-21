@@ -441,3 +441,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Request access form (#/waitlist) gets an optional "How you came in" choice: James sent me, I know James personally, Through someone else, I found it on my own. Never required. "Who sent you" name box kept.
 - A link ending ?via=james or ?via=known preselects the first two answers.
 - Where answers go: the form has no live inbox on GitHub Pages (Netlify forms only work on Netlify). It falls back to opening the visitor's own email app with a filled-in email to james@thomasproductionsco.com, VIA line included, plus a copy in their browser. Arrives only if they press send. Fix needs a form endpoint (FORM_ENDPOINT) such as a Google Apps Script into the backup Sheet or the OS.
+
+
+## v3.53 · December 21, 2026
+- Desktop hero: Jay found v3.51 too black. Lifted a step (statue brightness .86, contrast 1.2, .84 strength, blur .5px, gold .65) and given the phone's cool night tone (veil and edges #06090D / rgba(8,13,19)) instead of flat pure black. Phone, coin share picture and words unchanged. Hero treatment locked again.
