@@ -239,3 +239,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Phone (max 720px): course cards compact, all same size (less padding, smaller type, two-line descriptions, "who it is for" line and photographers link hidden on phone only; desktop unchanged).
 - Stat: "Billions" -> "$10B+" in real estate marketed (Jay: figures, not the word; 1,500 properties at $30M-$100M+ each).
 - Roadmap step 2 text: "A private session with James on where you stand, what's in your way, and the clearest path forward. $2,500."
+
+### v2.92 (December 21, 2026)
+- Stat "$10B+" -> "$40B+" in real estate marketed (Jay: some properties are hundreds of millions; floor about $30M x 1,374 Ledger deals = about $41B).
