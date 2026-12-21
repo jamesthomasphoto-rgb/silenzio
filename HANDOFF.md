@@ -333,5 +333,5 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.16 · December 21, 2026 (Jay, voice)
 - Opening slower (about 5.6 seconds). Coin falls (no bounce), lands, turns like a wheel (one and a half turns, easing to a stop) while gold traces its rim, an inner ring and its crack; the plain coin warms into the gold coin as it turns. Then the face cracks draw in, シレンツィオ writes in, and the hero opens. img/coin-plain.png = the coin before gold (used only at the start of the opening).
 
-## v3.18 · December 21, 2026 (Jay, voice)
-- Coin spin ends upright (two whole turns, 720 degrees, easing out). Nothing else changed.
+## v3.19 · December 21, 2026 (Jay, voice)
+- Gold draws in more slowly: each face crack takes 2 seconds, one after another; the coin trace is slower too. Japanese writes in a little later. Opening about 9 seconds; tap or Skip ends it.
