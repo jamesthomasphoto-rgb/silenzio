@@ -297,3 +297,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.07 · December 21, 2026 (Jay, voice)
 - The Mint opens on a Home tab: brand art (the hero statue image in black and white under a dark fade), the coin, "The Mint" title, the dictionary definition, a welcome line ("Welcome. Everything you learn with Silenzio lives here."), Join The Mint, and four quick tiles (Courses, Modules, Vault, Dojo, each "Unlock required") that open their tab. Still a preview, no login or data.
+
+## v3.08 · December 21, 2026 (Jay, voice)
+- The Mint: every tab shows a picture of the inside plus one line, under "Unlock required": Courses (cards with images and progress bars), Modules (ordered list: done, current, locked), Vault (file types: PDF, Script, Template, Checklist, Workbook, Video, Playbook, Swipe file), Dojo in three sizes (Small, Medium, Large; drawn scenes, since the OS Dojo screenshot could not be taken; swap in the real Dojo image later), and a new Daily Audit tab (rate the day across Rich, Fit and Sick; sample values 7/8/6, day score 7.0, 12-day streak, marked "Sample day"). Home has a Daily Audit tile.
+- Experience page: Le Club card shows the ballroom image, the Founders Club card the toast image, each with a thin gold frame and its name.
