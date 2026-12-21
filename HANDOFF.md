@@ -228,3 +228,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.88 (December 21, 2026)
 - Home mission (Jay: bring together people who move their industries, ideas that matter, real impact, see the world and live well; "not to be taken literally", brand voice). Now: 1. To bring together the people who move their industries. 2. To turn ideas that matter into real impact. 3. To see the world and live well, on our own time. (was: "To do work that matters, and see the world while we do it." / "To live well, in private, on our own time.") Libertinus Serif kept.
+
+### v2.89 (December 21, 2026)
+- Jay: "I want to plug a whole thing on spirituality. Mindset." / "Under drop servicing, you could call it rich, fit, sick." New course card #c-rfs right after Drop Servicing: Waitlist open; Rich·Fit·Sick; "The mindset and the spirit behind the work. A clear mind, a body trained every day, and the inner discipline to build a company and a life that last."; for founders, anyone in Method, anyone who wants all three; links to #/one-on-one#rfs (existing Rich·Fit·Sick definition). Course numbers renumbered. No price.
