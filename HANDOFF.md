@@ -411,3 +411,10 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.46 · December 21, 2026
 - Desktop only: statue picture uses img/laurel-d.jpg, the same photo with its grey background brought down to pure black (stone untouched above mid-shadow), so no picture rectangle shows on the black.
 - Side fade tightened (fully clear by 40vh from centre, inside the picture edge) on hero and opening alike, so the left hair edge and right edge melt into black. Phone unchanged.
+
+
+## v3.47 · December 21, 2026
+- Opening gold redone from a crack-by-crack study of the statue (face and neck at 3 to 6x). 12 real cracks filled at their true width, faint hairlines and carving (eyelids, lips, hair, neck folds) left as stone.
+- Face: the long fracture from behind the cheek to the lip, the crack rising from it up the cheek, the short one dropping to the jaw, the vertical cheek crack, the brow crack with its branch, the break at the nose tip. Neck: the long vertical crack, the crossing crack with its lower branch, the left neck crack, the short upper right crack.
+- img/kgold.png (2x, 1472x1962): filled crack shapes, gold shaded by the stone's own light (lighter on the lit wall, deeper in the channel). Opening reveals it along each crack from its start, branches start when the parent reaches them (SVG mask, same 3s draw). Old kintsugi.png layer off. Hero shows the same kgold.png at full strength, glint layer off, so the last opening frame and the hero match on desktop and phone.
+- Share preview og-v347.png (statue with the new gold, Silenzio with gold z).
