@@ -339,3 +339,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.21 · December 21, 2026 (Jay, voice)
 - Coin carries the same crack pattern as the statue face (face crack scan mapped onto the coin by a scale/rotate fit on the main crack), in the logo, the opening trace and the link preview.
 - Link preview (og:image / twitter:image) = og-v321.png: the gold-cracked coin with シレンツィオ on dark, 1200x630. Description = the hero line. og.png kept for older shares.
+
+## v3.22 · December 21, 2026 (Jay, voice)
+- Opening starts with シレンツィオ brushed big, vertical, down the full screen, then it shrinks onto its spot on the face; then the gold cracks, then the coin (rest of timeline held, then released unchanged). End at 13.4s.
+- After the call: the three roadmap steps (Join the Call, Map your plan, Start your path) replaced by one line: after the call, you join The Mint.
+- Copy rule (Jay): no times of when Jay is on the public page. 9 AM Eastern and the call schedule removed from the FAQ, Call section and RSVP page; the schedule now sits in The Mint under a new The Call tab.
