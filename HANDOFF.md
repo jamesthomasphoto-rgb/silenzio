@@ -260,3 +260,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ### v2.98 (December 21, 2026)
 - Founder block Le Club line, final pass (Jay: a mixture of people who have done the same, his network, and people invited in; share ideas, make an impact, "do sick shit together", "it's a gang, say it better"): "Le Club is his circle: people who have built what he has, people he has met along the way, and those they bring in. Together they share ideas, make an impact, and live remarkably doing it." ("brotherhood" from the coordinator note not used: the club is not men only.)
+
+### v2.99 (December 21, 2026)
+- Jay (call): opening animation built from the coin and the hero image, plus background music.
+- Intro overlay #szintro (first visit per browser session only; skipped for reduced-motion): the coin (favicon.png) turns in with "SILENZIO" under it, then the hero image (--img-laurel, same position/filter as the hero) opens out from the coin as a widening circle and settles, then fades onto the real hero. About 3.3 seconds; tap anywhere, Esc/Enter or "Skip" ends it.
+- Sound: no audio file and nothing licensed; a calm ambient chord pad generated in the browser (Web Audio). Browsers block autoplay with sound, so it starts only on "Enter with sound" or the small speaker button (bottom left, above the sticky bar). Choice remembered (localStorage szSound); if on, it resumes on the first tap of a later visit.
