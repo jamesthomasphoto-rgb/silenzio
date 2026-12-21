@@ -335,3 +335,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.19 · December 21, 2026 (Jay, voice)
 - Gold draws in more slowly: each face crack takes 2 seconds, one after another; the coin trace is slower too. Japanese writes in a little later. Opening about 9 seconds; tap or Skip ends it.
+
+## v3.20 · December 21, 2026 (Jay, voice: "put the coin part at the end")
+- Order flipped: opens on the statue (gold draws into the cracks, シレンツィオ writes in, same pace as 3.19), then the face gathers into the coin, the coin turns like a wheel with the gold trace, stops upright, grows and opens onto the page. No drop now. About 9.6 seconds; tap or Skip ends it.
