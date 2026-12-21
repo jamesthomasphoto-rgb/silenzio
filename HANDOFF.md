@@ -348,6 +348,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.27 · December 21, 2026 (Jay, voice)
 - Opening in sync (from v3.18 pieces): statue fades in from 0.3s behind the coin drop; coin spins 1.3s to 3.5s and stops upright; gold cracks (1.3s, light stagger) and シレンツィオ (1.5s, 0.18s apart) come in during the spin; coin grows into the face at 3.5s; hero at about 5.6s.
 
-## v3.28 · December 21, 2026 (Jay, voice)
-- Opening about 7s: coin spin 1.3s to 3.9s, zoom at 4.2s; gold traces each crack with its spark (2s per crack, 0.09s apart from 1.5s); シレンツィオ from 1.8s, 0.24s apart; gold glow 2.8s; hero 5.6s, end 7s. Statue still fades in from 0.3s.
-- Phone nav: tiny シレンツィオ sits under the wordmark (7px) so "with James Thomas" stays readable.
+## v3.29 · December 21, 2026 (Jay, voice)
+- Opening rebuilt on the v3.20 order: statue in at 0.1s; シレンツィオ brushes in large in the centre (about half the old full-height size) from 0.6s while the gold traces every crack (2.4s each, 0.04s apart) with sparks; hold; at 4.0s the whole picture twists 540 degrees with motion blur and shrinks into the coin; coin spins 4.6s to 6.5s and stops upright; page at 6.8s, end 7.7s.
+- Home hero: シレンツィオ in brush under the Silenzio title (hero line unchanged).
+- Phone nav fix from v3.28 kept. Link preview og-v321.png (coin + シレンツィオ) still matches the look.
