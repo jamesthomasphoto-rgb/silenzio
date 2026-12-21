@@ -301,3 +301,11 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.08 · December 21, 2026 (Jay, voice)
 - The Mint: every tab shows a picture of the inside plus one line, under "Unlock required": Courses (cards with images and progress bars), Modules (ordered list: done, current, locked), Vault (file types: PDF, Script, Template, Checklist, Workbook, Video, Playbook, Swipe file), Dojo in three sizes (Small, Medium, Large; drawn scenes, since the OS Dojo screenshot could not be taken; swap in the real Dojo image later), and a new Daily Audit tab (rate the day across Rich, Fit and Sick; sample values 7/8/6, day score 7.0, 12-day streak, marked "Sample day"). Home has a Daily Audit tile.
 - Experience page: Le Club card shows the ballroom image, the Founders Club card the toast image, each with a thin gold frame and its name.
+
+## v3.09 · December 21, 2026 (Jay, voice: "All right, sure, do it.")
+- Brought over the Grok v2.84 copy (local commit 6813874, never published) into the current design:
+  - Sales Mastery: outline is now the six stages (Open, Discover, Follow up, Handle, Close, Keep); added Why it matters, How it is taught, Who it is for, Questions.
+  - AI Mastery, Creative & Social Media Mastery, Digital Products: added Why it matters, How it is taught, Who it is for, Questions.
+  - Method: hero line "Build online businesses for time, location and financial freedom."; Our courses intro "Online business, taught by the people who built it. Every course, on one page..."; Drop Servicing card adds "For anyone who wants an online business"; FAQ "Are there live calls?" (daily 9 AM Call, Academy weekly call with James, Mentoring every week).
+  - Consult: "Private Coaching" leftovers renamed to Mentoring.
+- Kept as decided today: Le Club over the Founders Club; no tier labels; $2,500 consult unchanged.
