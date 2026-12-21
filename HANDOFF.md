@@ -395,3 +395,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Japanese line under "Silenzio" on the home hero removed (phone and desktop). Share preview og-v342.png: the katakana under the coin replaced by "Silenzio" with the z in gold.
 - The z in the hero "Silenzio" is the wordmark gold (#CAAF86).
 - On the home page, tapping the top-left coin replays the opening (skip still works; reduced motion just scrolls to top). From other pages the coin still goes home.
+
+## v3.43 · December 21, 2026
+- On the home page the whole top-left logo (coin and name) replays the opening, so a tap anywhere on it works.
