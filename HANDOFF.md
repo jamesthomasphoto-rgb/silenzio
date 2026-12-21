@@ -355,3 +355,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.32 · December 21, 2026 (Jay, voice)
 - Gold draws 3s per crack (glow 1.3s for 4s). Big シレンツィオ brushes in from 0.6s, at 3.0s fades and shrinks onto the small katakana spot on the face (lands 3.9s), hold, twist into the coin at 4.6s, coin spins 5.2s to 7.1s upright, page 7.4s, end 8.3s.
+
+## v3.33 · December 21, 2026 (Jay, voice: "fidgety", "lag loads")
+- Audit: only one opening script exists (no old copy running). Heavy parts removed: drop-shadow filters on 68 animated SVG crack paths, full-screen blur on the twist, blur on the brush and katakana. Cracks now: fine gold line (1.35px) + soft wide halo stroke (no filters) + spark.
+- Big Japanese waits for the Yuji Syuku font (max 0.9s) and keeps the timeline in sync; nav and hero katakana fade in once the font is ready (no late swap).
+- Opening images preloaded in <head>. Home globe skips drawing while the opening is on.
