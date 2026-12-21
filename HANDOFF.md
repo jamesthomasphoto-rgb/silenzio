@@ -214,3 +214,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Course cards all the same size (equal rows; Drop Servicing title no longer larger).
 - Agency Box: name is "Agency Box" everywhere; status "Waitlist open"; "Apply for the Agency Box" buttons -> "Join the waitlist" (#/waitlist?d=starter). Form values unchanged.
 - Home mission: line 2 -> "To do work that matters, and see the world while we do it."; mission block set in Libertinus Serif (Wikipedia look).
+
+### v2.85 (December 21, 2026)
+- Jay (call): Le Club (the page name) is the high, very exclusive tier: his own network, by invitation/referral. The Founders Club is the community/mastermind for Method and mentorship members; some get invited up. Site had them swapped.
+- Le Club definition, the two-ring diagram, both cards, the membership FAQ and the waitlist option label now say it this way. Le Club line: "By invitation only. A private circle of investors, founders and creators in real estate and entertainment, with access to deals, partnerships and rooms most people never see." Founders Club line: "The mastermind for members of The Method, founders building alongside each other."
