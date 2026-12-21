@@ -406,3 +406,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.45 · December 21, 2026
 - Desktop hero and opening background set to true black (#000) so the statue picture and both side edges read as one black surface (was navy #080D13 beside a black picture).
 - No haze or tint: hero ::before off, ::after uses pure black only (soft dark behind the words, fade to black at the bottom). Phone unchanged.
+
+
+## v3.46 · December 21, 2026
+- Desktop only: statue picture uses img/laurel-d.jpg, the same photo with its grey background brought down to pure black (stone untouched above mid-shadow), so no picture rectangle shows on the black.
+- Side fade tightened (fully clear by 40vh from centre, inside the picture edge) on hero and opening alike, so the left hair edge and right edge melt into black. Phone unchanged.
