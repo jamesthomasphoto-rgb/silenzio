@@ -345,7 +345,10 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Then シレンツィオ brushes in top to bottom (about half the screen height on phone, full height on desktop), then shrinks onto its spot on the face; then the gold draws into the cracks; hero at about 12.9s.
 - Face crack timeline shifted +3.9s from v3.19 to make room. Copy changes from v3.22 kept.
 
-## v3.25 · December 21, 2026 (Jay, voice)
-- Opening: coin first (spin, upright, zoom into face). Then one beat at 4.6s: all six シレンツィオ characters brush in at once (smaller: about 36% of screen height on phone, 66% on desktop) while the gold draws into every crack at once; the Japanese settles onto the face at 7.1s; hero at about 9.4s.
-- Crack overlay sized from the intro box itself (not the window), so it stays on the photo cracks when phone toolbars change the height.
-- Standing rule (Jay): every visual change that alters the look refreshes the link preview (og:image 1200x630, centre square safe for WhatsApp) under a new filename, and og:title/description stay current; check the og tags on each release.
+## v3.26 · December 21, 2026 (Jay, voice)
+- v3.25 shipped with a broken splice (part of the page cut); replaced within minutes by v3.26, built from v3.24.
+- Opening restored to the v3.18 animation (coin first, wheel spin, stops upright, grows into the face, gold + シレンツィオ), only change: coin trace uses the face-matched cracks and the new coin image.
+- Nav: tiny シレンツィオ beside the SILENZIO wordmark (9px, 8px on phone).
+- Nav coin pops and spins (0.9s) on every page change.
+- Kept: link preview og-v321.png, after-the-call copy, call times inside The Mint.
+- Standing rule (Jay): every visual change that alters the look refreshes the link preview (og:image 1200x630, centre square safe for WhatsApp) under a new filename, og:title/description current; check og tags on each release.
