@@ -431,3 +431,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.50 · December 21, 2026
 - Desktop hero statue back to the darker look from before v3.42 (Jay: too bright since). Statue brightness .58 (was .95 since v3.42), crack gold .8. Black edges, gold cracks, phone and coin share picture unchanged. Measured statue brightness (90th percentile) at 1440: v3.41 45, v3.42 to v3.49 76 to 82.
+
+
+## v3.51 · December 21, 2026
+- Desktop hero matched to the phone look Jay likes: statue softer and dimmed (contrast 1.15, brightness .72, slight blur, .78 strength), crack gold .55 like phone, dark veil top to bottom in pure black. Replaces v3.50 darkening. Phone, words, layout and coin share picture unchanged.
