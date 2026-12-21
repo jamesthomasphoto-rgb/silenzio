@@ -377,3 +377,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.37 · December 21, 2026
 - Opening kept (face, big brushed katakana, gold fills the real cracks, katakana shrinks into place, hold). The twist and spin into the coin are removed: after the hold the opening dissolves into the page (1s fade, ends at about 5.7s). Nav coin page-change spin unchanged.
+
+## v3.38 · December 21, 2026
+- Experience (Le Club) hero image: the Roman Forum at golden hour, Temple of Saturn (Pexels photo 36846564, free to use under the Pexels license), img/exp-hero-forum.jpg 2400x1350. Copy unchanged; home hero untouched; link preview unchanged (home look did not change).
