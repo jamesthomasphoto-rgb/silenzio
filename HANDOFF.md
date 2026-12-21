@@ -294,3 +294,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.06 · December 21, 2026 (Jay, voice: "too cheesy")
 - Opening made restrained: no shake, no gold flash, no word. The coin presses in with a soft shadow, one fine hairline fracture (thin white, low opacity) runs down the image, the two halves part slightly and fade onto the hero. About 2.3s.
 - Dojo preview tile toned down to a quiet dark gradient.
+
+## v3.07 · December 21, 2026 (Jay, voice)
+- The Mint opens on a Home tab: brand art (the hero statue image in black and white under a dark fade), the coin, "The Mint" title, the dictionary definition, a welcome line ("Welcome. Everything you learn with Silenzio lives here."), Join The Mint, and four quick tiles (Courses, Modules, Vault, Dojo, each "Unlock required") that open their tab. Still a preview, no login or data.
