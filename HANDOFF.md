@@ -316,3 +316,10 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Le Club card image is now the Ball (img-ball).
 - The Mint labelled "The Method dashboard".
 - New: The Concierge (#/concierge), the Experience dashboard, reached from "Enter The Concierge" on the Experience page (page otherwise unchanged), phone menu and footer. Preview only, "Invitation required": Home (Ball image, definition of concierge), The Trips (Monaco, Ibiza, Bali, Tulum + itinerary days), The Table (seating, the evening), The House (rooms), Calendar (four trips and the Ball marked), The Circle (members, no names). "Request an introduction" goes to the Le Club waitlist.
+
+## v3.11 · December 21, 2026 (Jay, voice)
+- Opening: the coin falls from the top into the center, bounces once, settles; the statue's own cracks (traced from the photo, not drawn-on lines) fill with gold, kintsugi style, with a few glints; シレンツィオ (katakana, Yuji Syuku brush font) shows over the jaw; then the hero opens as before.
+- Hero keeps the gold seams (subtle shimmer, occasional glint). Files: img/kintsugi.png, img/kintsugi-glint.png, img/kintsugi-jp.png (same size and aspect as the laurel photo, so they line up at every screen size).
+- LOGO RULE (Jay 12/21): from now on the Silenzio logo is the kintsugi coin: gold seams in the face, a gold rim, シレンツィオ over the face. favicon.png replaced; old logo kept privately on the backups branch (archive/logo/favicon-before-v3.11.png). Use this coin everywhere (site icon, nav, The Mint, The Concierge, venture profile).
+- Desktop hero no longer zoomed in: the whole head shows centered (phone unchanged).
+- Dojo tab in The Mint carries シレンツィオ beside the title.
