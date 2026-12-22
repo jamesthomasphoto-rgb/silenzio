@@ -555,3 +555,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.82 · December 21, 2026
 - Play button runs the site's own opening first (playIntro), then the film fades in over the hero; rain and falling words build up over the first 3 seconds (RU ramp). Film opened with ?szft skips the ramp.
 - Gold シレンツィオ smaller (phone: 30% of screen height, about 42px a character on a 900px-tall screen; desktop: 50%, about 70px; were 50% and 66%). Each 5-second pass picks a new empty spot off the statue (mask check), so it moves around the frame. See-through echo smaller (phone 50%, desktop 85% of height; were 78% and 122%) and picks a new spot at the edge of the head each pass, away from the gold one.
+
+## v3.83 · December 21, 2026
+- Film: the site's world map (same land data, window.__x14wmApi.land) as a globe carved in dark stone behind the head: stone-grey sphere, land as lit stone dots under the same drifting light, five fine gold cracks. No planes or flight lines (Jay). Turns a fifth of a turn per 20s loop and fades out at 18 to 19.8s, back in from 0.4s, so no jump. Drawn on the masked .fbk canvas, so the statue stays in front. See-through echo writing a touch fainter (.24) so the space isn't crowded. Film only; page globes unchanged.
