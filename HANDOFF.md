@@ -565,3 +565,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.85 · December 21, 2026
 - Film globe: land now drawn small and scaled up smooth, so it reads as soft carved stone, no square tiles at phone or desktop size. Nothing else changed. Backup of v3.84 on backups branch archive/v3.84.
+
+## v3.86 · December 21, 2026
+- Film globe: land drawn at one seventh size, softened, then scaled up, so desktop shows no squares either. Nothing else changed. Backup of v3.85 on backups branch archive/v3.85.
