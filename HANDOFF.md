@@ -536,3 +536,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.76 · December 21, 2026
 - Jay likes the animation (v3.75 approved base). Film only: the big シレンツィオ now writes out (0.2s to 2.4s), holds, fades (4.0s to 4.8s) and writes again, every 5 seconds, so four times per 20s loop; the last fade ends right at the loop point. Nothing else changed.
+
+## v3.77 · December 21, 2026
+- Film: a second, larger, see-through シレンツィオ (max opacity about .22, soft blur) writes itself out behind the statue in the black area, half a cycle after the front one, then fades; also every 5 seconds. Statue covers it, so it never crosses the face. Desktop: right side behind the head; phone: lower right.
