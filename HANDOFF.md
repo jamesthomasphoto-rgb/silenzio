@@ -622,3 +622,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.99 · December 22, 2026
 - The route: two kinds of stop, per Jay on the call. Planned Club events (solid gold mark): The Alps, Miami Music Week, Coachella, Ibiza, Bali. Filming and work only (dashed mark): Tulum, Brickell. Key under the lede. Selling tickets is his 'if', so no prices, buttons or sign-up.
+
+
+## v4.00 · December 22, 2026
+- The route reads in two layers, per Jay on the call: every stop is a content base (we go, live it, film it); The Alps, Miami Music Week, Coachella, Ibiza and Bali are also mastermind locations where the Club gathers in person. He means these as paid in-person events; the public page shows no prices, checkout or sign-up until he sets dates and pricing.
