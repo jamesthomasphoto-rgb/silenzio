@@ -508,3 +508,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - The film: a small round play button in the header (desktop after Join the waitlist, phone beside the menu) plays a 20-second version of the opening, full screen, looping until closed (Escape, a tap, or the close control that fades while it plays). Pauses when the tab is hidden. The normal opening is unchanged.
 - Inside: WebGL statue lit by a light that travels across it, using a normal map made from the art (img/laurel-n.jpg) so shadows move over the real form; wet stone (glossy highlights, running water streaks); the gold fills the 12 traced cracks one by one, top to bottom, with the camera following each tip; the katakana inks in; rain with splashes; fine gold motes; quiet Japanese words falling behind the statue (statue mask img/laurel-m.jpg). Starts and ends in black so the loop has no cut.
 - Words: シレンツィオ (Silenzio), 静 (stillness), 金継ぎ (kintsugi, golden repair), 雨 (rain), 金 (gold), 使命 (mission), 道場 (dojo), 旅 (journey), 仲間 (companions).
+
+## v3.68 · December 21, 2026
+- Film: keeps true 20-second timing on slow devices; softer close-ups (camera 1.45x desktop, 1.28x phone; gentler relief and contrast so the stone reads as stone, not over-sharpened). Check-only ?szft=<seconds> starts the film at that second.
