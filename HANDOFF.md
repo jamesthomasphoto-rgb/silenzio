@@ -627,3 +627,6 @@ The private Club section is back, locked. Its contents are encrypted in the page
 
 ## v4.06 · December 22, 2026
 Update inside the locked Club section only (Jay on the call). Still encrypted; same word.
+
+## v4.07 · December 22, 2026
+Update inside the locked Club section only (Jay on the call). Still encrypted; same word.
