@@ -520,3 +520,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.71 · December 21, 2026
 - Film: the falling Japanese words now sit above the statue (screen blend, a little brighter, 18 desktop / 11 phone) so they show across the whole frame from the first second. In v3.70 they sat behind the statue and were hidden.
+
+## v3.72 · December 21, 2026
+- Jay: desktop hero 'too bright, I liked it way back'. Desktop hero and the opening's statue set to contrast 1.2, brightness .7, opacity .8 (was .86/.84), darker veil, drifting highlight .22 to .10. Simulated mean brightness: v3.51 .040 (Jay then said too black), v3.71 .064, v3.72 about .052. Phone untouched. Old v3.57 comment label fixed (it was being renamed by version bumps).
