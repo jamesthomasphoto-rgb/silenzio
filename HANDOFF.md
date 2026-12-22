@@ -545,3 +545,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.79 · December 21, 2026
 - Film: back シレンツィオ moved left of the front one (right edge 19% desktop, 30% phone) so it no longer hides under the front writing; it now sits at the edge of the head and its strokes pass behind the statue.
+
+## v3.80 · December 21, 2026
+- Film: back シレンツィオ is now a large, faint echo (taller than the screen on desktop, max opacity .24) in the black space on the right, peeking from behind the head's edge and layered behind the gold front writing. In v3.79 it sat fully behind the head and couldn't be seen.
