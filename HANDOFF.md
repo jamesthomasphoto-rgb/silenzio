@@ -466,3 +466,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Opening: same statue and crop as the hero from the first frame (seamless handover), starts in darkness, a warm light sweeps across the marble left to right, fine dust drifts in the light, slow push-in, gold draws along the real cracks with a soft glow, veil settles to the hero look. Same length (4.7s), skippable, off for reduced motion.
 - Hero after it settles: slow drifting light across the statue and a small depth move with the mouse. Paused when scrolled away, off for reduced motion.
 - Phone unchanged (v3.54 veil).
+
+## v3.58 · December 21, 2026
+- Opening fix: the dark fade-in and the moving light now sit under the big katakana, so the brushed シレンツィオ shows from the first second instead of being hidden while the statue fades in.
+- Check-only: ?szxt=<seconds> freezes the opening at that moment for review. No visible change for visitors.
