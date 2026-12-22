@@ -561,3 +561,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.84 · December 21, 2026
 - Film globe smoothed: drawn solid into its own offscreen canvas (opaque stone sphere, land as overlapping stone tiles with light shading and slight grain, gold cracks), clipped to the sphere, softened with a light blur, then laid in at .62 opacity. Reads as carved stone, not dots. Nothing else changed.
+
+
+## v3.85 · December 21, 2026
+- Film globe: land now drawn small and scaled up smooth, so it reads as soft carved stone, no square tiles at phone or desktop size. Nothing else changed. Backup of v3.84 on backups branch archive/v3.84.
