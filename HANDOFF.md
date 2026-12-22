@@ -470,3 +470,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.58 · December 21, 2026
 - Opening fix: the dark fade-in and the moving light now sit under the big katakana, so the brushed シレンツィオ shows from the first second instead of being hidden while the statue fades in.
 - Check-only: ?szxt=<seconds> freezes the opening at that moment for review. No visible change for visitors.
+
+## v3.59 · December 21, 2026
+- Opening: statue comes out of the dark faster (2.3s instead of 3.4s) so the katakana and gold land on a visible face; the moving light starts nearer the face and is softer (no bright disc on the empty left side).
