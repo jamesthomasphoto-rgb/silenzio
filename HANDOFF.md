@@ -592,3 +592,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Film finish: rain, writing and light drawn at full sharpness on phone screens (same as desktop). Look, still head and loop unchanged. Loop seam checked: light, wet runoff, writing and see-through writing all repeat exactly every 20 seconds.
 - Course page wording, small tweaks: 'Pick how closely you want to work with us.'; Agency Box 'For anyone with a job who wants a business that is already built'; 'not the one it replaces'; 'Photographers & videographers going from freelancer to business owner'. No claims or figures changed.
 - Backup of v3.90 on backups archive/v3.90.
+
+## v3.92 · December 22, 2026
+- Film: the gold writing now only lands where the frame is clear of the head, with a wider margin, so it never touches the face on a phone. Version date label now December 22. Backup of v3.91 on backups archive/v3.91.
