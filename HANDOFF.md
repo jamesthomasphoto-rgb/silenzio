@@ -530,3 +530,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.74 · December 21, 2026
 - Jay: 'The animation on the desktop version isn't that good as well' (after: likes all of it on the phone). Desktop opening now plays like the phone: v3.57 desktop-only extras switched off (enhance() returns early: no dark reveal, light sweep, dust canvas, veil or push-in); opening statue uses the phone values (contrast 1.15, brightness .36, fades in over .8s). Full-screen HQ framing kept.
+
+## v3.75 · December 21, 2026
+- Fix to v3.74: the desktop opening still runs fitIntro (keeps the gold cracks aligned to the full-screen statue); only the dark reveal, light sweep, dust, veil and push-in stay off. Opening's big brushed シレンツィオ is bigger (60% of screen height, was 42%) and starts writing at 0.15s (was 0.6s), phone and desktop.
