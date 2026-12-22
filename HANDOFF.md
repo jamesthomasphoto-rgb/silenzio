@@ -635,3 +635,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v4.02 · December 22, 2026
 - The route goes visual, per Jay on the call: each stop has a main photo, a smaller inset of the kind of content filmed there, and a 'To film' shot list. The side panel adds 'Who films': a filmmaker travels with us at every stop (a creator from our circle, or one of the members). No names on the page.
 - Images: site images already on Silenzio (Tulum, Coachella, Ibiza, Bali, ski, dive, boat, dinner, toast) plus free Pexels-licensed photos as placeholders (img/route-*.jpg: Alps freeride and powder, Brickell night and rooftop, Marbella Puerto Banus and coast, three filmmaker shots), black and white, under 120 KB each, lazy loaded. Swap for Jay's own shots when they exist.
+
+
+## v4.03 · December 22, 2026
+- Section renamed 'The year.' (kicker '2027 · the plan'), per Jay: it is a year plan and a content plan. Timing on each stop: Tulum home all year; Alps February; Brickell before Music Week; Music Week March; Coachella April; Marbella and Ibiza summer, Europe; Bali after Ibiza (no month from Jay).
+- Images are location mood only, black and white like the rest of the site: filmmaker photos removed from the page. New free Pexels stand-ins: Alps village at dusk, fire with the Matterhorn, Miami Beach Art Deco at night. Jay's Pinterest (jamesthomaspins) is the taste source; its pins are references only, not published.
