@@ -598,3 +598,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.93 · December 22, 2026
 - Film: removed a faint dark box that showed around the gold writing in Safari once it finished writing. Backup of v3.92 on backups archive/v3.92.
+
+## v3.94 · December 22, 2026
+- Top bar: only Method and Experience (plus Join the waitlist). Mint is no longer its own tab; it sits inside Method (tab row: Courses, The Call, Mint). Concierge sits inside Experience (tab row: Le Club, Retreats, Concierge). Phone menu unchanged in shape (Mint under Method, Concierge under Experience).
+- Club page: the globe is back in Retreats, marking the places we go (same globe engine as Home, drag to turn, no zoom). Home/hero and film unchanged.
+- Backup of v3.93 on backups archive/v3.93.
