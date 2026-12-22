@@ -606,3 +606,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.95 · December 22, 2026
 - Club globe now sits centred and whole above the places strip (the old half-moon-on-the-left style from v2.x was still applying). Backup of v3.94 on backups archive/v3.94.
+
+
+## v3.96 · December 22, 2026
+- Club page: more space under the globe on desktop and phone, so its outer rings no longer sit over the Europe, Asia, Americas labels of the places strip.
