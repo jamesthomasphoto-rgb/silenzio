@@ -542,3 +542,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.78 · December 21, 2026
 - Film: the see-through back シレンツィオ is larger (full screen height on desktop), sits half behind the edge of the head so its strokes pass behind the statue, and is a little stronger (max about .32). v3.77 version was mostly hidden behind the head.
+
+## v3.79 · December 21, 2026
+- Film: back シレンツィオ moved left of the front one (right edge 19% desktop, 30% phone) so it no longer hides under the front writing; it now sits at the edge of the head and its strokes pass behind the statue.
