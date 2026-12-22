@@ -614,3 +614,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.97 · December 22, 2026
 - Hero line changed by Jay on a call: "We build businesses that run without us. Travel, speak, invest, and live well doing it." Updated in the home hero and the share-link text (og and twitter descriptions). Locked again. The Method hours line is a separate line and was left as it was.
+
+
+## v3.98 · December 22, 2026
+- Club page: new section "The route." (id route) right under Where we go. Seven stops in order from Jay's call: Tulum (home), The Alps (February, one to two weeks), Brickell (before Music Week), Miami Music Week (March, the launch of Le Club with a Founders Club night), Coachella (April), Ibiza, Bali. One gold line joins them; a side panel carries the work through every stop (coaching, teaching coaches, filming the courses, the life, the reels). A plan only: nothing booked, no prices, no other dates. The internal shot plan per stop is kept off the site (OS venture profile and project files).
