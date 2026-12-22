@@ -527,3 +527,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.73 · December 21, 2026
 - Jay: 'I like all of it on the phone... It just doesn't look that good on the desktop.' Desktop hero now uses the phone's values: night-blue gradient background and ::before, heroimg contrast 1.3 brightness .8 opacity .72, blue veil, gold .55, no glow. HQ image and full-screen 52% 18% framing kept. Opening statue matched (#szintro bg #0B1219, same filter). Replaces the v3.72 block. Phone untouched.
 - Film: big brushed シレンツィオ (vertical, right side, Yuji Syuku) writes itself out from 0.3s, one character every 0.34s, holds, fades with the gold at 18.4 to 19.4s. Old small face katakana in the film turned off.
+
+## v3.74 · December 21, 2026
+- Jay: 'The animation on the desktop version isn't that good as well' (after: likes all of it on the phone). Desktop opening now plays like the phone: v3.57 desktop-only extras switched off (enhance() returns early: no dark reveal, light sweep, dust canvas, veil or push-in); opening statue uses the phone values (contrast 1.15, brightness .36, fades in over .8s). Full-screen HQ framing kept.
