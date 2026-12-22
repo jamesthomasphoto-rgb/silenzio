@@ -551,3 +551,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.81 · December 21, 2026
 - Film: the see-through back シレンツィオ is now drawn on its own canvas (.fbk) above the statue and cut out with the statue mask (laurel-m alpha, matched to the stage's 1.05 scale and sway), so it truly writes behind the head in the dark space and never crosses the face. The DOM layer tried in v3.77 to v3.80 never showed (the layer under the stage is covered), so it is hidden now. Max opacity .3, soft blur, half a cycle after the front writing.
+
+## v3.82 · December 21, 2026
+- Play button runs the site's own opening first (playIntro), then the film fades in over the hero; rain and falling words build up over the first 3 seconds (RU ramp). Film opened with ?szft skips the ramp.
+- Gold シレンツィオ smaller (phone: 30% of screen height, about 42px a character on a 900px-tall screen; desktop: 50%, about 70px; were 50% and 66%). Each 5-second pass picks a new empty spot off the statue (mask check), so it moves around the frame. See-through echo smaller (phone 50%, desktop 85% of height; were 78% and 122%) and picks a new spot at the edge of the head each pass, away from the gold one.
