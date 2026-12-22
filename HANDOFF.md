@@ -642,3 +642,6 @@ Update inside the locked Club section only. Private reference images now load as
 
 ## v4.11 · December 22, 2026
 Update inside the locked Club section only. Same word.
+
+## v4.12 · December 22, 2026
+Jay on the call: the Club globe now runs edge to edge on desktop and phone (same view, no zoom). Inside the lock: a mixed-size image collage replaces the reference block. Reference images removed from the repo.
