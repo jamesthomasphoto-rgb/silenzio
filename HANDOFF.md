@@ -496,3 +496,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.64 · December 21, 2026
 - Wording sweep, pass 5 (naming): the one-to-one tier is called Mentoring on every card and button, but its own page, the apply form, the request list, the playbooks card and the thank-you screen still said Private Coaching. All of those now say Mentoring. The legal page keeps "Private Coaching" as written in the agreements (left for James to decide).
+
+## v3.65 · December 21, 2026
+- Legal page: the tier's name now reads Mentoring (3 places). Name only; no term, refund or legal meaning changed.
+- Request access list: nothing removed; the same choices are grouped under Le Club, Method: the courses, Academy and Mentoring, and The tools, so it's easier to scan. Option values unchanged, so links that preselect a choice still work.
