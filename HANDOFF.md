@@ -451,3 +451,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Desktop hero: statue size and crop back to v3.43 (auto 112% of the hero, 50% 22%), the bigger full-screen statue Jay remembered, wider side fade. Tone from v3.53 kept. Opening unchanged.
 - Phone: light black veil, hero statue brightness .8 (was .95), opening photo .36 (was .45). Nothing else on phone changed.
 - Hero treatment locked again.
+
+
+## v3.55 · December 21, 2026
+- Desktop hero picture now fills the whole screen edge to edge (cover, 50% 24%), no side fade, no repeat. Fixes v3.54, where the wider fade showed the picture edges and repeats. Tone from v3.53 kept. Phone as v3.54.
