@@ -473,3 +473,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.59 · December 21, 2026
 - Opening: statue comes out of the dark faster (2.3s instead of 3.4s) so the katakana and gold land on a visible face; the moving light starts nearer the face and is softer (no bright disc on the empty left side).
+
+## v3.60 · December 21, 2026
+- Wording sweep, pass 1 (Home and Le Club), small fixes only:
+  - Home, Method card: "Drop Servicing leads" now "Drop Servicing comes first".
+  - Le Club: "By invitation only" now "By referral only" so it matches the waitlist and the door (referral).
+  - Le Club card no longer repeats the page's definition word for word; it now reads: the deals, the dinners and the trips, with the people who already hold the positions.
