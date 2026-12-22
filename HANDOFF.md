@@ -568,3 +568,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.86 · December 21, 2026
 - Film globe: land drawn at one seventh size, softened, then scaled up, so desktop shows no squares either. Nothing else changed. Backup of v3.85 on backups branch archive/v3.85.
+
+## v3.87 · December 21, 2026
+- Film fix (Jay: face didn't load, loop went black, home screen showed). Causes: the film was only built after the opening ended and then waited for three full-size pictures, so the home page showed in between and a slow load left black; on phones it also held full-size copies of the mask in memory and never freed canvases on close, so repeat plays could run the phone's graphics memory out (black).
+- Now: the film is built first, black, under the opening; the opening holds on its face until the film's face is loaded and decoded; a plain copy of the opening's face sits under the statue so a face always shows even if the 3D drawing fails or is lost; pictures are cached and decoded once, smaller on phones; masks at quarter size; all canvases and textures freed on close; one bad frame can no longer stop the loop; globe failure can't take the face down.
+- Hand-off: film starts at the opening's framing and darkness with the cracks already gold, then eases into the film framing, light and sway over about 5 seconds; first writing pass skipped (the opening just wrote it); echo fades in. Loop seam: wet runoff now repeats exactly every 20 s.
+- Backup of v3.86 on backups branch archive/v3.86.
