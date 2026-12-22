@@ -618,3 +618,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.98 · December 22, 2026
 - Club page: new section "The route." (id route) right under Where we go. Seven stops in order from Jay's call: Tulum (home), The Alps (February, one to two weeks), Brickell (before Music Week), Miami Music Week (March, the launch of Le Club with a Founders Club night), Coachella (April), Ibiza, Bali. One gold line joins them; a side panel carries the work through every stop (coaching, teaching coaches, filming the courses, the life, the reels). A plan only: nothing booked, no prices, no other dates. The internal shot plan per stop is kept off the site (OS venture profile and project files).
+
+
+## v3.99 · December 22, 2026
+- The route: two kinds of stop, per Jay on the call. Planned Club events (solid gold mark): The Alps, Miami Music Week, Coachella, Ibiza, Bali. Filming and work only (dashed mark): Tulum, Brickell. Key under the lede. Selling tickets is his 'if', so no prices, buttons or sign-up.
