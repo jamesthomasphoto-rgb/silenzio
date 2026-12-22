@@ -511,3 +511,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.68 · December 21, 2026
 - Film: keeps true 20-second timing on slow devices; softer close-ups (camera 1.45x desktop, 1.28x phone; gentler relief and contrast so the stone reads as stone, not over-sharpened). Check-only ?szft=<seconds> starts the film at that second.
+
+## v3.69 · December 21, 2026
+- Film: the falling Japanese words behind the statue are a little brighter so they read on a normal screen.
