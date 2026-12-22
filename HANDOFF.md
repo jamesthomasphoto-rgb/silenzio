@@ -459,3 +459,10 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.56 · December 21, 2026
 - Desktop full-screen statue crop set to 52% 18%, the position the original full-screen hero used before the masked, smaller statue. Phone unchanged from v3.54.
+
+
+## v3.57 · December 21, 2026
+- Desktop only. New master statue picture img/laurel-hq.jpg (2208x2943): cleaned of JPEG blocks, upscaled 4x with a free super-resolution model (FSRCNN), resharpened, background to black, fine grain. Used for the full-screen hero and the opening.
+- Opening: same statue and crop as the hero from the first frame (seamless handover), starts in darkness, a warm light sweeps across the marble left to right, fine dust drifts in the light, slow push-in, gold draws along the real cracks with a soft glow, veil settles to the hero look. Same length (4.7s), skippable, off for reduced motion.
+- Hero after it settles: slow drifting light across the statue and a small depth move with the mouse. Paused when scrolled away, off for reduced motion.
+- Phone unchanged (v3.54 veil).
