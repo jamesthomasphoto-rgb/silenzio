@@ -523,3 +523,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.72 · December 21, 2026
 - Jay: desktop hero 'too bright, I liked it way back'. Desktop hero and the opening's statue set to contrast 1.2, brightness .7, opacity .8 (was .86/.84), darker veil, drifting highlight .22 to .10. Simulated mean brightness: v3.51 .040 (Jay then said too black), v3.71 .064, v3.72 about .052. Phone untouched. Old v3.57 comment label fixed (it was being renamed by version bumps).
+
+## v3.73 · December 21, 2026
+- Jay: 'I like all of it on the phone... It just doesn't look that good on the desktop.' Desktop hero now uses the phone's values: night-blue gradient background and ::before, heroimg contrast 1.3 brightness .8 opacity .72, blue veil, gold .55, no glow. HQ image and full-screen 52% 18% framing kept. Opening statue matched (#szintro bg #0B1219, same filter). Replaces the v3.72 block. Phone untouched.
+- Film: big brushed シレンツィオ (vertical, right side, Yuji Syuku) writes itself out from 0.3s, one character every 0.34s, holds, fades with the gold at 18.4 to 19.4s. Old small face katakana in the film turned off.
