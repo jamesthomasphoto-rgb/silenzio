@@ -455,3 +455,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.55 · December 21, 2026
 - Desktop hero picture now fills the whole screen edge to edge (cover, 50% 24%), no side fade, no repeat. Fixes v3.54, where the wider fade showed the picture edges and repeats. Tone from v3.53 kept. Phone as v3.54.
+
+
+## v3.56 · December 21, 2026
+- Desktop full-screen statue crop set to 52% 18%, the position the original full-screen hero used before the masked, smaller statue. Phone unchanged from v3.54.
