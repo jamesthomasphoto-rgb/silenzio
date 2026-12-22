@@ -517,3 +517,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.70 · December 21, 2026
 - Film movement redone on Jay's call: camera fixed (no zooming or following cracks). The statue sways left and right very slightly in 3D (about 2 degrees desktop, 1.6 phone; two slow sways per 20 seconds) with the gold locked to it; the light drifts around the statue out of step with the sway. Statue no longer fades to black at the loop: only the gold fades and redraws, so the loop has no seam. Japanese words fall from the very first frame at a slow, even speed. Lighter load: less rain, lower phone resolution, no per-frame path lookups.
+
+## v3.71 · December 21, 2026
+- Film: the falling Japanese words now sit above the statue (screen blend, a little brighter, 18 desktop / 11 phone) so they show across the whole frame from the first second. In v3.70 they sat behind the statue and were hidden.
