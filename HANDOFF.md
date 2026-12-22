@@ -636,3 +636,6 @@ Update inside the locked Club section only (Jay on the call). Still encrypted; s
 
 ## v4.09 · December 22, 2026
 Update inside the locked Club section only. Still encrypted; same word.
+
+## v4.10 · December 22, 2026
+Update inside the locked Club section only. Private reference images now load as a separate encrypted file, only after the word opens the section. Still the same word.
