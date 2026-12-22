@@ -539,3 +539,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.77 · December 21, 2026
 - Film: a second, larger, see-through シレンツィオ (max opacity about .22, soft blur) writes itself out behind the statue in the black area, half a cycle after the front one, then fades; also every 5 seconds. Statue covers it, so it never crosses the face. Desktop: right side behind the head; phone: lower right.
+
+## v3.78 · December 21, 2026
+- Film: the see-through back シレンツィオ is larger (full screen height on desktop), sits half behind the edge of the head so its strokes pass behind the statue, and is a little stronger (max about .32). v3.77 version was mostly hidden behind the head.
