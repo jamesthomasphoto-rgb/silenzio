@@ -581,3 +581,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Globe removed from the film on Jay's word (code kept privately at backups archive/film-globe-v3.87.js). Page globes untouched.
 - Mouse-follow movement removed from the home hero picture on desktop (Jay).
 - Tested in Safari's engine (WebKit) at iPhone 13 and 1440x900: no home page during the hand-off, 3D face on, no errors.
+
+## v3.89 · December 21, 2026
+- Film: head and picture completely still from the intro through the loop (Jay didn't like the head moving). Sway, turn and zoom removed; light, rain, gold and writing still move. Lit layer, gold cracks and the writing cut-out sit exactly on the still face. Checked in Safari's engine (WebKit) at iPhone 13 and 1440x900. Backup of v3.88 on backups archive/v3.88.
