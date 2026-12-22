@@ -53,7 +53,7 @@ Cache: on a desktop, reload with a cache buster like `?c=123#/home`. On Jay's iP
 ## Locked: home hero (change only on Jay's exact words)
 - Eyebrow: "A Private Members Club"
 - Title: "Silenzio"
-- Subline: "We built businesses that run without us. We travel, we speak, we invest, and we live well doing it."
+- Subline: "We build businesses that run without us. Travel, speak, invest, and live well doing it." (LOCKED. Jay changed it himself on a call, December 22, 2026, v3.97. Only he changes it.)
 - Buttons: "Join the waitlist" and "Le Club"
 - Statue photo behind it.
 A `HERO-LOCK` comment at the very top of `index.html` holds the same text. Before every push, check the hero block still matches it.
@@ -610,3 +610,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.96 · December 22, 2026
 - Club page: more space under the globe on desktop and phone, so its outer rings no longer sit over the Europe, Asia, Americas labels of the places strip.
+
+
+## v3.97 · December 22, 2026
+- Hero line changed by Jay on a call: "We build businesses that run without us. Travel, speak, invest, and live well doing it." Updated in the home hero and the share-link text (og and twitter descriptions). Locked again. The Method hours line is a separate line and was left as it was.
