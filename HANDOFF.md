@@ -626,3 +626,7 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v4.00 · December 22, 2026
 - The route reads in two layers, per Jay on the call: every stop is a content base (we go, live it, film it); The Alps, Miami Music Week, Coachella, Ibiza and Bali are also mastermind locations where the Club gathers in person. He means these as paid in-person events; the public page shows no prices, checkout or sign-up until he sets dates and pricing.
+
+
+## v4.01 · December 22, 2026
+- Marbella added to the route as a European mastermind stop (VI), between Coachella and Ibiza, marked 'Europe · summer'. Ibiza marked 'Europe'. Eight stops now, six masterminds. Other European cities are options in the OS venture profile until Jay picks them; not on the page.
