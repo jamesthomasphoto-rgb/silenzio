@@ -595,3 +595,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.92 · December 22, 2026
 - Film: the gold writing now only lands where the frame is clear of the head, with a wider margin, so it never touches the face on a phone. Version date label now December 22. Backup of v3.91 on backups archive/v3.91.
+
+## v3.93 · December 22, 2026
+- Film: removed a faint dark box that showed around the gold writing in Safari once it finished writing. Backup of v3.92 on backups archive/v3.92.
