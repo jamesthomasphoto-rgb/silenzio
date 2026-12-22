@@ -616,27 +616,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Hero line changed by Jay on a call: "We build businesses that run without us. Travel, speak, invest, and live well doing it." Updated in the home hero and the share-link text (og and twitter descriptions). Locked again. The Method hours line is a separate line and was left as it was.
 
 
-## v3.98 · December 22, 2026
-- Club page: new section "The route." (id route) right under Where we go. Seven stops in order from Jay's call: Tulum (home), The Alps (February, one to two weeks), Brickell (before Music Week), Miami Music Week (March, the launch of Le Club with a Founders Club night), Coachella (April), Ibiza, Bali. One gold line joins them; a side panel carries the work through every stop (coaching, teaching coaches, filming the courses, the life, the reels). A plan only: nothing booked, no prices, no other dates. The internal shot plan per stop is kept off the site (OS venture profile and project files).
+## v3.98 to v4.03 · December 22, 2026
+A private members section was built on the Club page. Its details are kept off the public repo on purpose (Jay, December 22: hidden for now, password only). Working notes live in the private project files, not here.
 
-
-## v3.99 · December 22, 2026
-- The route: two kinds of stop, per Jay on the call. Planned Club events (solid gold mark): The Alps, Miami Music Week, Coachella, Ibiza, Bali. Filming and work only (dashed mark): Tulum, Brickell. Key under the lede. Selling tickets is his 'if', so no prices, buttons or sign-up.
-
-
-## v4.00 · December 22, 2026
-- The route reads in two layers, per Jay on the call: every stop is a content base (we go, live it, film it); The Alps, Miami Music Week, Coachella, Ibiza and Bali are also mastermind locations where the Club gathers in person. He means these as paid in-person events; the public page shows no prices, checkout or sign-up until he sets dates and pricing.
-
-
-## v4.01 · December 22, 2026
-- Marbella added to the route as a European mastermind stop (VI), between Coachella and Ibiza, marked 'Europe · summer'. Ibiza marked 'Europe'. Eight stops now, six masterminds. Other European cities are options in the OS venture profile until Jay picks them; not on the page.
-
-
-## v4.02 · December 22, 2026
-- The route goes visual, per Jay on the call: each stop has a main photo, a smaller inset of the kind of content filmed there, and a 'To film' shot list. The side panel adds 'Who films': a filmmaker travels with us at every stop (a creator from our circle, or one of the members). No names on the page.
-- Images: site images already on Silenzio (Tulum, Coachella, Ibiza, Bali, ski, dive, boat, dinner, toast) plus free Pexels-licensed photos as placeholders (img/route-*.jpg: Alps freeride and powder, Brickell night and rooftop, Marbella Puerto Banus and coast, three filmmaker shots), black and white, under 120 KB each, lazy loaded. Swap for Jay's own shots when they exist.
-
-
-## v4.03 · December 22, 2026
-- Section renamed 'The year.' (kicker '2027 · the plan'), per Jay: it is a year plan and a content plan. Timing on each stop: Tulum home all year; Alps February; Brickell before Music Week; Music Week March; Coachella April; Marbella and Ibiza summer, Europe; Bali after Ibiza (no month from Jay).
-- Images are location mood only, black and white like the rest of the site: filmmaker photos removed from the page. New free Pexels stand-ins: Alps village at dusk, fire with the Matterhorn, Miami Beach Art Deco at night. Jay's Pinterest (jamesthomaspins) is the taste source; its pins are references only, not published.
+## v4.04 · December 22, 2026
+That section is taken off the public page while it is locked behind a password. Nothing else changed.
