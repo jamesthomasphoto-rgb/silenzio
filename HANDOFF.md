@@ -574,3 +574,10 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 - Now: the film is built first, black, under the opening; the opening holds on its face until the film's face is loaded and decoded; a plain copy of the opening's face sits under the statue so a face always shows even if the 3D drawing fails or is lost; pictures are cached and decoded once, smaller on phones; masks at quarter size; all canvases and textures freed on close; one bad frame can no longer stop the loop; globe failure can't take the face down.
 - Hand-off: film starts at the opening's framing and darkness with the cracks already gold, then eases into the film framing, light and sway over about 5 seconds; first writing pass skipped (the opening just wrote it); echo fades in. Loop seam: wet runoff now repeats exactly every 20 s.
 - Backup of v3.86 on backups branch archive/v3.86.
+
+## v3.88 · December 21, 2026
+- Black face fixed for real. Cause: since v3.73 the film's font-size variable was named FS, the same name as the 3D face's shader text, so the shader text was overwritten with a number and the 3D face never compiled on any device with graphics (phones, Macs). Cloud checks fell back to a plain picture, which hid it. Renamed to FSZ.
+- The film now always shows the opening's own face as its base picture, with moving light, shadow and wet sheen drawn on top, so it can never go black and matches the opening exactly.
+- Globe removed from the film on Jay's word (code kept privately at backups archive/film-globe-v3.87.js). Page globes untouched.
+- Mouse-follow movement removed from the home hero picture on desktop (Jay).
+- Tested in Safari's engine (WebKit) at iPhone 13 and 1440x900: no home page during the hand-off, 3D face on, no errors.
