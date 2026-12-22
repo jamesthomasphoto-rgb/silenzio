@@ -548,3 +548,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.80 · December 21, 2026
 - Film: back シレンツィオ is now a large, faint echo (taller than the screen on desktop, max opacity .24) in the black space on the right, peeking from behind the head's edge and layered behind the gold front writing. In v3.79 it sat fully behind the head and couldn't be seen.
+
+## v3.81 · December 21, 2026
+- Film: the see-through back シレンツィオ is now drawn on its own canvas (.fbk) above the statue and cut out with the statue mask (laurel-m alpha, matched to the stage's 1.05 scale and sway), so it truly writes behind the head in the dark space and never crosses the face. The DOM layer tried in v3.77 to v3.80 never showed (the layer under the stage is covered), so it is hidden now. Max opacity .3, soft blur, half a cycle after the front writing.
