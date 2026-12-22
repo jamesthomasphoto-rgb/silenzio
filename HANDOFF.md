@@ -587,3 +587,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.90 · December 21, 2026
 - Film writing no longer just disappears (Jay: 'fade off or glow off'). Each word writes slowly, holds, glows warmer, then fades out like an ember over about 3 seconds, character by character in the order written. Cycles are 10 s (two per loop) and the see-through word runs half a cycle apart, so there is always writing on screen. Loop point is seamless. Head stays still (v3.89). Checked in Safari's engine, phone and desktop. Backup of v3.89 on backups archive/v3.89.
+
+## v3.91 · December 22, 2026
+- Film finish: rain, writing and light drawn at full sharpness on phone screens (same as desktop). Look, still head and loop unchanged. Loop seam checked: light, wet runoff, writing and see-through writing all repeat exactly every 20 seconds.
+- Course page wording, small tweaks: 'Pick how closely you want to work with us.'; Agency Box 'For anyone with a job who wants a business that is already built'; 'not the one it replaces'; 'Photographers & videographers going from freelancer to business owner'. No claims or figures changed.
+- Backup of v3.90 on backups archive/v3.90.
