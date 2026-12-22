@@ -624,3 +624,6 @@ That section is taken off the public page while it is locked behind a password. 
 
 ## v4.05 · December 22, 2026
 The private Club section is back, locked. Its contents are encrypted in the page (AES-GCM, key from PBKDF2-SHA256, 600,000 rounds) and open only with the word Jay gives out. The word is never in this repo. The plain source lives only in private files, never here.
+
+## v4.06 · December 22, 2026
+Update inside the locked Club section only (Jay on the call). Still encrypted; same word.
