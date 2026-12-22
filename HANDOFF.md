@@ -584,3 +584,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.89 · December 21, 2026
 - Film: head and picture completely still from the intro through the loop (Jay didn't like the head moving). Sway, turn and zoom removed; light, rain, gold and writing still move. Lit layer, gold cracks and the writing cut-out sit exactly on the still face. Checked in Safari's engine (WebKit) at iPhone 13 and 1440x900. Backup of v3.88 on backups archive/v3.88.
+
+## v3.90 · December 21, 2026
+- Film writing no longer just disappears (Jay: 'fade off or glow off'). Each word writes slowly, holds, glows warmer, then fades out like an ember over about 3 seconds, character by character in the order written. Cycles are 10 s (two per loop) and the see-through word runs half a cycle apart, so there is always writing on screen. Loop point is seamless. Head stays still (v3.89). Checked in Safari's engine, phone and desktop. Backup of v3.89 on backups archive/v3.89.
