@@ -630,3 +630,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v4.01 · December 22, 2026
 - Marbella added to the route as a European mastermind stop (VI), between Coachella and Ibiza, marked 'Europe · summer'. Ibiza marked 'Europe'. Eight stops now, six masterminds. Other European cities are options in the OS venture profile until Jay picks them; not on the page.
+
+
+## v4.02 · December 22, 2026
+- The route goes visual, per Jay on the call: each stop has a main photo, a smaller inset of the kind of content filmed there, and a 'To film' shot list. The side panel adds 'Who films': a filmmaker travels with us at every stop (a creator from our circle, or one of the members). No names on the page.
+- Images: site images already on Silenzio (Tulum, Coachella, Ibiza, Bali, ski, dive, boat, dinner, toast) plus free Pexels-licensed photos as placeholders (img/route-*.jpg: Alps freeride and powder, Brickell night and rooftop, Marbella Puerto Banus and coast, three filmmaker shots), black and white, under 120 KB each, lazy loaded. Swap for Jay's own shots when they exist.
