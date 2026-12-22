@@ -493,3 +493,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
   - Vault: "Private Coaching" now "Mentoring" (the tier's name everywhere else); removed "Nothing in it is sold on its own", which contradicted the CRM being offered monthly on its own right below.
   - "A boot camp" now "A bootcamp" to match the rest of the site.
   - Grow it: "Then the six months: it runs without you, and you go live" now "By month six it runs without you, and you go and live."
+
+## v3.64 · December 21, 2026
+- Wording sweep, pass 5 (naming): the one-to-one tier is called Mentoring on every card and button, but its own page, the apply form, the request list, the playbooks card and the thank-you screen still said Private Coaching. All of those now say Mentoring. The legal page keeps "Private Coaching" as written in the agreements (left for James to decide).
