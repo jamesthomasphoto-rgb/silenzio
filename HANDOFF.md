@@ -558,3 +558,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.83 · December 21, 2026
 - Film: the site's world map (same land data, window.__x14wmApi.land) as a globe carved in dark stone behind the head: stone-grey sphere, land as lit stone dots under the same drifting light, five fine gold cracks. No planes or flight lines (Jay). Turns a fifth of a turn per 20s loop and fades out at 18 to 19.8s, back in from 0.4s, so no jump. Drawn on the masked .fbk canvas, so the statue stays in front. See-through echo writing a touch fainter (.24) so the space isn't crowded. Film only; page globes unchanged.
+
+## v3.84 · December 21, 2026
+- Film globe smoothed: drawn solid into its own offscreen canvas (opaque stone sphere, land as overlapping stone tiles with light shading and slight grain, gold cracks), clipped to the sphere, softened with a light blur, then laid in at .62 opacity. Reads as carved stone, not dots. Nothing else changed.
