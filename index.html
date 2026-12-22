@@ -3,7 +3,7 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v3.53 · December 21, 2026</title>
+<title>SILENZIO — A Private Members Club · v3.54 · December 21, 2026</title>
 <meta name="description" content="SILENZIO — a private members club and Method. The daily Call, Agency Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -3166,17 +3166,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a><a href="#/mint">Mint</a><a href="#/concierge">Concierge</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v3.53 · December 21, 2026</span></span>
+  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v3.54 · December 21, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v3.53 · December 21, 2026</div>
+<div class="vtag" aria-hidden="true">v3.54 · December 21, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v3.53 · December 21, 2026';
+const VER='v3.54 · December 21, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -4725,6 +4725,15 @@ html body .view[data-view="home"] .hero{background:#06090D!important}
 html body .view[data-view="home"] .hero .heroimg{filter:grayscale(100%) contrast(1.2) brightness(.86) blur(.5px)!important;opacity:.84!important}
 html body .view[data-view="home"] .hero .heroimg-k{opacity:.65!important;filter:blur(.3px)!important}
 html body .view[data-view="home"] .hero .heroimg::after{background:radial-gradient(30% 26% at 50% 54%,rgba(8,13,19,.45) 0%,rgba(8,13,19,0) 100%),linear-gradient(180deg,rgba(8,13,19,.26) 0%,rgba(8,13,19,.10) 24%,rgba(8,13,19,.42) 66%,#06090D 100%)!important}
+}
+</style>
+<style>/* v3.54: desktop hero back to the bigger, full-screen statue from v3.43 (before the 3.44 resize); phone gets a light black veil */
+@media (min-width:861px){
+html body .view[data-view="home"] .hero .heroimg,html body .view[data-view="home"] .hero .heroimg-k,html body .view[data-view="home"] .hero .heroimg-g{background-size:auto 112%!important;background-position:50% 22%!important;-webkit-mask-image:linear-gradient(90deg,transparent calc(50% - 62vh),#000 calc(50% - 30vh),#000 calc(50% + 30vh),transparent calc(50% + 62vh))!important;mask-image:linear-gradient(90deg,transparent calc(50% - 62vh),#000 calc(50% - 30vh),#000 calc(50% + 30vh),transparent calc(50% + 62vh))!important}
+}
+@media (max-width:860px){
+html body .view[data-view="home"] .hero .heroimg{filter:grayscale(100%) contrast(1.3) brightness(.8)!important}
+#szintro .szi-sh{filter:grayscale(100%) contrast(1.15) brightness(.36)!important}
 }
 </style>
 </body></html>

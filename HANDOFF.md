@@ -445,3 +445,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.53 · December 21, 2026
 - Desktop hero: Jay found v3.51 too black. Lifted a step (statue brightness .86, contrast 1.2, .84 strength, blur .5px, gold .65) and given the phone's cool night tone (veil and edges #06090D / rgba(8,13,19)) instead of flat pure black. Phone, coin share picture and words unchanged. Hero treatment locked again.
+
+
+## v3.54 · December 21, 2026
+- Desktop hero: statue size and crop back to v3.43 (auto 112% of the hero, 50% 22%), the bigger full-screen statue Jay remembered, wider side fade. Tone from v3.53 kept. Opening unchanged.
+- Phone: light black veil, hero statue brightness .8 (was .95), opening photo .36 (was .45). Nothing else on phone changed.
+- Hero treatment locked again.
