@@ -533,3 +533,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.75 · December 21, 2026
 - Fix to v3.74: the desktop opening still runs fitIntro (keeps the gold cracks aligned to the full-screen statue); only the dark reveal, light sweep, dust, veil and push-in stay off. Opening's big brushed シレンツィオ is bigger (60% of screen height, was 42%) and starts writing at 0.15s (was 0.6s), phone and desktop.
+
+## v3.76 · December 21, 2026
+- Jay likes the animation (v3.75 approved base). Film only: the big シレンツィオ now writes out (0.2s to 2.4s), holds, fades (4.0s to 4.8s) and writes again, every 5 seconds, so four times per 20s loop; the last fade ends right at the loop point. Nothing else changed.
