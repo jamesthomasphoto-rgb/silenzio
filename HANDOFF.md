@@ -500,3 +500,6 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 ## v3.65 · December 21, 2026
 - Legal page: the tier's name now reads Mentoring (3 places). Name only; no term, refund or legal meaning changed.
 - Request access list: nothing removed; the same choices are grouped under Le Club, Method: the courses, Academy and Mentoring, and The tools, so it's easier to scan. Option values unchanged, so links that preselect a choice still work.
+
+## v3.66 · December 21, 2026
+- Phone: on inner pages the round Back button sat over the page's first line (e.g. Request access). The page now starts 40px lower when the Back button shows, phone only.
