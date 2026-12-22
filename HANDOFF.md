@@ -487,3 +487,9 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.62 · December 21, 2026
 - Wording sweep, pass 3 (James page): chapter V heading "So he set it." now "So he set the table." (it is about the dinners); "systemised" now "systemized" to match the site's American spelling.
+
+## v3.63 · December 21, 2026
+- Wording sweep, pass 4 (Drop Servicing / Mentoring page), small fixes only:
+  - Vault: "Private Coaching" now "Mentoring" (the tier's name everywhere else); removed "Nothing in it is sold on its own", which contradicted the CRM being offered monthly on its own right below.
+  - "A boot camp" now "A bootcamp" to match the rest of the site.
+  - Grow it: "Then the six months: it runs without you, and you go live" now "By month six it runs without you, and you go and live."
