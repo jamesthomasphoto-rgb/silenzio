@@ -503,3 +503,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
 
 ## v3.66 · December 21, 2026
 - Phone: on inner pages the round Back button sat over the page's first line (e.g. Request access). The page now starts 40px lower when the Back button shows, phone only.
+
+## v3.67 · December 21, 2026
+- The film: a small round play button in the header (desktop after Join the waitlist, phone beside the menu) plays a 20-second version of the opening, full screen, looping until closed (Escape, a tap, or the close control that fades while it plays). Pauses when the tab is hidden. The normal opening is unchanged.
+- Inside: WebGL statue lit by a light that travels across it, using a normal map made from the art (img/laurel-n.jpg) so shadows move over the real form; wet stone (glossy highlights, running water streaks); the gold fills the 12 traced cracks one by one, top to bottom, with the camera following each tip; the katakana inks in; rain with splashes; fine gold motes; quiet Japanese words falling behind the statue (statue mask img/laurel-m.jpg). Starts and ends in black so the loop has no cut.
+- Words: シレンツィオ (Silenzio), 静 (stillness), 金継ぎ (kintsugi, golden repair), 雨 (rain), 金 (gold), 使命 (mission), 道場 (dojo), 旅 (journey), 仲間 (companions).
