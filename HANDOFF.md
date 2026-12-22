@@ -479,3 +479,8 @@ Kept on purpose (unsure, so left in): 80% margins stat, Airbnb cleaning as the f
   - Home, Method card: "Drop Servicing leads" now "Drop Servicing comes first".
   - Le Club: "By invitation only" now "By referral only" so it matches the waitlist and the door (referral).
   - Le Club card no longer repeats the page's definition word for word; it now reads: the deals, the dinners and the trips, with the people who already hold the positions.
+
+## v3.61 · December 21, 2026
+- Wording sweep, pass 2 (Method page), small fixes only:
+  - "Five courses" now "Six courses" to match the six course cards shown (plus the Agency Box).
+  - The roadmap's Mint line no longer repeats the dashboard card word for word.
