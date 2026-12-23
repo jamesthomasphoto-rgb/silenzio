@@ -6,6 +6,10 @@ Read the Silenzio brand guide before ANY change here, and check the change again
 - Visual guide: in the OS under Ventures, on the Silenzio row, as "Brand guide".
 - The short version: pictures are statues and classical sculpture, black and white, on black (no landscape or painted colour scene as an opening picture); charcoal, ivory and one thread of gold; Playfair Display headlines, LM Roman buttons, IBM Plex Mono labels, Inter reading text; every page opens on a tall picture, a gold label, a title, one line, a button; never "Book a call"; Method, never The Method.
 
+## v4.19 (December 22, 2026, night) - Jay, by voice
+- Method hero picture again: he did not like the standing marble Roman either ("Change that picture, I don't like it"). It is now the David sculpture close-up (img/2ba767babe88.jpg), cover, lifted with filter brightness(1.7) contrast(1.12) because the file is very dark. Same family as the home statue. Rejected so far for this spot: painted colour general, black and white landscape, standing Roman statue with the baton. Avoid generals and commanders here.
+- index.html and 404.html published together.
+
 ## v4.18 (December 22, 2026, night) - Jay, by voice
 - Method hero picture: Jay rejected the painted Roman general ("I don't like the picture") and then a landscape ("keep it in brand"). It is now the brand's own marble Roman statue (img/f0421b8251bd.jpg), black and white on black, whole figure behind the title. RULE from Jay: every picture stays in the Silenzio brand (statues, classical, dark). Read the brand guide before choosing any image.
 - "Book a call" is gone from every Method page (14 buttons). Each is now "Request information" and opens the apply form in a short request mode, #/apply?s=info: name, email, phone, what you do, what you make a month, what you are interested in (Courses, Mentoring, Le Club, Experiences, Not sure yet), who sent you, biggest problem. Thanks page kind = info. Code marked "v4.18" at the end of index.html; KINDS.info added beside KINDS.apply.
