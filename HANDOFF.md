@@ -6,6 +6,15 @@ Read the Silenzio brand guide before ANY change here, and check the change again
 - Visual guide: in the OS under Ventures, on the Silenzio row, as "Brand guide".
 - The short version: pictures are statues and classical sculpture, black and white, on black (no landscape or painted colour scene as an opening picture); charcoal, ivory and one thread of gold; Playfair Display headlines, LM Roman buttons, IBM Plex Mono labels, Inter reading text; every page opens on a tall picture, a gold label, a title, one line, a button; never "Book a call"; Method, never The Method.
 
+## v4.24 · December 23, 2026 (house marks)
+Jay, 12/23: "branded like a luxury ... club ... a secondary branding thing with this, with ornaments ... old money, classy, with the same mixture of what we have."
+- One new <style> block right before <footer> (comment starts /* v4.24) plus one <div class="hs-colophon"> as the first child of <footer>. Nothing else in the file changed except the four version strings.
+- Crest: .hs-crest = the coin (var(--coin)) over an engraved laurel and fluted ring (--hs-laurel, inline SVG, strokes only). In the footer on every page with the line "A Private Members Club"; smaller via #enter>.wrap::before on Home.
+- Jewel: section.block::after on home, club, courses, course, mentorship, one-on-one, playbooks, creators, consulting is now a 144x24 lozenge (--hs-rule) centred on the kintsugi seam (top:-13px). Sections that clipped (pbg, mission, #m-define, #m-flow, #m-dojo, #m-money, #m-courses, #faq, #cx-define, #cx-problems, #cx-with, #cx-faq, #rfs) now use overflow-x:clip; overflow-y:visible; display:flow-root so the jewel is not cut.
+- Plate frame: outline with a negative offset on .door2 and .cx-mcard. Faint lattice (--hs-quilt) on footer and .nightwater.
+- Home opening (header.hero) untouched. No copy changed. Checked: section heights on all pages equal v4.23 on desktop and phone, except Home #enter (+148px for the crest).
+- Rules for the marks are in the brand guide v2.3, section House marks. Jay has not yet said whether he likes them.
+
 ## v4.23 (December 23, 2026, 3:15 AM) - Jay, typed on two screenshots
 "new image" (on the Method band "Skills that buy back your time, your location and your money.") / "love this image" (on the Method opening picture, the painted rider on the white horse: keep it).
 Changed: that band's picture, from the crowned figure (img/90223f95031e-hd.jpg) to the painted horseman with the red cape (img/cb72aa8924b9-hd.jpg), right side, edges faded; on the phone it sits behind the line at low opacity. No new file, no copy change. The crowned figure is still the home hero (HERO-LOCK, untouched).
