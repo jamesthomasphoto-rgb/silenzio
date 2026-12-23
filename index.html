@@ -3,7 +3,7 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v4.14 · December 22, 2026</title>
+<title>SILENZIO — A Private Members Club · v4.15 · December 22, 2026</title>
 <meta name="description" content="SILENZIO — a private members club and Method. The daily Call, Agency Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -905,10 +905,14 @@ body::after{
 #szintro .szi-big{will-change:transform,opacity}
 /* v4.14 smoke (Jay 12/22 night: 'when it loads there should be some smoke coming out, realism'). Two layers of soft noise that rise from the bottom and drift; only transform and opacity move, so it stays smooth. Undo: remove .szi-smoke rules and the two divs in the opening script. */
 #szintro .szi-smoke{position:absolute;left:-30%;right:-30%;bottom:-25%;height:110%;pointer-events:none;z-index:5;opacity:0;background-repeat:repeat;will-change:transform,opacity;-webkit-mask-image:radial-gradient(ellipse 70% 86% at 50% 100%,#000 0%,rgba(0,0,0,.65) 45%,transparent 78%);mask-image:radial-gradient(ellipse 70% 86% at 50% 100%,#000 0%,rgba(0,0,0,.65) 45%,transparent 78%)}
-#szintro .szi-smoke.s1{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007 .011' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .86  0 0 0 0 .82  0 0 0 0 .74  2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");background-size:980px 980px;filter:blur(6px);animation:sziSmoke1 5.2s ease-out .15s forwards}
-#szintro .szi-smoke.s2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007 .011' numOctaves='4' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .86  0 0 0 0 .82  0 0 0 0 .74  2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");background-size:1500px 1500px;filter:blur(14px);animation:sziSmoke2 5.6s ease-out .5s forwards}
+#szintro .szi-smoke.s1{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007 .011' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .34  0 0 0 0 .47  0 0 0 0 .70  2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");background-size:980px 980px;filter:blur(6px);animation:sziSmoke1 5.2s ease-out .15s forwards}
+#szintro .szi-smoke.s2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007 .011' numOctaves='4' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .34  0 0 0 0 .47  0 0 0 0 .70  2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");background-size:1500px 1500px;filter:blur(14px);animation:sziSmoke2 5.6s ease-out .5s forwards}
 @keyframes sziSmoke1{0%{opacity:0;transform:translate3d(-4%,14%,0) scale(1)}22%{opacity:.72}100%{opacity:.46;transform:translate3d(5%,-16%,0) scale(1.22)}}
 @keyframes sziSmoke2{0%{opacity:0;transform:translate3d(5%,18%,0) scale(1.05)}30%{opacity:.7}100%{opacity:.45;transform:translate3d(-6%,-12%,0) scale(1.32)}}
+/* v4.15 Jay 12/22: 'that smoke could be very, very subtle in the background of the home screen.' One faint blue layer low in the hero, drifting slowly; behind the words, nothing clickable. Undo: remove these rules and the hero-smoke line in the script. */
+.view[data-view="home"] .hero .hero-smoke{position:absolute;left:-20%;right:-20%;bottom:-12%;height:85%;z-index:0;pointer-events:none;opacity:.2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007 .011' numOctaves='4' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .34  0 0 0 0 .47  0 0 0 0 .70  2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");background-size:1400px 1400px;filter:blur(12px);will-change:transform;-webkit-mask-image:radial-gradient(ellipse 70% 86% at 50% 100%,#000 0%,rgba(0,0,0,.6) 45%,transparent 78%);mask-image:radial-gradient(ellipse 70% 86% at 50% 100%,#000 0%,rgba(0,0,0,.6) 45%,transparent 78%);animation:heroSmoke 44s ease-in-out infinite alternate}
+@keyframes heroSmoke{0%{transform:translate3d(-4%,5%,0) scale(1)}100%{transform:translate3d(5%,-7%,0) scale(1.16)}}
+@media (prefers-reduced-motion:reduce){.view[data-view="home"] .hero .hero-smoke{animation:none}}
 
 
 #szintro .kj{animation:none!important;opacity:0!important;transition:opacity .35s ease}
@@ -3194,17 +3198,17 @@ section.block.comingsec{padding:96px 0 148px!important;}
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a><a href="#/mint">Mint</a><a href="#/concierge">Concierge</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.14 · December 22, 2026</span></span>
+  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.15 · December 22, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v4.14 · December 22, 2026</div>
+<div class="vtag" aria-hidden="true">v4.15 · December 22, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v4.14 · December 22, 2026';
+const VER='v4.15 · December 22, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -4699,6 +4703,7 @@ html body .view[data-view="home"] .hero .heroimg::after{background:radial-gradie
 }
 </style>
 <script>/* v3.42: on the home page, the top-left coin replays the opening */
+(function(){var h=document.querySelector('.view[data-view="home"] .hero');if(!h||h.querySelector('.hero-smoke'))return;var k=document.createElement('div');k.className='hero-smoke';k.setAttribute('aria-hidden','true');var g=h.querySelector('.heroimg-g')||h.querySelector('.heroimg');if(g&&g.parentNode===h)h.insertBefore(k,g.nextSibling);else h.insertBefore(k,h.firstChild)})();
 (function(){var m=document.querySelector('#nav .logo');if(!m)return;
 function cur(){var h=location.hash||'';if(h.indexOf('#/')!==0)return 'home';return h.slice(2).split('#')[0].split('?')[0]||'home';}
 var hm=document.querySelector('#mobile a[href="#/home"]');/* v4.14 Jay 12/22: 'Silenzio and Home should do the same thing' */
