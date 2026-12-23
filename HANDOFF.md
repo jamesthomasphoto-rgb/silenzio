@@ -13,7 +13,7 @@ Jay, 12/23: "branded like a luxury ... club ... a secondary branding thing with 
 - Jewel: section.block::after on home, club, courses, course, mentorship, one-on-one, playbooks, creators, consulting is now a 144x24 lozenge (--hs-rule) centred on the kintsugi seam (top:-13px). Sections that clipped (pbg, mission, #m-define, #m-flow, #m-dojo, #m-money, #m-courses, #faq, #cx-define, #cx-problems, #cx-with, #cx-faq, #rfs) now use overflow-x:clip; overflow-y:visible; display:flow-root so the jewel is not cut.
 - Plate frame: outline with a negative offset on .door2 and .cx-mcard. Faint lattice (--hs-quilt) on footer and .nightwater.
 - Home opening (header.hero) untouched. No copy changed. Checked: section heights on all pages equal v4.23 on desktop and phone, except Home #enter (+148px for the crest).
-- Rules for the marks are in the brand guide v2.3, section House marks. Jay has not yet said whether he likes them.
+- Rules for the marks are in the brand guide v2.3, section House marks. Jay, 12/23, asked whether to make them stronger: "Keep as is". Do not add more ornament.
 
 ## v4.23 (December 23, 2026, 3:15 AM) - Jay, typed on two screenshots
 "new image" (on the Method band "Skills that buy back your time, your location and your money.") / "love this image" (on the Method opening picture, the painted rider on the white horse: keep it).
