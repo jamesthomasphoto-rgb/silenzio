@@ -6,6 +6,12 @@ Read the Silenzio brand guide before ANY change here, and check the change again
 - Visual guide: in the OS under Ventures, on the Silenzio row, as "Brand guide".
 - The short version: pictures are statues and classical sculpture, black and white, on black (no landscape or painted colour scene as an opening picture); charcoal, ivory and one thread of gold; Playfair Display headlines, LM Roman buttons, IBM Plex Mono labels, Inter reading text; every page opens on a tall picture, a gold label, a title, one line, a button; never "Book a call"; Method, never The Method.
 
+## v4.22 (December 23, 2026, 2:25 AM) - Jay, by voice
+"The definition of Le Club should be a little bit better worded." / "It needs to be a little bit more, I don't know, worded better."
+Changed: the three-line Le Club definition (ol.hm-d) on the Experience page only. Same facts, reordered and tightened; "The Method" corrected to "Method". Old wording is kept in an HTML comment right after the list. No new claims, no figures.
+Now reads: (1) A private circle of investors, founders and creators in real estate and entertainment, with access to deals, partnerships and rooms most people never see. Entry is by referral only. (2) The experience side of Silenzio: the houses, the long tables, the retreats, and the people you meet there. (3) One tier below sits the Founders Club, the mastermind for members of Method. Select members may be invited into Le Club.
+Brand guide is v2.2 (12/23): painted royal Roman scenes in colour, horseback and the trips are in brand; Method opens on the painted rider on the white horse; sections alternate Charcoal and Night with pictures behind some; boxes rounded; Mint and Concierge are gold outline buttons.
+
 ## v4.20 - v4.21 (December 23, 2026, after midnight) - Jay, by voice
 
 - **v4.20 Method opening picture = the painted rider on the white horse** (`img/38c308f2135d-hd.jpg`, in colour, centred: desktop `50% 10%`, phone `42% 30%`, no brightness filter). His words: "I don't like the picture that you have ... for the method", "The image should be more centered", "I like the horse one", "I like the more royal Roman and the trips and all that", "The horseback, the statues are good". The David close-up is off the site (he: "the face on it just looks kind of weird ... delete that picture"); the `--img-david` variable is removed. So painted royal Roman scenes in colour ARE in brand, including as an opening picture. The brand guide is corrected to say so.
