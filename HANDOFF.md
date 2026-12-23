@@ -1,5 +1,13 @@
 # Silenzio site: handoff
 
+## v4.14 - v4.15 (December 22, 2026, night) - Jay, by voice
+- Opening: the Japanese title is written small in the centre, then makes ONE slow glide down and shrinks into its final place. Same letters the whole way (no swap to the SVG copy, no fade). On wide screens the landing is capped (62% size, kept on screen). Do not bring back the old fast move or the swap: that was the 'moves weirdly down' complaint.
+- Opening smoke (.szi-smoke s1/s2): two noise layers rising from the bottom, in the home screen's blue tint. Home hero has one very faint layer (.hero-smoke, opacity .2). Jay asked for 'very, very subtle' there.
+- Phone menu: Home / Method / Experience only. Mint is in the Method row, Concierge in the Experience row (#subrow).
+- Home in the phone menu does exactly what the Silenzio logo does (on Home: top + replay the opening).
+- Pull down on the phone reloads; on Home it also replays the opening. It had been dead: the script used an undefined 'vh', so every touch threw an error. Keep the guard as written.
+- Desktop: Join the waitlist in the top bar is smaller (9px, 8px 16px).
+
 ## HARD RULE: one link, one version (Jay, December 16, on a call)
 "It's one Silencio link that's getting updated. Versions and one OS link that's getting updated versions. That's it." "I don't want multiple versions of things... it's one link, one version... You can have like backup files if you need it for yourself, but there's one link."
 - The only public Silenzio address is https://jamesthomasphoto-rgb.github.io/silenzio/ (main branch, root). Every change replaces index.html (and 404.html, an identical copy) there.
