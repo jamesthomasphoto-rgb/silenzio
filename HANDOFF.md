@@ -1,5 +1,11 @@
 # Silenzio site: handoff
 
+## v4.18 (December 22, 2026, night) - Jay, by voice
+- Method hero picture: Jay rejected the painted Roman general ("I don't like the picture") and then a landscape ("keep it in brand"). It is now the brand's own marble Roman statue (img/f0421b8251bd.jpg), black and white on black, whole figure behind the title. RULE from Jay: every picture stays in the Silenzio brand (statues, classical, dark). Read the brand guide before choosing any image.
+- "Book a call" is gone from every Method page (14 buttons). Each is now "Request information" and opens the apply form in a short request mode, #/apply?s=info: name, email, phone, what you do, what you make a month, what you are interested in (Courses, Mentoring, Le Club, Experiences, Not sure yet), who sent you, biggest problem. Thanks page kind = info. Code marked "v4.18" at the end of index.html; KINDS.info added beside KINDS.apply.
+- Forms still deliver the old way: there is no form endpoint, so a submit opens the visitor's own mail app with the answers filled in. Open for Jay: a real form inbox.
+- 404.html had not been updated since v4.13 (the identical-copy rule was missed for v4.14 to v4.17). It is level with index.html again as of v4.18. Every push updates both.
+
 ## v4.16 - v4.17 (December 22, 2026, night)
 - v4.16: opening smoke and the home-screen haze made darker and less opaque (Jay: "a little bit too bright").
 - v4.17: Experience (Le Club) and Method pages now open on a tall hero picture like Home: label, title, one line, button, centred. Experience uses the Le Club card image (--img-ball); Method uses the Method card image (--img-rome). Words removed from the top: Experience label "Members" is now "Experience"; Method lost the "Open any course to see who it is for..." paragraph. All in one style block at the end of index.html marked "v4.17 Jay 12/22 night"; undo = remove that block and restore the two hero markups.
