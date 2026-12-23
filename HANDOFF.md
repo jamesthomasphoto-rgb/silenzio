@@ -1,5 +1,10 @@
 # Silenzio site: handoff
 
+## v4.16 - v4.17 (December 22, 2026, night)
+- v4.16: opening smoke and the home-screen haze made darker and less opaque (Jay: "a little bit too bright").
+- v4.17: Experience (Le Club) and Method pages now open on a tall hero picture like Home: label, title, one line, button, centred. Experience uses the Le Club card image (--img-ball); Method uses the Method card image (--img-rome). Words removed from the top: Experience label "Members" is now "Experience"; Method lost the "Open any course to see who it is for..." paragraph. All in one style block at the end of index.html marked "v4.17 Jay 12/22 night"; undo = remove that block and restore the two hero markups.
+- Not done yet: the other inner pages (Retreats, Concierge, The Call, Mint, course pages) still have their old heroes.
+
 ## v4.14 - v4.15 (December 22, 2026, night) - Jay, by voice
 - Opening: the Japanese title is written small in the centre, then makes ONE slow glide down and shrinks into its final place. Same letters the whole way (no swap to the SVG copy, no fade). On wide screens the landing is capped (62% size, kept on screen). Do not bring back the old fast move or the swap: that was the 'moves weirdly down' complaint.
 - Opening smoke (.szi-smoke s1/s2): two noise layers rising from the bottom, in the home screen's blue tint. Home hero has one very faint layer (.hero-smoke, opacity .2). Jay asked for 'very, very subtle' there.
