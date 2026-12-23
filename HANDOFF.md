@@ -6,6 +6,21 @@ Read the Silenzio brand guide before ANY change here, and check the change again
 - Visual guide: in the OS under Ventures, on the Silenzio row, as "Brand guide".
 - The short version: pictures are statues and classical sculpture, black and white, on black (no landscape or painted colour scene as an opening picture); charcoal, ivory and one thread of gold; Playfair Display headlines, LM Roman buttons, IBM Plex Mono labels, Inter reading text; every page opens on a tall picture, a gold label, a title, one line, a button; never "Book a call"; Method, never The Method.
 
+## v4.25 (December 23, 2026): the heritage palette, trip short link, visible word field
+
+Jay's order, by voice: restyle the whole site, not only the ornaments. "Having the color spots, a little bit of the imagery, the styling of it. You can keep some of that Roman energy." Tone he named: Gucci, Prada, Chanel, the Alps, Geneva, Paris. Also: "I need a shareable link to the private trip stuff" and "the place where the password goes needs to be a little less private so I can actually see it ... maybe there's like a little key next to it".
+
+- Where: one style block and one script at the very end of index.html (tagged v4.25), a prefix line in route(), three entries in MOVED. index.html and 404.html are identical (670,430 bytes, sha256 starts 66dbb5ce39477c07).
+- Colour bands: Racing Green #0F251D (lit #17382C) on home #enter, club #door, courses #call, mentorship #m-flow and #m-money, creators #cx-with, one-on-one #rfs, consulting #consulting. Oxblood #2A0F13 (lit #3B151A) on club .comingsec and #route, courses .cx-ways, mentorship #m-dojo, creators #cx-problems, james .jp-close. Small grey text on those bands uses #9C9890. Waitlist, apply, mint, concierge, legal and playbooks stay charcoal on purpose.
+- Pictures: the paintings on Courses and Creators show their own colour again; Home life tiles carry a quiet inset wash (oxblood, green, gold); statue overlays on the bands are .3 on desktop and .18 on phones.
+- New picture: img/hs-alps.jpg behind "The year ahead" (Gustave Courbet, Panoramic View of the Alps, Les Dents du Midi, 1877, Cleveland Museum of Art 1964.420, open access CC0). img/hs-night.jpg was tried, not used, and is removed.
+- Trip short link: #/year (also #/trips and #/the-year) lands on club#route with the band under the nav. It is rewritten with history.replaceState inside route(), so the on-page Back button still goes Home. A query after it is allowed.
+- Word field: a key inside the field, an eye button (48px circle, before Open in tab order) that shows or hides the word, and "Open" stays a gold outlined pill. The word itself is never in this repo, a log or a link.
+- Not touched: the Home opening (HERO-LOCK), prices, Stripe links, copy, the house marks (kept at v4.24 strength on his "Keep as is").
+- The two colours and the painting are Claude's picks for his order and wait for his read. The photo side he named (cars, watches, Aspen-style photos) needs his own pictures or his picks.
+- Checked: all inline scripts parse; short link, Back and wrong-word message on desktop and phone widths, on the live site; live file byte-identical to the tested one. Not checked: a real iPhone, and the opened private section (needs the word).
+- Brand guide is v2.4 (visual file, written rules, wiki copy).
+
 ## v4.24 · December 23, 2026 (house marks)
 Jay, 12/23: "branded like a luxury ... club ... a secondary branding thing with this, with ornaments ... old money, classy, with the same mixture of what we have."
 - One new <style> block right before <footer> (comment starts /* v4.24) plus one <div class="hs-colophon"> as the first child of <footer>. Nothing else in the file changed except the four version strings.
