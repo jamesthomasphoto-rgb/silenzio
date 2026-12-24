@@ -721,3 +721,5 @@ Jay on the call: the Club globe now runs edge to edge on desktop and phone (same
 
 ## v4.13 · December 22, 2026
 Club globe: top and bottom edges fade into the page, so no hard line shows across the screen.
+
+- 2026-12-24 · v4.26 · Oxblood look live (James: "i really want silenzio to have more of this look", "keep some of the pictures you already have", "Put oxblood live"). Colours: ground #0E0B0B, night #070505, gold #C9A56A, bands oxblood #2B0C10 / #3A0E13 (the green band is now oxblood). Five Art Institute of Chicago public-domain paintings added as img/ox-01..05.jpg (Hubert Robert x2, Rembrandt, Ribera, Delacroix); the home statue, Method rider and Le Club ballroom are unchanged. Brand rule: dark oxblood, gold light and old paintings = the brand; trips, winter, cars = the lifestyle. Rollback: index.html blob 8ff370d2b657adb86eb319f6d9e8ee0288711e11 (v4.25). 404.html replaced with the same file.
