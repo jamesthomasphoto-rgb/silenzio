@@ -1,3 +1,4 @@
+- 2026-12-24 v4.34 live: picture pass from Jay's Prince board (red-eye painting on Rich Fit Sick, warrior on Creative and Social, fresco dome and orator on Pick your door, painted hall on Le Club), small crest on every view, header crest no longer spins, footer crest smaller, one wordmark face, desktop home statue sharp and whole, "request information" on course pages, Japanese hidden on phone Mint and Concierge. sha256 0560912845ce. Roll back = restore index.html and 404.html from blob ebcb15af26d45a9b26a9e739950297dbaac6d258 (v4.33).
 # Silenzio site: handoff
 
 ## BRAND GUIDE (Jay, December 22, 2026: "build ... a full brand guide ... and stick with those rules with everything")
