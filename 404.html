@@ -3,7 +3,7 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v4.38 · December 24, 2026</title>
+<title>SILENZIO — A Private Members Club · v4.39 · December 25, 2026</title>
 <meta name="description" content="SILENZIO — a private members club and Method. The daily Call, Agency Box (a business handed to you built, CRM included), private coaching with James Thomas, one-call consulting, the courses, and Le Club: the people who built businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -978,6 +978,41 @@ html body #szintro .szi-face{animation:none!important;transform:none!important}
 html body #szintro .szi-cwrap,html body #szintro .szi-coin,html body #szintro .szi-ring,html body #szintro .szi-cshadow,html body #szintro .szi-shade,html body #szintro .szi-img{display:none!important}
 html body #szintro{transition:opacity 1s cubic-bezier(.4,0,.2,1)!important}
 </style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/in-0.jpg"><link rel="preload" as="image" href="img/in-1.jpg"><link rel="preload" as="image" href="img/in-2.jpg"><link rel="preload" as="image" href="img/in-3.jpg"><link rel="preload" as="image" href="img/in-4.jpg"><link rel="preload" as="image" href="img/in-5.jpg"><link rel="preload" as="image" href="img/in-6.jpg"><link rel="preload" as="image" href="img/in-7.jpg"><link rel="preload" as="image" href="img/in-8.jpg"><link rel="preload" as="image" href="img/pc-emblem-sm.webp">
+<style id="v439pre">
+/* v4.39 (Jay 12/25): "When you reload the whole thing, that needs to be completely redesigned to the aesthetics that we're working on here. We should try like a whole different picture, and with the crest and Silencio with the cursive, and it could be cursived on the screen. And honestly, it could like flick through pictures like the Marvel comics". The old opening (grey statue, coin, rain) is hidden; the new one is drawn inside the same #szintro box so its timing, Skip and the film button keep working. Undo = delete this block and the v439js script. */
+#szintro{background:#0b0707!important}
+#szintro>*:not(.v9):not(.szi-skip){display:none!important}
+#szintro::before,#szintro::after{display:none!important;content:none!important}
+#szintro .v9{position:absolute;inset:0;overflow:hidden;background:#0b0707;z-index:10}
+#szintro .szi-skip{z-index:12!important}
+#szintro .v9 .v9f{position:absolute;inset:-3%;background-size:cover;background-position:50% 35%;opacity:0;animation:v9f 0.17s linear both;animation-fill-mode:none;will-change:transform,opacity}
+#szintro .v9 .v9f.v9f.v9last{animation:v9last 2.9s cubic-bezier(.2,.6,.2,1) 1.91s forwards!important;background-position:50% 38%}
+#szintro .v9 .v9f.f0{background-image:url(img/in-0.jpg);animation-delay:0.55s}
+#szintro .v9 .v9f.f1{background-image:url(img/in-1.jpg);animation-delay:0.72s}
+#szintro .v9 .v9f.f2{background-image:url(img/in-2.jpg);animation-delay:0.89s}
+#szintro .v9 .v9f.f3{background-image:url(img/in-3.jpg);animation-delay:1.06s}
+#szintro .v9 .v9f.f4{background-image:url(img/in-4.jpg);animation-delay:1.23s}
+#szintro .v9 .v9f.f5{background-image:url(img/in-5.jpg);animation-delay:1.40s}
+#szintro .v9 .v9f.f6{background-image:url(img/in-6.jpg);animation-delay:1.57s}
+#szintro .v9 .v9f.f7{background-image:url(img/in-7.jpg);animation-delay:1.74s}
+#szintro .v9 .v9f.f8{background-image:url(img/in-8.jpg);animation-delay:1.91s}
+#szintro .v9 .v9f.f3{background-position:50% 12%}
+@keyframes v9f{0%{opacity:1;transform:scale(1.09)}100%{opacity:1;transform:scale(1.03)}}
+@keyframes v9last{0%{opacity:1;transform:scale(1.09);filter:brightness(1)}18%{filter:brightness(.95)}45%{opacity:1;filter:brightness(.72) saturate(.9)}100%{opacity:1;transform:scale(1);filter:brightness(.66) saturate(.9)}}
+#szintro .v9 .v9veil{position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 48%,rgba(11,7,7,.42) 0%,rgba(11,7,7,.18) 60%,rgba(11,7,7,.6) 100%);opacity:0;animation:v9in .8s ease 2.16s forwards}
+#szintro .v9 .v9lock{position:absolute;left:0;right:0;top:50%;transform:translateY(-54%);display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px}
+#szintro .v9 .v9cr{width:92px;height:96px;background:url(img/pc-emblem-sm.webp) center/contain no-repeat;opacity:0;animation:v9up .8s ease 2.21s forwards}
+#szintro .v9 .v9sc{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery",cursive;font-size:clamp(64px,9.5vw,132px);line-height:1.15;color:#D8B77A;padding:0 .18em .08em;margin-top:6px;text-shadow:0 2px 18px rgba(0,0,0,.85),0 0 60px rgba(0,0,0,.7);-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 46%,rgba(0,0,0,0) 54%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(90deg,#000 0%,#000 46%,rgba(0,0,0,0) 54%,rgba(0,0,0,0) 100%);-webkit-mask-size:220% 100%;mask-size:220% 100%;-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;animation:v9write 1.25s cubic-bezier(.45,.05,.3,1) 2.51s forwards}
+#szintro .v9 .v9ln{width:0;height:1px;background:linear-gradient(90deg,rgba(201,165,106,0),#C9A56A,rgba(201,165,106,0));margin-top:4px;animation:v9ln .7s ease 3.51s forwards}
+#szintro .v9 .v9tg{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:#BFA77A;margin-top:16px;padding-left:.42em;opacity:0;animation:v9in .6s ease 3.66s forwards}
+@keyframes v9in{to{opacity:1}}
+@keyframes v9up{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
+@keyframes v9write{to{-webkit-mask-position:0 0;mask-position:0 0}}
+@keyframes v9ln{to{width:min(240px,50vw)}}
+@media (max-width:640px){#szintro .v9 .v9cr{width:74px;height:78px}#szintro .v9 .v9tg{font-size:9px;letter-spacing:.34em}}
+</style>
 <script id="szijs">/* v3.05/v3.06 Jay 12/21: silent, restrained minting opening (no sound anywhere) */
 (function(){
 try{localStorage.removeItem('szSound')}catch(e){}
@@ -997,6 +1032,9 @@ var W=d.clientWidth||innerWidth,H=d.clientHeight||innerHeight,fs=Math.min(H*0.3/
 setTimeout(end,4700);
 })();
 </script>
+<script id="v439js">(function(){function fill(d){if(!d||d.querySelector('.v9'))return;var v=document.createElement('div');v.className='v9';var h='';for(var i=0;i<9;i++)h+='<div class="v9f f'+i+(i===8?' v9last':'')+'"></div>';h+='<div class="v9veil"></div><div class="v9lock"><span class="v9cr"></span><span class="v9sc">Silenzio</span><span class="v9ln"></span><span class="v9tg">A Private Members Club</span></div>';v.innerHTML=h;d.insertBefore(v,d.firstChild)}
+fill(document.getElementById('szintro'));try{new MutationObserver(function(){fill(document.getElementById('szintro'))}).observe(document.body,{childList:true})}catch(e){}})();</script>
+
 <a class="skip" href="#main">Skip to content</a>
 <div id="progress"></div>
 <nav id="nav" aria-label="Main"><div class="row">
@@ -3217,17 +3255,17 @@ html body .door2,html body .cx-mcard{outline:1px solid rgba(201,165,106,.24);out
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a><a href="#/mint">Mint</a><a href="#/concierge">Concierge</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.38 · December 24, 2026</span></span>
+  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.39 · December 25, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v4.38 · December 24, 2026</div>
+<div class="vtag" aria-hidden="true">v4.39 · December 25, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v4.38 · December 24, 2026';
+const VER='v4.39 · December 25, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -5407,6 +5445,82 @@ html body .view[data-view="concierge"] .mt-art.mt-art{background-image:url(img/d
 html body main .view[data-view="club"] section#route::before{background-image:linear-gradient(180deg,rgba(14,11,11,.55) 0%,rgba(14,11,11,.72) 55%,rgba(14,11,11,.92) 100%),url(img/d3-regalia.jpg)!important;background-size:cover,cover!important;background-position:0 0,38% 40%!important}
 html body main .view[data-view="mentorship"] section#m-define#m-define#m-define::before{background-size:cover!important;background-position:50% 22%!important;opacity:.5!important;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 60%,rgba(0,0,0,0) 100%)!important;mask-image:linear-gradient(180deg,#000 0%,#000 60%,rgba(0,0,0,0) 100%)!important}
 }
+</style>
+<style id="v439">
+/* v4.39 (Jay 12/25): "The Le Club card, the inner circle, the Napoleon thing, I don't think we should have that there." / Mint card: "really can't really see the total... they don't really make sense." / "The main image on the phone is different than the desktop, and maybe let's try to change it like that." / "the cursive writing... with the Silencio word... combined to go well with the crest" / "in the top left, it could have the same gold" / "that crest in the top left should be a bit smaller." Undo = delete this block. */
+:root{--img-ball:url(img/d2-club.jpg)}
+html body .cg-art.cg-art,html body .view[data-view="club"] #club [class*="art"]{filter:saturate(.9) brightness(.9)!important}
+html body main .view[data-view="club"] #club-close::before{display:none!important}
+html body main .view[data-view="club"] #club .xc:not(.lead) .xc-img.xc-img{background-image:url(img/d2-method.jpg)!important;background-position:50% 40%!important}
+html body main .view[data-view="club"] #club .xc .xc-img.xc-img{filter:saturate(.92) contrast(1.04) brightness(.9)!important}
+@media (max-width:860px){html body #szback#szback{position:absolute!important}}
+html body .mt-art.mt-art,html body .cx-mart.cx-mart{background-image:url(img/d4-mint.jpg)!important;background-position:50% 58%!important;background-size:cover!important;filter:none!important}
+html body .view[data-view="concierge"] .mt-art.mt-art.mt-art{background-image:url(img/d3-ceiling.jpg)!important;background-position:50% 6%!important;filter:saturate(.95) contrast(1.05) brightness(1.1)!important}
+html body .cx-cg .cx-mart.cx-mart.cx-mart{background-image:url(img/p-arches.jpg)!important}
+@media (max-width:860px){
+html body main .view[data-view="home"] .hero .heroimg.heroimg{background-image:url(img/p-rider-wide.jpg)!important;background-size:cover!important;background-position:50% 38%!important;-webkit-mask-image:none!important;mask-image:none!important;filter:brightness(.6) contrast(1.04)!important;opacity:1!important}
+html body main .view[data-view="home"] .hero .heroimg-k.heroimg-k,html body main .view[data-view="home"] .hero .heroimg-g.heroimg-g{display:none!important}
+}
+html body #nav .logo .wordmark.wordmark{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery",cursive!important;font-weight:400!important;font-style:normal!important;text-transform:lowercase!important;letter-spacing:0!important;font-size:31px!important;line-height:1!important;color:#D8B77A!important;display:inline-block!important;padding:2px 4px 0 2px!important}
+html body #nav .logo .wordmark.wordmark::first-letter{text-transform:uppercase!important}
+html body #nav .logo .wordmark.wordmark i{font-style:normal!important;font-family:inherit!important;color:inherit!important}
+html body #nav .logo .navmark.navmark{width:24px!important;height:25px!important}
+@media (max-width:700px){html body #nav .logo .wordmark.wordmark{font-size:27px!important}html body #nav .logo .navmark.navmark{width:21px!important;height:22px!important}}
+</style>
+<style id="v439sp">
+/* v4.39 spacing pass (Jay 12/25): "you made some spacing mistakes, and you should review all of it". Each rule comes from a measured audit of every page on desktop and phone. Undo = delete this block. */
+/* method-side */
+html body section.jm#method{padding-bottom:72px!important}
+html body #method>.wrap{padding-left:28px!important;padding-right:28px!important}
+html body .view[data-view="one-on-one"] .pcrow,html body .view[data-view="one-on-one"] .pcmonth{border-radius:0!important}
+html body #m-drop .cbadge{display:inline-block!important;margin-right:10px!important}
+html body .hsteps{margin-left:0!important}
+html body .hsteps h3{margin:10px 0 0!important}
+html body .hsteps p{margin-top:10px!important}
+html body #cx-faq h2.title{max-width:18ch!important}
+@media (max-width:1560px){html body .vtag{display:none!important}}
+@media (max-width:1399px){html body #szback{position:absolute!important}}
+@media (max-width:760px){
+html body section.jm#method{padding-bottom:56px!important}
+html body .view .jm-steps>div{padding:18px 18px!important}
+html body .view .faq .faq-item summary{padding-left:18px!important;padding-right:18px!important}
+html body .view .faq .faq-item .a{padding-left:18px!important;padding-right:18px!important}
+html body .view[data-view="one-on-one"] .pc .pcp{line-height:1.2!important;white-space:normal!important}
+html body .view[data-view="one-on-one"] .pc .pcp small{display:block!important;margin:8px 0 0!important;line-height:1.6!important}
+html body #m-club .mark-lab .mnum{margin:0!important}
+html body #one-on-one .v434-crest,html body #consulting .v434-crest,html body #products .v434-crest,html body .view[data-view="legal"] .v434-crest,html body .view[data-view="404"] .v434-crest{margin-top:16px!important}
+html body .view .btnrow .btn{letter-spacing:.08em!important;padding-left:8px!important;padding-right:8px!important}
+}
+/* home-courses */
+html body .crow-c .cst .cbadge{margin-right:10px!important}
+html body .view[data-view=course] .proofbar .grid{grid-template-columns:repeat(3,1fr)!important}
+html body .view .jm > .wrap{padding-left:28px!important;padding-right:28px!important}
+html body .view .jm .jm-h{margin-bottom:32px!important}
+html body .view .cx-who .mba-arrow{visibility:hidden!important}
+html body .view[data-view=course] .pagecta{margin-top:0!important;padding-top:0!important;border-top:0!important}
+html body .view[data-view=courses] ul.rooms.tiles{max-width:none!important;width:100%!important}
+html body .view[data-view=courses] ol.ways{max-width:none!important}
+html body .vtag{position:absolute!important;bottom:2px!important;left:34px!important}
+@media (max-width:760px){
+html body #szback.on{position:absolute!important}
+html body .view .jm-steps > div{padding-left:18px!important;padding-right:18px!important}
+html body .view details.faq-item > summary,html body .view details.faq-item > :not(summary){padding-left:16px!important;padding-right:16px!important}
+html body .view .cx-who .mba-arrow{display:none!important}
+html body .view .btnrow .btn{white-space:nowrap!important;letter-spacing:.08em!important;padding-left:6px!important;padding-right:6px!important}
+html body .view[data-view=course] .pagecta .btnrow .btn:nth-child(3){grid-column:1/-1!important}
+html body #h-founder .founder-pic{width:100%!important;max-width:100%!important}
+html body .view[data-view=mentorship] a.crow-c{grid-template-columns:minmax(0,1fr)!important}
+html body .view[data-view=mentorship] a.crow-c > .cn{display:none!important}
+html body .view[data-view=mentorship] a.crow-c > span{grid-column:1!important;grid-area:auto!important}
+}
+/* club-side */
+@media (max-width:760px){html body .view .v434-crest{margin-top:0!important}html body:has(#szback.on) .view section.block>.wrap>.v434-crest{margin-top:14px!important}html body #szback{position:absolute!important}html body #club-faq .faq-item summary{padding-left:18px!important;padding-right:18px!important}html body #club-faq .faq-item .a{padding-left:18px!important;padding-right:18px!important}html body #club-close .btnrow{grid-template-columns:1fr!important}html body #door .house li{text-align:left!important}html body .view[data-view="club"] section.comingsec{padding-top:68px!important;padding-bottom:68px!important}html body:has(#szback.on) .view[data-view="concierge"] section.mt-wrap,html body:has(#szback.on) .view[data-view="mint"] section.mt-wrap{padding-top:84px!important}html body footer a.mk{height:auto!important;min-height:0!important}}
+@media (min-width:761px){html body .view[data-view="club"] .comingsec .cgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body .view[data-view="club"] section.comingsec{padding-bottom:96px!important}html body #door .house{margin-left:auto!important;margin-right:auto!important}html body #door .house li{text-align:left!important}html body .view[data-view="waitlist"] section.block>.wrap{max-width:1200px!important}html body .view[data-view="waitlist"] #f-waitlist{max-width:720px!important}html body footer .globaldisc{max-width:1144px!important;margin-left:auto!important;margin-right:auto!important;padding-left:0!important;padding-right:0!important}html body .view[data-view="concierge"] section.mt-wrap,html body .view[data-view="mint"] section.mt-wrap{padding-left:28px!important;padding-right:28px!important}}
+@media (max-width:1700px){html body .vtag{display:none!important}}
+/* after the independent check */
+#szintro.szi-out .v9lock{opacity:0!important;transition:opacity .22s ease!important}
+@media (min-width:861px){html body .view[data-view="courses"] .cx-mint .cx-mart.cx-mart.cx-mart{background-size:auto 190%!important;background-position:82% 42%!important;background-repeat:no-repeat!important;background-color:#0d0b0a!important;filter:brightness(1.12)!important}}
+@media (max-width:860px){html body .view[data-view="courses"] .cx-mint .cx-mart.cx-mart.cx-mart,html body .view[data-view="mint"] .mt-art.mt-art.mt-art{filter:brightness(1.4) contrast(1.04)!important;background-position:50% 40%!important}}
 </style>
 <script id="v434js">(function(){function put(){[].forEach.call(document.querySelectorAll('.view'),function(v){if(v.dataset.view==='home'||v.dataset.view==='mint'||v.dataset.view==='concierge')return;if(v.querySelector('.v434-crest'))return;var t=v.querySelector('.kicker,.eyebrow,h1,h2');if(!t)return;var c=document.createElement('span');c.className='v434-crest';c.setAttribute('aria-hidden','true');if(getComputedStyle(t).textAlign==='center')c.className+=' mid';var f=t.parentNode.firstElementChild;t.parentNode.insertBefore(c,f)})}
 function putc(){[].forEach.call(document.querySelectorAll('.cpage'),function(p){if(p.querySelector('.v434-crest'))return;var t=p.querySelector('.kicker,.eyebrow,h1,h2');if(!t)return;var c=document.createElement('span');c.className='v434-crest';c.setAttribute('aria-hidden','true');if(getComputedStyle(t).textAlign==='center')c.className+=' mid';t.parentNode.insertBefore(c,t.parentNode.firstElementChild)})}
