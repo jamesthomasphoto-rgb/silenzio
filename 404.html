@@ -3,7 +3,7 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v4.53 · December 25, 2026</title>
+<title>SILENZIO — A Private Members Club · v4.54 · December 25, 2026</title>
 <meta name="description" content="Silenzio is a private members club and Method: the courses, the Academy, mentoring with James Thomas, and Le Club, for people who build businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -1043,6 +1043,7 @@ fill(document.getElementById('szintro'));try{new MutationObserver(function(){fil
   <div class="navwrap"><div class="navlinks">
     <a href="#/courses">Method</a>
     <a href="#/club">Experience</a>
+    <a href="#/atelier">Store</a>
     <a href="#/waitlist" class="cta">Join the waitlist</a>
   </div></div>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile"><span></span><span></span><span></span></button>
@@ -1050,7 +1051,7 @@ fill(document.getElementById('szintro'));try{new MutationObserver(function(){fil
 <div class="mobile" id="mobile" role="dialog" aria-label="Menu">
   <div class="mgroup">
     <p class="mlabel">Silenzio</p>
-    <a href="#/home">Home</a><a href="#/courses">Method</a><a href="#/club">Experience</a><!-- v4.14 Jay 12/22: Mint sits inside Method, Concierge inside Experience (the row under the top bar) -->
+    <a href="#/home">Home</a><a href="#/courses">Method</a><a href="#/club">Experience</a><a href="#/atelier">Store</a><!-- v4.54 Jay 12/25: "I think the store should be in the menu on the top." / "stores should be in here under experience" --><!-- v4.14 Jay 12/22: Mint sits inside Method, Concierge inside Experience (the row under the top bar) -->
   </div>
   <a href="#/waitlist" class="mcta">Join the waitlist</a>
 </div>
@@ -3500,17 +3501,17 @@ html body .door2,html body .cx-mcard{outline:1px solid rgba(201,165,106,.24);out
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a><a href="#/mint">Mint</a><a href="#/concierge">Concierge</a><a href="#/atelier">Store</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.53 · December 25, 2026</span></span>
+  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.54 · December 25, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v4.53 · December 25, 2026</div>
+<div class="vtag" aria-hidden="true">v4.54 · December 25, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v4.53 · December 25, 2026';
+const VER='v4.54 · December 25, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -3547,7 +3548,7 @@ function showView(name,anchor){
   document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.dataset.view===name));
   document.querySelectorAll('.cpage').forEach(x=>{x.hidden=!(name==='course'&&x.dataset.c===PARAMS.c);});
   document.querySelectorAll('.subnav a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===name));
-  const SECTION={atelier:'club',mentorship:'courses',creators:'courses',call:'courses',courses:'courses',course:'courses','one-on-one':'courses',consulting:'courses',club:'club',waitlist:'waitlist'};
+  const SECTION={mentorship:'courses',creators:'courses',call:'courses',courses:'courses',course:'courses','one-on-one':'courses',consulting:'courses',club:'club',waitlist:'waitlist'};
   document.querySelectorAll('.navlinks a').forEach(a=>a.classList.toggle('here',a.getAttribute('href')==='#/'+(SECTION[name]||name)));
   requestAnimationFrame(()=>{
     if(anchor){const el=document.querySelector('.view.active #'+CSS.escape(anchor));if(el){el.scrollIntoView({behavior:'smooth',block:'start'});return;}}
@@ -4975,10 +4976,10 @@ html.sub-on main{margin-top:36px}
 .mobile a.msub{font-size:.72em!important;letter-spacing:.18em;opacity:.75;margin-top:-6px}
 @media (max-width:640px){#subrow{gap:22px;padding:7px 14px 8px}#subrow a{font-size:9.5px;letter-spacing:.16em}}
 </style>
-<script>(function(){var R=document.getElementById('subrow');if(!R)return;var G={club:'x',concierge:'x',atelier:'x',courses:'m',mint:'m'};
+<script>(function(){var R=document.getElementById('subrow');if(!R)return;var G={club:'x',concierge:'x',courses:'m',mint:'m'};
 function cur(){var h=location.hash||'';if(h.indexOf('#/')!==0)return 'home';return h.slice(2).split('#')[0].split('?')[0]||'home';}
 function a(h,l,on){return '<a href="'+h+'"'+(on?' class="on" aria-current="page"':'')+'>'+l+'</a>';}
-function upd(){var v=cur(),g=G[v];document.documentElement.classList.toggle('sub-on',!!g);if(g){R.setAttribute('aria-label',g==='x'?'Experience':'Method');R.innerHTML=g==='x'?a('#/club','Le Club',v==='club')+a('#/club#locations','Retreats',0)+a('#/concierge','Concierge',v==='concierge')+a('#/atelier','Store',v==='atelier'):a('#/courses','Courses',v==='courses')+a('#/courses#call','The Call',0)+a('#/mint','Mint',v==='mint');}setTimeout(function(){dispatchEvent(new Event('resize'))},40);}
+function upd(){var v=cur(),g=G[v];document.documentElement.classList.toggle('sub-on',!!g);if(g){R.setAttribute('aria-label',g==='x'?'Experience':'Method');R.innerHTML=g==='x'?a('#/club','Le Club',v==='club')+a('#/club#locations','Retreats',0)+a('#/concierge','Concierge',v==='concierge'):a('#/courses','Courses',v==='courses')+a('#/courses#call','The Call',0)+a('#/mint','Mint',v==='mint');}setTimeout(function(){dispatchEvent(new Event('resize'))},40);}
 addEventListener('hashchange',upd);upd();})();</script>
 <style>/* v3.38 Jay 12/21: Experience hero = the Roman Forum at golden hour (Temple of Saturn). Pexels photo 36846564, free to use under the Pexels license */
 html body .view[data-view="club"] .figband .art.art-statues{background-image:url(img/exp-hero-forum.jpg?v=338)!important;background-position:68% 6%!important;background-size:cover!important;opacity:.95!important;filter:saturate(.9) contrast(1.05)}
@@ -6020,6 +6021,13 @@ html body .view[data-view="home"] .hero .hero-copy>p.eyebrow.eyebrow{font-size:1
 #szintro .v9 .v43i .v9tg{font-size:10.5px!important}
 }
 @media (max-width:700px){html body #nav .logo .navmark.navmark{width:19px!important;height:20px!important}}
+</style>
+<style id="v454-menu">
+/* v4.54 (Jay 12/25): "I think the store should be in the menu on the top." / on the phone menu: "the things you click should be in the bottom half, so it's easier to get to your thumb" / "stores should be in here under experience" / "the logo, like emblem, could be in the middle, centered, small" / "in the top half, the logo, and the bottom half, the buttons to click" / "a very subtle image behind it, so it's not just gray" / "It could have like little jewelry logo emblems". Phone menu: the home painting very faint behind a dark veil with a soft oxblood glow; the crest small and centred in the top half; the links in the bottom half; a tiny crest each side of the gold label. Undo = delete this block. */
+html body .mobile{background:linear-gradient(180deg,rgba(11,8,8,.89),rgba(11,8,8,.96)),radial-gradient(90% 55% at 50% 24%,rgba(88,23,33,.5),rgba(11,8,8,0) 72%),url(img/p-rider-wide.jpg) 50% 18%/cover no-repeat #0b0808!important;justify-content:flex-end!important;padding:76px 20px max(44px,7vh)!important}
+html body .mobile::before{content:"";flex:1 1 0;min-height:30vh;width:100%;background:url(img/pc-emblem-sm.webp) center 48%/74px auto no-repeat;opacity:.96}
+html body .mobile .mlabel{display:flex;align-items:center;justify-content:center;gap:12px}
+html body .mobile .mlabel::before,html body .mobile .mlabel::after{content:"";width:13px;height:14px;flex:0 0 auto;background:url(img/pc-emblem-sm.webp) center/contain no-repeat;opacity:.82}
 </style>
 <script id="v443js">(function(){function al(){var z=document.getElementById('szintro');if(!z)return;var a=z.querySelector('.v42caps'),b=document.querySelector('.view[data-view="home"] .hero-copy h1'),L=z.querySelector('.v9lock');if(!a||!b||!L)return;if(!b.offsetHeight)return;var y=0,e=b;while(e){y+=e.offsetTop;e=e.offsetParent}y-=(window.scrollY||0);var d=a.getBoundingClientRect().top-y;if(Math.abs(d)<1)return;var c=parseFloat(L.getAttribute('data-o')||'0')-d;L.setAttribute('data-o',c);L.style.marginTop=c+'px'}[60,250,600,1100,1700].forEach(function(t){setTimeout(al,t)});var fb=document.getElementById('szfbtn');if(fb)fb.addEventListener('click',function(){[80,300,700,1200].forEach(function(t){setTimeout(al,t)})})})();</script>
 <script id="v434js">(function(){function put(){[].forEach.call(document.querySelectorAll('.view'),function(v){if(v.dataset.view==='home'||v.dataset.view==='mint'||v.dataset.view==='concierge')return;if(v.querySelector('.v434-crest'))return;var t=v.querySelector('.kicker,.eyebrow,h1,h2');if(!t)return;var c=document.createElement('span');c.className='v434-crest';c.setAttribute('aria-hidden','true');if(getComputedStyle(t).textAlign==='center')c.className+=' mid';var f=t.parentNode.firstElementChild;t.parentNode.insertBefore(c,f)})}
