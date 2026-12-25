@@ -3,7 +3,7 @@
 <meta charset="utf-8" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>SILENZIO — A Private Members Club · v4.55 · December 25, 2026</title>
+<title>SILENZIO — A Private Members Club · v4.56 · December 25, 2026</title>
 <meta name="description" content="Silenzio is a private members club and Method: the courses, the Academy, mentoring with James Thomas, and Le Club, for people who build businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -3501,17 +3501,17 @@ html body .door2,html body .cx-mcard{outline:1px solid rgba(201,165,106,.24);out
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">The Call</a><a href="#/james">James</a><a href="#/mint">Mint</a><a href="#/concierge">Concierge</a><a href="#/atelier">Store</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.55 · December 25, 2026</span></span>
+  <span class="hanko" aria-hidden="true">静</span><span class="cr">© 2026 Silenzio · James Thomas · jamesthomas.io · <span id="ver">v4.56 · December 25, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v4.55 · December 25, 2026</div>
+<div class="vtag" aria-hidden="true">v4.56 · December 25, 2026</div>
 <style>@media (max-width:1100px){.vtag{display:none!important}}
 .vtag{position:fixed;left:14px;bottom:12px;z-index:60;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.7;pointer-events:none;}</style>
 <style>.globaldisc{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}.globaldisc p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);max-width:86ch;}.globaldisc a{color:var(--soft);}</style>
 
 <script>
 /* PRICES: set to false before public deploy — every $ figure becomes "On the call" (internal list stays at #/prices?show) */
-const VER='v4.55 · December 25, 2026';
+const VER='v4.56 · December 25, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -6032,6 +6032,14 @@ html body .mobile .mlabel::before,html body .mobile .mlabel::after{content:"";wi
 <style id="v455-menu">
 /* v4.55 (Jay 12/25, on the phone menu): "you should have like the horse design thingy, you know, with the Silencio logo type of thing, smaller." The top half shows the full logo (crest, club line, capitals, cursive through the small rider drawing), small and centred, in place of the crest alone. Undo = delete this block. */
 html body .mobile::before{background:url(img/sz-logo-menu.webp) center 46%/min(226px,58vw) auto no-repeat;opacity:1}
+</style>
+<style id="v456-menu">
+/* v4.56 (Jay 12/25). Phone menu: "That logo should be a lot smaller, and it should be a little different than the main menu one." / "The buttons are too low on the screen now. They should be like centered." / "you could use a different image. Maybe. It should feel a little different there and simpler." Store cover: "this part could just be like the design of like the drawing of the horse and guy and maybe the cursive of Silencio in gold" / "It's a little bit too busy, that logo with the members club as well." So one simpler mark (the rider drawing with the gold cursive) is used small in the phone menu and on the Store cover; the menu links sit in the middle of the screen on a plain dark ground with a soft oxblood glow. Undo = delete this block. */
+html body .mobile{background:radial-gradient(85% 50% at 50% 30%,rgba(88,23,33,.42),rgba(11,8,8,0) 72%),#0b0808!important;justify-content:center!important;padding:76px 20px 48px!important}
+html body .mobile::before{flex:0 0 auto;min-height:0;height:86px;width:100%;margin:0 0 26px;background:url(img/sz-mark-rider.webp) center/auto 86px no-repeat;opacity:1}
+html body .mobile .mlabel::before,html body .mobile .mlabel::after{content:none}
+html body .view[data-view="atelier"] .at-lock>*{display:none!important}
+html body .view[data-view="atelier"] .at-lock::before{content:"";display:block;width:min(270px,64vw);aspect-ratio:640/404;margin:0 auto 8px;background:url(img/sz-mark-rider.webp) center/contain no-repeat}
 </style>
 <script id="v443js">(function(){function al(){var z=document.getElementById('szintro');if(!z)return;var a=z.querySelector('.v42caps'),b=document.querySelector('.view[data-view="home"] .hero-copy h1'),L=z.querySelector('.v9lock');if(!a||!b||!L)return;if(!b.offsetHeight)return;var y=0,e=b;while(e){y+=e.offsetTop;e=e.offsetParent}y-=(window.scrollY||0);var d=a.getBoundingClientRect().top-y;if(Math.abs(d)<1)return;var c=parseFloat(L.getAttribute('data-o')||'0')-d;L.setAttribute('data-o',c);L.style.marginTop=c+'px'}[60,250,600,1100,1700].forEach(function(t){setTimeout(al,t)});var fb=document.getElementById('szfbtn');if(fb)fb.addEventListener('click',function(){[80,300,700,1200].forEach(function(t){setTimeout(al,t)})})})();</script>
 <script id="v434js">(function(){function put(){[].forEach.call(document.querySelectorAll('.view'),function(v){if(v.dataset.view==='home'||v.dataset.view==='mint'||v.dataset.view==='concierge')return;if(v.querySelector('.v434-crest'))return;var t=v.querySelector('.kicker,.eyebrow,h1,h2');if(!t)return;var c=document.createElement('span');c.className='v434-crest';c.setAttribute('aria-hidden','true');if(getComputedStyle(t).textAlign==='center')c.className+=' mid';var f=t.parentNode.firstElementChild;t.parentNode.insertBefore(c,f)})}
