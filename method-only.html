@@ -5,7 +5,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <script id="szdoors"> (function(){var N={method:'courses',experience:'club','le-club':'club',leclub:'club',join:'waitlist',academy:'courses',mentoring:'one-on-one',terms:'legal#terms',refunds:'legal#refunds',privacy:'legal#privacy'},p=location.pathname,b='/silenzio/',r;function tidy(){var m=/^#\/([^?#]*)(.*)$/.exec(location.hash);if(!m)return;var n=m[1].replace(/\/+$/,'').toLowerCase(),t=N.hasOwnProperty(n)?N[n]:n;if(t!==m[1])try{history.replaceState(history.state,'','#/'+t+(t.indexOf('#')>0?'':m[2]))}catch(e){}}if(!window.SZ_METHOD&&/\.github\.io$/.test(location.hostname)&&p.indexOf(b)===0&&location.hash.indexOf('#/')!==0&&(r=p.slice(b.length).replace(/\/+$/,''))&&!/\.html?$/i.test(r)){location.replace(b+'#/'+r+location.search);return}addEventListener('hashchange',tidy);tidy()})()</script>
-<title>SILENZIO — Method · v5.59 · December 26, 2026</title>
+<title>SILENZIO — Method · v5.60 · December 26, 2026</title>
 <meta name="description" content="Silenzio Method: the courses, the Academy and mentoring with James Thomas, for people who build businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — Method" />
@@ -6646,16 +6646,16 @@ fill(document.getElementById('szintro'));try{new MutationObserver(function(){fil
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">Members meeting</a><a href="#/james">James</a><a href="#/mint">Mint</a><a href="#/concierge">Concierge</a><a href="#/atelier">Store</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="hanko" aria-hidden="true"></span><span class="cr">© 2026 Silenzio · James Thomas <span id="ver">v5.59 · December 26, 2026</span></span>
+  <span class="hanko" aria-hidden="true"></span><span class="cr">© 2026 Silenzio · James Thomas <span id="ver">v5.60 · December 26, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v5.59 · December 26, 2026</div>
+<div class="vtag" aria-hidden="true">v5.60 · December 26, 2026</div>
 <style></style>
 <style></style>
 
 <script>
  
-const VER='v5.59 · December 26, 2026';
+const VER='v5.60 · December 26, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -7767,7 +7767,7 @@ function alike(p){var g=p.tags.indexOf('women')>-1,k=p.tags[0]==='new'?p.tags[1]
 var back=0,open_='';
 function page(id){var p=P[id],D=$('.pd'),glove=p.tags.indexOf('gloves')>-1,one=!glove&&(p.tags.indexOf('hats')>-1||p.tags.indexOf('goods')>-1||p.tags.indexOf('gear')>-1),go='#/waitlist?d=atelier&i='+id;
  var pics=p.im.map(function(i){return{src:xl(i.src),alt:i.alt,side:i.side}});p.worn.slice().reverse().forEach(function(w){pics.splice(0,0,{src:w,alt:p.name+', worn. Design preview.',side:'Worn',tall:1})});
- D.innerHTML='<div class="pdcr"><a href="#/store">Store</a><span>/</span>'+(FEW?'<a href="#/store">'+DROP+'</a>':'<a href="#/store#at-'+({w:'winter',s:'spring',u:'summer',g:'goods'})[id[0]]+'">'+SEA[id[0]]+'</a>')+'</div><div class="pdin"><div class="pdg'+(pics.length>1?' many':'')+(pics.length%2?' odd':'')+'">'+pics.map(function(i,n){return'<figure class="'+(i.tall?'tall':'')+'"><img src="'+i.src+'" alt="'+esc(i.alt)+'" decoding="async"'+(n>1?' loading="lazy"':'')+'>'+(i.side?'<figcaption>'+i.side+'</figcaption>':'')+'</figure>'}).join('')+'</div><div class="pdi"><p class="pdno">'+esc(p.no)+' &middot; '+esc(p.color)+'</p><h1 tabindex="-1">'+esc(p.name)+'</h1><p class="pdd">'+esc(p.line)+'</p>'+(one?'':'<div class="pdl" id="pdsl"><span>Your size</span></div><div class="pds" role="radiogroup" aria-labelledby="pdsl">'+(glove?['S','M','L']:['XS','S','M','L','XL','XXL']).map(function(z){return'<button type="button" role="radio" data-z="'+z+'" aria-checked="'+(size[id]===z)+'">'+z+'</button>'}).join('')+'</div>')+'<div class="pdb"><a class="btn solid pdgo" href="'+go+'">Join the waitlist</a><button type="button" class="pdsv" data-save="'+id+'">'+HEART+'</button></div><p class="pdf">'+(p.worn.length?'Design preview: the piece and the model are computer renderings.':'Design preview.')+' Nothing is made or on sale yet. '+(one?'':'Fabric and sizing are still to be settled with a maker. Pick your size and it goes with your place on the waitlist.')+'</p></div></div><section class="pdr" aria-labelledby="pdrh"><div class="in"><h2 id="pdrh">Goes with</h2><div class="g">'+alike(p).map(function(q){return'<a href="#/store?p='+q.id+'"><img src="'+q.im[0].src+'" alt="" loading="lazy" decoding="async">'+esc(q.name)+'<span>'+esc(q.color)+'</span></a>'}).join('')+'</div></div></section><div class="pdbar"><b>'+esc(p.name)+'</b><a class="btn solid pdgo" href="'+go+'">Join the waitlist</a></div>';
+ D.innerHTML='<div class="pdcr"><a href="#/store">Store</a><span>/</span>'+(FEW?'<a href="#/store">'+DROP+'</a>':'<a href="#/store#at-'+({w:'winter',s:'spring',u:'summer',g:'goods'})[id[0]]+'">'+SEA[id[0]]+'</a>')+'</div><div class="pdin"><div class="pdg'+(pics.length>1?' many':'')+(pics.length%2?' odd':'')+'">'+pics.map(function(i,n){return'<figure class="'+(i.tall?'tall':'')+'"><img src="'+i.src+'" alt="'+esc(i.alt)+'" decoding="async"'+(n>1?' loading="lazy"':'')+'>'+(i.side?'<figcaption>'+i.side+'</figcaption>':'')+'</figure>'}).join('')+'</div><div class="pdi"><p class="pdno">'+esc(p.no)+' &middot; '+esc(p.color)+'</p><h1 tabindex="-1">'+esc(p.name)+'</h1><p class="pdd">'+esc(p.line)+'</p>'+(one?'':'<div class="pdl" id="pdsl"><span>Your size</span></div><div class="pds" role="radiogroup" aria-labelledby="pdsl">'+(glove?['S','M','L']:['XS','S','M','L','XL','XXL']).map(function(z){return'<button type="button" role="radio" data-z="'+z+'" aria-checked="'+(size[id]===z)+'">'+z+'</button>'}).join('')+'</div>')+'<div class="pdb"><a class="btn solid pdgo" href="'+go+'">Join the waitlist</a><button type="button" class="pdsv" data-save="'+id+'">'+HEART+'</button></div><p class="pdf">'+(p.worn.length?'Design preview: the piece and the model are computer renderings.':'Design preview.')+' Nothing is made or on sale yet. '+(one?'':'Fabric and sizing are still to be settled with a maker. Pick your size and it goes with your place on the waitlist.')+'</p></div></div><section class="pdr" aria-labelledby="pdrh"><div class="in"><h2 id="pdrh">Goes with</h2><div class="g">'+alike(p).map(function(q){return'<a href="#/store?p='+q.id+'"><img src="'+q.im[0].src+'" alt="" loading="lazy" decoding="async">'+esc(q.name)+'<span>'+esc(q.no)+' &middot; '+esc(q.color)+'</span></a>'}).join('')+'</div></div></section><div class="pdbar"><b>'+esc(p.name)+'</b><a class="btn solid pdgo" href="'+go+'">Join the waitlist</a></div>';
  paint()}
 function jump(y){scrollTo({top:y,behavior:'instant'})}
 function top0(){var n=document.getElementById('nav');return n?Math.max(0,Math.round(n.getBoundingClientRect().bottom)):64}
@@ -7780,7 +7780,7 @@ function run(){var o=q(),was=open_;document.body.classList.toggle('instore',o.on
  
 function wait(){var m=/^#\/waitlist\?(.*)$/.exec(location.hash),v=document.querySelector('.view[data-view="waitlist"]');if(!v)return;var u=v.querySelector('.wl-pieces'),t=v.querySelector('textarea[name="why"]'),f=v.querySelector('form');if(!u){u=document.createElement('ul');u.className='wl-pieces';f.parentNode.insertBefore(u,f)}
  var ids=m?(new URLSearchParams(m[1]).get('i')||'').split(',').filter(function(i){return P[i]}):[];
- u.innerHTML=ids.map(function(i){return'<li><img src="'+P[i].im[0].src+'" alt=""><span>'+esc(P[i].name)+'<small>'+esc(P[i].color)+(size[i]?' &middot; '+size[i]:'')+'</small></span></li>'}).join('');
+ u.innerHTML=ids.map(function(i){return'<li><img src="'+P[i].im[0].src+'" alt=""><span>'+esc(P[i].name)+'<small>'+esc(P[i].no)+' &middot; '+esc(P[i].color)+(size[i]?' &middot; '+size[i]:'')+'</small></span></li>'}).join('');
  var pc=f.querySelector('[name="pieces"]');if(!pc){pc=document.createElement('input');pc.type='hidden';pc.name='pieces';f.appendChild(pc)}pc.value=ids.map(function(i){return P[i].name+' ('+P[i].no+(size[i]?', size '+size[i]:'')+')'}).join('; ');
   if(t&&(!t.value||t.value===t.dataset.auto)){t.value=t.dataset.auto=ids.length?'For the store: '+ids.map(function(i){return P[i].name+' ('+P[i].no+(size[i]?', size '+size[i]:'')+')'}).join('; ')+'. ':''}}
  
