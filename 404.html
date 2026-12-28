@@ -4,7 +4,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <script id="szdoors"> (function(){var N={method:'courses',experience:'club','le-club':'club',leclub:'club',join:'waitlist',academy:'courses',mentoring:'one-on-one',terms:'legal#terms',refunds:'legal#refunds',privacy:'legal#privacy'},p=location.pathname,b='/silenzio/',r;function tidy(){var m=/^#\/([^?#]*)(.*)$/.exec(location.hash);if(!m)return;var n=m[1].replace(/\/+$/,'').toLowerCase(),t=N.hasOwnProperty(n)?N[n]:n;if(t!==m[1])try{history.replaceState(history.state,'','#/'+t+(t.indexOf('#')>0?'':m[2]))}catch(e){}}if(/\.github\.io$/.test(location.hostname)&&p.indexOf(b)===0&&location.hash.indexOf('#/')!==0&&(r=p.slice(b.length).replace(/\/+$/,''))&&!/\.html?$/i.test(r)){location.replace(b+'#/'+r+location.search);return}addEventListener('hashchange',tidy);tidy()})()</script>
-<title>SILENZIO — A Private Members Club · v5.34 · December 26, 2026</title>
+<title>SILENZIO — A Private Members Club · v5.35 · December 26, 2026</title>
 <meta name="description" content="Silenzio is a private members club and Method: the courses, the Academy, mentoring with James Thomas, and Le Club, for people who build businesses that run without them." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SILENZIO — A Private Members Club" />
@@ -6602,16 +6602,16 @@ fill(document.getElementById('szintro'));try{new MutationObserver(function(){fil
     <a href="#/club">Le Club</a><a href="#/courses">Method</a><a href="#/playbooks">Playbooks</a><a href="#/courses#call">Members meeting</a><a href="#/james">James</a><a href="#/mint">Mint</a><a href="#/concierge">Concierge</a><a href="#/atelier">Store</a>
     <a href="#/mentorship#faq" class="fq">Questions</a><a href="#/legal#terms" class="fq">Terms</a><a href="#/legal#privacy" class="fq">Privacy</a><a href="#/legal#refunds" class="fq">Refunds</a>
   </div>
-  <span class="hanko" aria-hidden="true"></span><span class="cr">© 2026 Silenzio · James Thomas <span id="ver">v5.34 · December 26, 2026</span></span>
+  <span class="hanko" aria-hidden="true"></span><span class="cr">© 2026 Silenzio · James Thomas <span id="ver">v5.35 · December 26, 2026</span></span>
 </div><div class="globaldisc"><p>Results shown anywhere on this site are one person&rsquo;s own and are not typical. Nothing here is a promise of income or of any specific outcome, or financial, legal, tax or medical advice. We keep written backing for every figure we publish; ask and we&rsquo;ll show you. <a href="#/legal">Terms, refunds and privacy.</a></p></div>
 </footer>
-<div class="vtag" aria-hidden="true">v5.34 · December 26, 2026</div>
+<div class="vtag" aria-hidden="true">v5.35 · December 26, 2026</div>
 <style></style>
 <style></style>
 
 <script>
  
-const VER='v5.34 · December 26, 2026';
+const VER='v5.35 · December 26, 2026';
 const SHOW_PRICES=true;
 if(!SHOW_PRICES && location.hash.indexOf('show')<0){document.querySelectorAll('.px').forEach(e=>{e.textContent=e.dataset.hide||'On the call';});document.body.classList.add('np-mode');}
 const nav=document.getElementById('nav'),prog=document.getElementById('progress');
@@ -7448,7 +7448,7 @@ var FS='#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#else\nprecis
 function sm(a,b,x){x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)}
 function ease(x){x=Math.min(1,Math.max(0,x));return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
 var open=false;
-function play(o){o=o||{};var alive=true,pre=!!o.pre,fi=pre,held=pre,pass=0,TG=0,glOK=false,lost=false,noG=false;
+function play(o){o=o||{};var PF=/[?&]szperf=1/.test(location.search)?{d:[],f:[],t0:performance.now(),r:'-'}:null;var alive=true,pre=!!o.pre,fi=pre,held=pre,pass=0,TG=0,glOK=false,lost=false,noG=false;
  if(open||document.getElementById('szfilm'))return null;open=true;
  var src=document.getElementById('szijs'),m=src&&/<svg class="szi-ksvg"[\s\S]*?<\/svg>/.exec(src.textContent);
  var svgHtml=m?m[0].replace(/id="kgm"/g,'id="kgmF"').replace(/url\(#kgm\)/g,'url(#kgmF)').replace('class="szi-ksvg"','class="fsv"').replace(/ style="[^"]*"/g,''):'';
@@ -7498,11 +7498,11 @@ function play(o){o=o||{};var alive=true,pre=!!o.pre,fi=pre,held=pre,pass=0,TG=0,
  function shrink(im,mh){if(!phone||im.naturalHeight<=mh)return im;try{var c=document.createElement('canvas'),k=mh/im.naturalHeight;c.width=Math.round(im.naturalWidth*k);c.height=mh;c.getContext('2d').drawImage(im,0,0,c.width,c.height);return c}catch(e){return im}}
  function up(u,im){var sr=shrink(im,u===2?1000:1800),t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,t);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,sr);if(sr!==im){sr.width=sr.height=0}texs.push(t);return t}
   
- function loaded(){if(--left>0||!alive)return;var ok=img.naturalWidth&&nim.naturalWidth&&mim.naturalWidth;if(gl&&ok&&!lost){try{up(0,img);up(1,nim);up(2,mim);gl.uniform1i(loc.uI,0);gl.uniform1i(loc.uN,1);gl.uniform1i(loc.uM,2);glOK=!gl.getError()}catch(e){glOK=false}}ready=true;last=0;T=0;var qt=/[?&]szft=([\d.]+)/.exec(location.search);if(qt){T=parseFloat(qt[1])%20;RU=5;fi=false}f.classList.add('on');start()}
+ function loaded(){if(--left>0||!alive)return;if(PF)PF.r=Math.round(performance.now()-PF.t0)+'ms';var ok=img.naturalWidth&&nim.naturalWidth&&mim.naturalWidth;if(gl&&ok&&!lost){try{up(0,img);up(1,nim);up(2,mim);gl.uniform1i(loc.uI,0);gl.uniform1i(loc.uN,1);gl.uniform1i(loc.uM,2);glOK=!gl.getError()}catch(e){glOK=false}}ready=true;last=0;T=0;var qt=/[?&]szft=([\d.]+)/.exec(location.search);if(qt){T=parseFloat(qt[1])%20;RU=5;fi=false}f.classList.add('on');start()}
  function whenReady(im){var d0=false,cb=function(){if(d0)return;d0=true;loaded()},fin=function(){if(im.decode){im.decode().then(cb,cb)}else cb()};if(im.complete){if(im.naturalWidth)fin();else cb()}else{im.addEventListener('load',fin);im.addEventListener('error',cb)}setTimeout(cb,15000)}
  whenReady(img);whenReady(nim);whenReady(mim);
  var g2=gl?null:gcv.getContext('2d');
- function frame(now){raf=0;if(!run||!alive)return;var rdt=last?Math.min(.1,(now-last)/1000):0;last=now;TG+=rdt;var dt=held?0:rdt;T+=dt;if(T>=20){T-=20;pass++}try{draw(dt)}catch(e){try{console.warn('szfilm',e)}catch(e2){}}raf=requestAnimationFrame(frame)}
+ function frame(now){raf=0;if(!run||!alive)return;var rdt=last?Math.min(.1,(now-last)/1000):0;last=now;TG+=rdt;var dt=held?0:rdt;T+=dt;if(T>=20){T-=20;pass++}var _p0=PF?performance.now():0;try{draw(dt)}catch(e){try{console.warn('szfilm',e)}catch(e2){}}if(PF){PF.d.push(performance.now()-_p0);if(rdt)PF.f.push(rdt*1000);if(PF.d.length%60===0){var _s=function(a){var b=a.slice().sort(function(x,y){return x-y});return [(b.reduce(function(x,y){return x+y},0)/b.length).toFixed(1),b[Math.floor(b.length*.95)].toFixed(1)]},_a=_s(PF.d),_b=_s(PF.f);document.title='PERF n='+PF.d.length+' draw avg '+_a[0]+' p95 '+_a[1]+' | frame avg '+_b[0]+' p95 '+_b[1]+' | ready '+PF.r}}raf=requestAnimationFrame(frame)}
  function start(){if(run||!ready)return;run=true;last=0;raf=requestAnimationFrame(frame)}
  function stop(){run=false;if(raf)cancelAnimationFrame(raf);raf=0}
  function draw(dt){RU+=dt;
